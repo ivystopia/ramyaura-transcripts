@@ -1,0 +1,55 @@
+# I Faced Off vs Dzukill and Jankos...
+
+RamyAura · Published 2026-11-28 · 30:48
+
+Original video: https://www.youtube.com/watch?v=cEnwcfPKOEk
+
+[Browse matchups](../MATCHUPS.md) · [All transcripts](../TRANSCRIPTS.md) · [Dataset notes](../README.md)
+
+Machine transcript with automatic spelling corrections; wording has not been editorially reviewed. Times are approximate positions in the video, not the in-game clock. Recording patch is unknown; gameplay advice has not been validated for the current patch.
+
+**Coarse timing:** timestamps identify the submitted audio chunks, which may cover several minutes or a whole small audio file, not individual sentences. Sentence-level timestamps are unavailable for this upload.
+
+## Recorded matchups
+
+- [Ambessa · Top · 00:00–30:48](#p-33e2b40de2292c8afe0ae4d7275b051251cc1f80fe63a8d96f0e620a89315f45). Opponent named in the saved video description.
+
+## Transcript
+
+<a id="p-33e2b40de2292c8afe0ae4d7275b051251cc1f80fe63a8d96f0e620a89315f45"></a>
+
+### 00:00–10:01
+
+https://www.youtube.com/watch?v=cEnwcfPKOEk&t=0s
+
+> Hey there, Viankos, we have Janna. Stormraiders and Bessa. That is a first. I've never seen that before. Viankos Qiyana though, it's fine. We have Challenger and LEC players as well. Well, Janna, we have one LEC player, ex-LEC. Actually, is this guy filled? Groom? Yeah, he's the support main. That's even worse than being a top lane filled mid. So we actually have an advantage in mid lane. We have a top laner versus a support. Like, surely the top laner is going to win. Not only that, but LEC top laner, ex-LEC top laner. We don't know who Ambessa is though. Could be a good player. All right, we need to lock in. I need to win. Ambessa no electrocute, so I don't know how much her— what her damage is going to be like. I mean, it's Ambessa, so she's going to do damage anyway. But yeah. I guess the idea with Stormraiders is once she combos into me, usually that's when I all-in her. But if she has Stormraiders, she'll run away, right? So I won't be able to all-in her. Okay, Ambessa's good. It's hard for me to proc Qs. But she's losing a lot of minions. She's already lost three, four. Okay, dodge that one. Wow. That was an all-in angle, really? Guess I should focus on hitting him a bit. Why not? He just dies. Did not think I was in any danger there. I would have pushed the wave quicker if I thought I was. I think we gotta just play safe. Ambessa's gonna win the rest of the lane. Nothing I can do about that now. I had to not die there, but yeah, tough matchup. Good trade. I need level four. Get it now. There's no flash. Good dive, but Nidalee said no. I guess because Qiyana's top or what? I don't get why Nidalee didn't want to dive this. Now I'm in trouble, kind of. I should have just recalled here. Uh, thing is, she's gonna hit six on this wave, and we both have ignite coming up, but that's an advantage for her rather than me. Yeah, she's six. It's fine, I'll just play safe. I'm besting my all-in me. As soon as she gets back, she'll just ult me straight up, I think, and I will just get one-shot. Easy target. I think he saw me, actually. Yeah. I just don't want to fight him, right? I'm just trying to avoid it as much as I can. Let my team have a chance to carry in this game, because this Ambessa is gonna be a big problem if I feed her, and it's very hard for me to not feed her. Ambessa when she gets ahead is like one of the most oppressive top laners in the game. We're doing well. What is he doing? Okay, he was dead to poison, but I didn't know if his W was coming up, so I just flashed. He actually recalled. No, he didn't. What? My God, I might be dead. Bro, I thought he recalled the vision baited me so hard. So sad. What was he doing? I don't get it. He's so mistaken because of the TF ult. Uh, actually I might not be able to push this out and push against back. I was thinking I would. No, I think I can. Yeah, okay. Huge, huge, huge, huge, huge. I'm still gonna go Static, I think. Why build Dark Seal early when you have Doran's? Because Dark Seal is just OP. It's OP on every AP champion. You should always buy it when you can. What's the game plan in this matchup? I mean, try to out-trade her at the start and try and win, but if you don't, then it's just try and play safe and not feed her, because it's a hard matchup, which is what I've been trying to do. I'm just, like, playing safe unless she gives me an opportunity to kill, like she did, or to get damage, like here, then I will. But, like, you know, in general, when she has everything up, I'm not gonna hit her. I'm only gonna hit her if she, like, wastes abilities or, you know, missteps or something. Like right now she has no Q and no E, so it's a chance for me to—
+
+**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+
+<a id="p-e75d0ddb2c89a5a9e1dab3be116abd63a28d9969af4ade69878de1340944e46e"></a>
+
+### 10:01–20:00
+
+https://www.youtube.com/watch?v=cEnwcfPKOEk&t=602s
+
+> Poke her if she walks up like that. And, uh, yeah, dodge as many Qs as I can. I've been doing pretty well recently, but I was not doing well at the start, which is why I died. You can see I'm slowly whittling her down, and then maybe I can kill if she gets low enough, like last time. Put that shroom there so she can't get the cannon. Whoops, I Q'd the minion, but she would have shielded it anyway. I know I pushed away with that shroom, but it's fine. I think she saw me, yeah. Don't know where TF is, and he will have ult soon, if not now. Okay, she recalled. I mean, I don't have anything to buy, so might as well stay. Yeah. Okay, nice. May have slightly misplayed, but Q for one is always good. There's a nice CS by Nidalee. I don't want to recall, but I have to, because I actually want to stay until I have static, but I'm too low. I mean, I could technically walk all the way there and get the honey fruit, but yeah. She has Cyclone Sword, but she has no Oric Ignite right now, I'm pretty sure. No Q as well. Nice. She shouldn't have Stormrazor. She might have died there, not gonna lie. When she went in like that and I played it well. She has TP, so she could, yeah, TP. I want to recall because I have my static. Drake is up. I have TP for it, and I'm bet she doesn't, but I'm not gonna give her my tower for it, so I'll only TP if I've cleared the wave first. Ambessa's walking down. I have TP, by the way. They kill Qiyana. Nice. It's gonna type, but has to answer the type, she might ult me. I still have to be careful. She still beats me, I think. I mean, I'm a little bit ahead, but not really. Okay, that's good. TF might have ult though. If TF walks top side, I leave instantly. I can't remember if he used ult or not. All right. Do I TP? Got bot. I don't know where Ambessa is. Oh, she's bot. She has Hexdrinker now, so I don't beat her. I could cheese her though. If she hits the tower here and I get a shroom on her. Oh, the wave's not even gonna reach the tower. Clear the wave before I get dove. Oh, Ambessa. Oh, well, that was Teemo passive level up. Level 5, level 10, level 15. 20% each. Need 100 gold. I wish I didn't have to push that wave, but I have to because I have static, so auto pushes. Because if I don't have to push that wave, I can freeze it, and then I can collect two waves, and then I can have my item. And if I miss the cannon, then I have to stay another wave. That cannon would have given me enough. Enough to go for this, but I could get TF ulted. I don't know if Liandry even is the right call here. I could easily go D and D, actually. I should go D and D. It's too late now. I'm an idiot. My ignite didn't go off on the TF. Can't play Drake, I think. Give drake. Nobody's top. I need to wait for them to leave, because Qiyana would have been taking these camps, and Taric as well, and yeah, I don't want to die.
+
+**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+
+<a id="p-b97ccf605a7d05fa77f3ad97e22e6198ef0587a6ccacae0023973bd577d97d0d"></a>
+
+### 20:00–30:01
+
+https://www.youtube.com/watch?v=cEnwcfPKOEk&t=1201s
+
+> Well done, team. No longer well done. At least I don't have a shutdown anymore. Does Kiana have ult? She used flash, it says in chat. Now we are opening him up. Might be dead. Teemo GG. He's in a shroom if he can get him. I'm gonna push top. Ambessa should recall then. It's not really my bad. Like, it's my bad, but it's also my team's bad, because the thing is, I think my play was good if my team came with me. But then because my team didn't come with me, my play was bad, right? So it's like my team's fault for not coming with me, but it's also my fault for, like, not recognizing that my team wasn't gonna come. I don't know why we're not taking that inhib. It's one auto, and they don't help me. If they're not gonna help me, I shouldn't walk up. And now we might have lost the game. All right, I just baited everything out. We win this now, no? And they went in the shroom, I chunked them. Game's lost. Ten seconds Zeri. I don't know. I don't think she can defend. Maybe she can. I don't understand how we lost this game. I mean, I understand. I mean, I know how, but like... Hello, Bronze. Diana still has R, right? No shroom, by the way. Ah, that sucks. Akelikid, thank you for the gifted sub. Appreciate it. Who's Little Fool? That's someone, right? Is that Wunder or who is it? Yasuo, Yone, Jace. Is it Zuka? Yeah, I don't know. That game was... we should have won, I think. They were terrified by you. I'm not surprised. I was doing pretty well. Like, after my first death, from then on I played pretty well, and then that one fight, like, where we died here. Is it this one? Yeah. We were in control of this game, and then here, I get the Qiyana's ult out here, right? So Qiyana ults me, and she gets chunked by the shroom. So I'm thinking, okay, and Vel'Koz is still dead, right? Vel'Koz is still dead, Qiyana ults me and gets chunked by the shroom, and the inhib is one HP, so I'm like, okay, let's go for the inhib.
+
+**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+
+<a id="p-64060e7c047faeea0a688ed8eabc3e3450cfa31b912ba7d6d41e00487a1a5753"></a>
+
+### 30:01–30:48
+
+https://www.youtube.com/watch?v=cEnwcfPKOEk&t=1802s
+
+> And we have five people here, and my team is so scared. So, like, I'm going for it, but where are Zeri and Nidalee going? So this is what happens here. It's a miss. Like, you could say my play is bad, but it's only bad because my team doesn't follow it. If my team follows it, this is fine. Velkoz is still dead. Qiyana no ult. Literally, I just want one auto on the thing to get it, the inhib. So, like, either we all leave or we all go for the inhib. We can't split up like this, and we split up, and that's what happens here. Like, we just lose from here. I feel like my team should have come in with me and hit the inhib, but I don't know. Maybe I'm wrong.
