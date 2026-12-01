@@ -246,6 +246,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Malphite
 
+- 2026-11-30 · **Top** · [This One Trick Makes the Malphite Lane SO EASY!!](transcripts/uXTG3WcmErc.md#p-317fbdd41af4d8cc7f5b5bf6145e7248b8ea01c4a6fa1d0e1383a20f6f934626) · video 00:00–36:02.
 - 2026-04-21 · **Top** · [IS AERY THE ANSWER TO THIS MATCHUP??](transcripts/Zk_h8kknVeU.md#p-1e2838c7cd059d4266c59fc6bd523719c810b6d12aaa1dd9e54b31b00968461a) · video 00:00–32:37.
 - 2026-04-18 · **Top** · [TEEMO VS HIS MOST INFAMOUS COUNTER](transcripts/zcs3PSEyi3E.md#p-9fa34f0a16eb7b9e001c5b11741190874371426d9781d636f92380414208c6cd) · video 00:00–27:15.
 
