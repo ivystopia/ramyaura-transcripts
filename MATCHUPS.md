@@ -294,6 +294,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Olaf
 
+- 2026-12-01 · **Top** · [How to Handle a Counterpick AND Jungler Camping Top](transcripts/13OqlBWv9cs.md#p-5788505e341d71e1ff3afbc13bf5fe6f59f32fe1c043336f9d8d74eca717924a) · video 00:00–26:28.
 - 2026-09-20 · **Top** · [This Item Combo is BROKEN on Teemo!!](transcripts/o2-PqVfzv88.md#p-713a18419d6dbfc13bce9d9661bc9c79bd9bf7199d7640d36bed423321270415) · video 00:00–37:58.
 - 2026-08-29 · **Top** · [THIS MATCHUP IS SO ANNOYING!!!](transcripts/48QcnoGE1l8.md#p-568a2b912bc63042135d955770a7eeab84e7b901ec42be75a6c11eb4a9b729d3) · video 00:00–32:01.
 - 2026-08-15 · **Top** · [BEST TOPLANER IN EUROPE VS RANK 1 TEEMO (ft. G2 BrokenBlade)](transcripts/aQUNJs3_muQ.md#p-a546f54e42d5fe13b20a0579e92e13ca4448ef22eaf9a2a5d4d607620155fdfd) · video 00:00–29:13.

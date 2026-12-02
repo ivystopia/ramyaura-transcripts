@@ -1,7 +1,8 @@
 # All transcripts
 
-191 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+192 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-01 — [How to Handle a Counterpick AND Jungler Camping Top](transcripts/13OqlBWv9cs.md) — Olaf (Top).
 - 2026-11-30 — [This One Trick Makes the Malphite Lane SO EASY!!](transcripts/uXTG3WcmErc.md) — Malphite (Top).
 - 2026-11-28 — [I Faced Off vs Dzukill and Jankos...](transcripts/cEnwcfPKOEk.md) — Ambessa (Top).
 - 2026-11-27 — [Rank 1 Jax Couldn't Handle My Teemo!](transcripts/ZI63dZvZhjU.md) — Jax (Top).
