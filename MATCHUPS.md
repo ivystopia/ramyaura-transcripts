@@ -21,6 +21,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Akali
 
+- 2026-12-04 · **Top** · [\*NEW\* Level 1 Strat is OP into Akali!!](transcripts/qPDMMIs_YiM.md#p-331c0705d95d4f9b6d55f4a6f43a51f2d0d8eb31ba4236cd603d95852f383e52) · video 00:00–25:26.
 - 2026-09-25 · **Top** · [NA UNRANKED TO CHALLENGER STARTS NOW!!!](transcripts/QBSdvlBi4l8.md#p-fe416e7d1c791b34a4e871b7743c09ca29485ac1c4255959d068aa7f455a8e69) · video 00:00–29:56.
 - 2026-03-01 · [RANK 1 TEEMO VS 1800 LP AKALI](transcripts/x9i6jBai9D8.md#p-859aff6a911e915d757facb620d94988156c88b1d1da3842d7bd01a83d4e8355) · video 00:00–19:56.
 
@@ -555,7 +556,8 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 - 2026-06-29 · **Top** · [HE COULDN'T EVEN TOUCH THE WAVE (LEVEL 1 CHEESE)](transcripts/w1i16ucTPh0.md#p-8bf017fdc99d5e87ddf522e6905d72d2f091c0bf46dd06ab85188695446e00fa) · video 00:00–27:32.
 
-## General guides
+## Guides and other recordings
 
+- 2026-12-03 — [THERE WAS NOTHING THEY COULD DO VS TEEMO](transcripts/JyZFcVUWA50.md).
 - 2026-02-06 — [The ULTIMATE Teemo Level 1 Cheese Guide (FREE LP)](transcripts/gyWGLQYigsE.md).
 - 2025-08-22 — [EVERY Ability That Reveals Teemo Passive](transcripts/5dJ8ObaWENo.md).

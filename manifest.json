@@ -2,24 +2,24 @@
   "schema_version": 2,
   "publication_created_at": "2026-09-17T16:10:50.729606+00:00",
   "counts": {
-    "videos": 193,
-    "passage_records": 8289,
-    "nonempty_spoken_passages": 8288,
-    "videos_with_spoken_text": 192,
-    "audio_hours": 88.76614123,
-    "terminology_corrections": 1689,
-    "corrected_passages": 1200,
-    "known_unresolved_terminology_candidates": 161,
+    "videos": 195,
+    "passage_records": 8291,
+    "nonempty_spoken_passages": 8290,
+    "videos_with_spoken_text": 194,
+    "audio_hours": 89.55908067,
+    "terminology_corrections": 1691,
+    "corrected_passages": 1201,
+    "known_unresolved_terminology_candidates": 165,
     "visual_caption_groups": 190,
     "assistant_visual_checks": 6,
-    "matchup_encounters": 203,
+    "matchup_encounters": 204,
     "opponents": 69
   },
   "upload_date_range": [
     "2025-06-17",
-    "2026-12-02"
+    "2026-12-04"
   ],
-  "source_snapshot": "Regular uploads checked 2026-12-03; automated daily additions, excluding livestreams and Shorts.",
+  "source_snapshot": "Regular uploads checked 2026-12-05; automated daily additions, excluding livestreams and Shorts.",
   "text_preservation": "Corrected and original passage text copied byte-for-byte as UTF-8 strings. Every correction sequence was replayed and checked during export.",
   "publication_transform": "Allowlisted public metadata; local paths, API request identifiers, private review correspondence, personal reviewer identity, and media excluded. Source hashes and public evidence URLs retained.",
   "files": {
@@ -48,15 +48,15 @@
       "bytes": 31592
     },
     "MATCHUPS.md": {
-      "sha256": "dff23f68938dfc695f5729c2208ef4bfc950bb005e0283f8a489ef6e2838699c",
-      "bytes": 43628
+      "sha256": "11244d7ce722b7be661f717c51e6875f4b692f66d7be5e7bf650e0fb66c54fb4",
+      "bytes": 43919
     },
     "NOTICE.md": {
       "sha256": "569c4918cc50ed33e7d26b0677f0d4d68989d7a599e52d12b426b718e5c36291",
       "bytes": 1132
     },
     "README.md": {
-      "sha256": "fa73f1f6797629ab3348f132450d25f0585bcd19ce5f87e919b2f5274ff4bf4f",
+      "sha256": "3865e6a9de78b7d56b7b237c44645779cf4afc23f401f31253eeffc8cdeee356",
       "bytes": 6750
     },
     "SCHEMA.md": {
@@ -64,8 +64,8 @@
       "bytes": 9491
     },
     "TRANSCRIPTS.md": {
-      "sha256": "28c44f39d506daf91d069ab48eae985a5920a1d17f973d06be6972ec751d4669",
-      "bytes": 20900
+      "sha256": "a94f5a85689c10e4149b78485c3a0219fb9bdec9803f4d5d8fa9743100a03c8f",
+      "bytes": 21094
     },
     "data/concept-annotations.jsonl": {
       "sha256": "2075924fae0e264a6216ef7735cb66eb6eb55c55e866ee9cba692b0be589db80",
@@ -76,12 +76,12 @@
       "bytes": 8701
     },
     "data/corpus.jsonl": {
-      "sha256": "5fe859dfc249fbf9ba8b674ef1193e0b7da66719285558eb4633ec42485fa4c1",
-      "bytes": 17675259
+      "sha256": "5e562826a7c36df1330d2f669ceefb5e9b42c26c0c85f712b0f43baaafb8eaca",
+      "bytes": 17710852
     },
     "data/sources.jsonl": {
-      "sha256": "3d4cff0d7fc434a3841c6f5ac3d99f31d7e60ae3efa8225aa3eac9bda413461d",
-      "bytes": 337295
+      "sha256": "cdc6d893544783332294fca15b3b26c9430322cf0b1735ddf86dbc800dd21f1b",
+      "bytes": 340363
     },
     "data/visual-caption-checks.jsonl": {
       "sha256": "bcfc86a95b04ea729dba5fba78475c77ff89c312b296e968c932117a1a5d92a6",
@@ -430,6 +430,10 @@
     "transcripts/JvQk3pO9aeU.md": {
       "sha256": "f819b92a7cc82c672cc86dce5472ce3f1576e1dc7b588d6890eea773c0f4b7bc",
       "bytes": 18640
+    },
+    "transcripts/JyZFcVUWA50.md": {
+      "sha256": "18579a8d914130985cbbc0e81bdae3fc1337e6267ce28b2d1ef69d22dbac4cb2",
+      "bytes": 8833
     },
     "transcripts/KDZyTyWo5mI.md": {
       "sha256": "2af0001ef0ecc2ff55542e7ce238a99f39f58d350b7eb50a6e415046a28eeb36",
@@ -815,6 +819,10 @@
       "sha256": "ba9b3f0750c26bb4b086f2df3fcc2d27df982566a38dd26ab8b50e1ede9c0ec7",
       "bytes": 23899
     },
+    "transcripts/qPDMMIs_YiM.md": {
+      "sha256": "c02a5d2a1ef34f943d1758bc3323658310fe58b9d27e77d3204e3998295943be",
+      "bytes": 8888
+    },
     "transcripts/qPXrKfzo78w.md": {
       "sha256": "32231b4515df2980ac244bb8f4922e3c939ca765147e7bf67573f36bcae3ef02",
       "bytes": 20573
@@ -912,7 +920,7 @@
       "bytes": 18397
     }
   },
-  "publication_updated_at": "2026-12-03T08:07:32.064919+00:00",
+  "publication_updated_at": "2026-12-05T06:06:21.855246+00:00",
   "input_batches": {
     "regular-uploads": {
       "export_manifest_sha256": "5164a2e9017682944c23916b8ea8dae18125189d562fcdd29143bd944cae5dfa",
@@ -1045,6 +1053,10 @@
     "uploads-2026-12-03-3ff33737": {
       "export_manifest_sha256": "fde6ef15d52811855c6228f012d49c2245c65e51425e96e4bbc3fe414083a8c3",
       "reading_manifest_sha256": "08bcc73362bc367bf1cb5fdf789d868e3b4a7b6ae1595e3fea5e3ab07dea3b77"
+    },
+    "uploads-2026-12-05-b6f9a8e0": {
+      "export_manifest_sha256": "fc9d630f8a250709a8f293587776ab08b23144c5dfc62907d9bf9b2761c68aa0",
+      "reading_manifest_sha256": "d3f1d5ff4c98088c0ea19d007caa0c5d880263e9d9fad31165169f769fecaa0f"
     }
   },
   "baseline_input_sha256": {

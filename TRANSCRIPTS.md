@@ -1,7 +1,9 @@
 # All transcripts
 
-193 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+195 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-04 — [\*NEW\* Level 1 Strat is OP into Akali!!](transcripts/qPDMMIs_YiM.md) — Akali (Top).
+- 2026-12-03 — [THERE WAS NOTHING THEY COULD DO VS TEEMO](transcripts/JyZFcVUWA50.md).
 - 2026-12-02 — [I GOT A PENTAKILL ON TEEMO???](transcripts/Vs9FZ7M2qk4.md) — Janna (Top).
 - 2026-12-01 — [How to Handle a Counterpick AND Jungler Camping Top](transcripts/13OqlBWv9cs.md) — Olaf (Top).
 - 2026-11-30 — [This One Trick Makes the Malphite Lane SO EASY!!](transcripts/uXTG3WcmErc.md) — Malphite (Top).
