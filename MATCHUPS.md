@@ -504,6 +504,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Volibear
 
+- 2026-12-05 · **Top** · [Thebausffs meets the Rank 1 Teemo...](transcripts/4ScMy92SJgg.md#p-2da6011bd97a759c084d0200e76fcdd8331c59be3ca3b3665072e2583e57749b) · video 00:00–24:09.
 - 2026-09-13 · **Top** · [Rank 1 Volibear Top Could Not Handle My Teemo!!](transcripts/V7pDSzs6tJo.md#p-fd4587b945e2d818974f515b6ffa26046811e4d9d491c3866a3b7c4c91589c9f) · video 00:00–26:11.
 
 <a id="matchup-warwick"></a>

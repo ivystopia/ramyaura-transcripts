@@ -2,24 +2,24 @@
   "schema_version": 2,
   "publication_created_at": "2026-09-17T16:10:50.729606+00:00",
   "counts": {
-    "videos": 195,
-    "passage_records": 8291,
-    "nonempty_spoken_passages": 8290,
-    "videos_with_spoken_text": 194,
-    "audio_hours": 89.55908067,
-    "terminology_corrections": 1691,
-    "corrected_passages": 1201,
+    "videos": 196,
+    "passage_records": 8292,
+    "nonempty_spoken_passages": 8291,
+    "videos_with_spoken_text": 195,
+    "audio_hours": 89.96176984,
+    "terminology_corrections": 1692,
+    "corrected_passages": 1202,
     "known_unresolved_terminology_candidates": 165,
     "visual_caption_groups": 190,
     "assistant_visual_checks": 6,
-    "matchup_encounters": 204,
+    "matchup_encounters": 205,
     "opponents": 69
   },
   "upload_date_range": [
     "2025-06-17",
-    "2026-12-04"
+    "2026-12-05"
   ],
-  "source_snapshot": "Regular uploads checked 2026-12-05; automated daily additions, excluding livestreams and Shorts.",
+  "source_snapshot": "Regular uploads checked 2026-12-06; automated daily additions, excluding livestreams and Shorts.",
   "text_preservation": "Corrected and original passage text copied byte-for-byte as UTF-8 strings. Every correction sequence was replayed and checked during export.",
   "publication_transform": "Allowlisted public metadata; local paths, API request identifiers, private review correspondence, personal reviewer identity, and media excluded. Source hashes and public evidence URLs retained.",
   "files": {
@@ -48,15 +48,15 @@
       "bytes": 31592
     },
     "MATCHUPS.md": {
-      "sha256": "11244d7ce722b7be661f717c51e6875f4b692f66d7be5e7bf650e0fb66c54fb4",
-      "bytes": 43919
+      "sha256": "802bf7a23c386eee6f27304927aa26af04060ea96a0b0f6a97488161caff1c79",
+      "bytes": 44104
     },
     "NOTICE.md": {
       "sha256": "569c4918cc50ed33e7d26b0677f0d4d68989d7a599e52d12b426b718e5c36291",
       "bytes": 1132
     },
     "README.md": {
-      "sha256": "3865e6a9de78b7d56b7b237c44645779cf4afc23f401f31253eeffc8cdeee356",
+      "sha256": "58dbe8a37703abca6eb33f69f457c1c03ff868adf8a189c801ed293eefdc4dca",
       "bytes": 6750
     },
     "SCHEMA.md": {
@@ -64,8 +64,8 @@
       "bytes": 9491
     },
     "TRANSCRIPTS.md": {
-      "sha256": "a94f5a85689c10e4149b78485c3a0219fb9bdec9803f4d5d8fa9743100a03c8f",
-      "bytes": 21094
+      "sha256": "2e8867cc7b7d981915f7ceac27f50896da542191a6ed65d4e96fdfe092e362c5",
+      "bytes": 21198
     },
     "data/concept-annotations.jsonl": {
       "sha256": "2075924fae0e264a6216ef7735cb66eb6eb55c55e866ee9cba692b0be589db80",
@@ -76,12 +76,12 @@
       "bytes": 8701
     },
     "data/corpus.jsonl": {
-      "sha256": "5e562826a7c36df1330d2f669ceefb5e9b42c26c0c85f712b0f43baaafb8eaca",
-      "bytes": 17710852
+      "sha256": "eab1b204a9b4024c5f7eda8ab237f84ab1c9946f645cdae8fa33f484f07d1267",
+      "bytes": 17741070
     },
     "data/sources.jsonl": {
-      "sha256": "cdc6d893544783332294fca15b3b26c9430322cf0b1735ddf86dbc800dd21f1b",
-      "bytes": 340363
+      "sha256": "f9c05506f8f280ca69ae9f1eda18505e8065a6f6ae76bca70c5b93ad7b3f3ad4",
+      "bytes": 342228
     },
     "data/visual-caption-checks.jsonl": {
       "sha256": "bcfc86a95b04ea729dba5fba78475c77ff89c312b296e968c932117a1a5d92a6",
@@ -210,6 +210,10 @@
     "transcripts/4S8OfAPXReo.md": {
       "sha256": "064d02256823dc411a4018d09be7f1a5756ac38301d9d1515b7d4f5304200d97",
       "bytes": 14349
+    },
+    "transcripts/4ScMy92SJgg.md": {
+      "sha256": "f2e48db733adbc0d9e2ece187b19a7ae27613c4564a1cbe225a14f43be194640",
+      "bytes": 15205
     },
     "transcripts/4qJnHDztx-E.md": {
       "sha256": "ef900457e4a6259ddf9b1812c675d69e7ee9094b1273e385e8e4edc2f02bbe60",
@@ -920,7 +924,7 @@
       "bytes": 18397
     }
   },
-  "publication_updated_at": "2026-12-05T06:06:21.855246+00:00",
+  "publication_updated_at": "2026-12-06T06:01:30.834783+00:00",
   "input_batches": {
     "regular-uploads": {
       "export_manifest_sha256": "5164a2e9017682944c23916b8ea8dae18125189d562fcdd29143bd944cae5dfa",
@@ -1057,6 +1061,10 @@
     "uploads-2026-12-05-b6f9a8e0": {
       "export_manifest_sha256": "fc9d630f8a250709a8f293587776ab08b23144c5dfc62907d9bf9b2761c68aa0",
       "reading_manifest_sha256": "d3f1d5ff4c98088c0ea19d007caa0c5d880263e9d9fad31165169f769fecaa0f"
+    },
+    "uploads-2026-12-06-c8ca42cb": {
+      "export_manifest_sha256": "a84110e0a5bd48cfc66a8a5f0cb845292c72297636dcf0011ba9d40c04aa6cb3",
+      "reading_manifest_sha256": "2b806a37379e2f10242aa4615ee4a9d2c2b45b3680a4947712480bee0f402179"
     }
   },
   "baseline_input_sha256": {
