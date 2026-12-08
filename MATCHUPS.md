@@ -536,6 +536,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Yorick
 
+- 2026-12-07 · **Top** · [HAPPY ELF TEEMO IS MY NEW FAVOURITE SKIN!!](transcripts/25PYisLooAA.md#p-d4bc5c426463a098574decee54c914d6c8042f407d223eee1230eb016e0256d1) · video 00:00–37:27.
 - 2026-04-07 · **Top** · [WORLDS FINALIST GETS THE TEEMO TOP EXPERIENCE...](transcripts/TGolg24kEU0.md#p-18bf9b141809368b982b697cecbacdef3ccd01efb497f36caaf164be4296e725) · video 00:00–24:29.
 - 2026-03-14 · **Top** · [MY 2000 LP MID COULD NOT BELIEVE THIS TEEMO CARRY](transcripts/X_Pu2X7WT3s.md#p-02779b209dd66f995eab409d966434fb485a7bd95db8d432c5e918d56f0aacbc) · video 00:00–23:42.
 
