@@ -370,6 +370,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Ryze
 
+- 2026-12-08 · **Top** · [HE COULDN'T EVEN REACH HIS TOWER...](transcripts/6iehpDrMWPM.md#p-f82704bf070e89f10bc120f90ca4a4afcf9aacb6756ed3d38b1122a1c3f49abc) · video 00:00–20:05.
 - 2026-08-12 · **Top** · [TEEMO LEVEL 1 CHEESE STILL WORKS IN HIGH ELO!!](transcripts/m_KxTTvJg-I.md#p-c362107e68b77ce6df221f52f4ebda8884e6c0fa98b5d8835c158ec64f9434d1) · video 00:00–25:27.
 - 2026-08-05 · **Top** · [TEEMO LEVEL 1 CHEESE VS FNATIC TOPLANER](transcripts/vy85lxv42VM.md#p-5e10f8a9688ee46846a3902e16bdd8286f5082040eda75e4e19c6e6cba590db6) · video 00:00–30:21.
 - 2026-07-02 · [LEC TOPLANER GETS THE TEEMO TOP EXPERIENCE...](transcripts/WVEviT8Mbl0.md#p-510c827adb84208e25bf6c9ec5f54aaa7e34c3dddee28debe5759b7e82e0be15) · video 00:00–33:09.
