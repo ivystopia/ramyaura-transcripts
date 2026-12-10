@@ -1,7 +1,8 @@
 # All transcripts
 
-198 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+199 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-09 — [How to Carry a Losing Team as Teemo!!](transcripts/Oa6LY3CXtyg.md) — Gwen (Top).
 - 2026-12-08 — [HE COULDN'T EVEN REACH HIS TOWER...](transcripts/6iehpDrMWPM.md) — Ryze (Top).
 - 2026-12-07 — [HAPPY ELF TEEMO IS MY NEW FAVOURITE SKIN!!](transcripts/25PYisLooAA.md) — Yorick (Top).
 - 2026-12-05 — [Thebausffs meets the Rank 1 Teemo...](transcripts/4ScMy92SJgg.md) — Volibear (Top).
