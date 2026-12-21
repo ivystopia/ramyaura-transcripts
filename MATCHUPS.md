@@ -11,6 +11,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Aatrox
 
+- 2026-12-20 · **Top** · [I'VE NEVER WON THE AATROX LANE THIS HARD...](transcripts/GX4a7_mirTA.md#p-f96374868f5d07e5417609cbe172676dd22984d66830853c56ef569744f7ec09) · video 00:00–30:07.
 - 2026-07-09 · [THIS GAME LOOKED OVER, BUT WE HAD TEEMO...](transcripts/YCnaS3x2xGM.md#p-dc2827c1feecffc43db372c8bb86fbab5dd8abbcb7257843da72d9f20f0e668c) · video 00:00–32:47.
 - 2026-04-25 · [CHALLENGER AATROX CANNOT HIT A Q ON TEEMO!!](transcripts/QyayAb_vE_U.md#p-767e721822b10a6fc23008db5e917ef1a846e8c117c97439193fb21af1dd0d07) · video 00:00–22:45.
 - 2026-03-18 · **Top** · [TEEMO WITH ELDER DOES SO MUCH DAMAGE](transcripts/MlpGo5JKR-o.md#p-a9f918acc1b8bb72f9ec196e2ef1739b7a3b19236e14ac8786925fc0fc5358e2) · video 00:00–29:23.

@@ -1,7 +1,8 @@
 # All transcripts
 
-200 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+201 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-20 — [I'VE NEVER WON THE AATROX LANE THIS HARD...](transcripts/GX4a7_mirTA.md) — Aatrox (Top).
 - 2026-12-18 — [DUSK &amp; DAWN IS SO OP ON TEEMO!!](transcripts/LboII7jw_l4.md) — Camille (Top).
 - 2026-12-09 — [How to Carry a Losing Team as Teemo!!](transcripts/Oa6LY3CXtyg.md) — Gwen (Top).
 - 2026-12-08 — [HE COULDN'T EVEN REACH HIS TOWER...](transcripts/6iehpDrMWPM.md) — Ryze (Top).
