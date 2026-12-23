@@ -534,6 +534,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Yasuo
 
+- 2026-12-22 · **Top** · [0 DEATHS VS A HARD COUNTER???](transcripts/gCbhHHeNWF4.md#p-e7fc961850403b9ae0c95102dbaf03effdb936c6414993efdbb7cb42a94abe49) · video 00:00–25:16.
 - 2026-08-03 · **Top** · [BREAKING YASUO'S ANKLES WITH TEEMO](transcripts/hCVhC4qDiEc.md#p-c2f517afb07a9cc213bd3ed65270cec5de745dcbe14d2042303030b4e90edd97) · video 00:00–23:02.
 - 2026-07-20 · **Top** · [YASUO THOUGHT BRINGING EXHAUST WOULD COUNTER TEEMO...](transcripts/tltE3iZsiDI.md#p-d983f75ee1141b54b325244fd2aa237094523e5fbc50ddeb66b554352492c965) · video 00:00–25:20.
 
