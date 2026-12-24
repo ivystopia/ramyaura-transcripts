@@ -1,7 +1,8 @@
 # All transcripts
 
-203 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+204 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-23 — [MAKING THE AATROX MATCHUP LOOK EASY 😎](transcripts/7FsHGrqstTk.md) — Aatrox (Top).
 - 2026-12-22 — [0 DEATHS VS A HARD COUNTER???](transcripts/gCbhHHeNWF4.md) — Yasuo (Top).
 - 2026-12-21 — [THE ENEMY JUNGLER'S WORST NIGHTMARE...](transcripts/KcfTv3YMrGo.md) — K'Sante (Top).
 - 2026-12-20 — [I'VE NEVER WON THE AATROX LANE THIS HARD...](transcripts/GX4a7_mirTA.md) — Aatrox (Top).
