@@ -14,7 +14,12 @@ from concept_search import CHANNEL_ID, validate as validate_concepts
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE_FILES = {"site/index.html", "site/study.html", "site/transcript.html", "site/style.css", "site/library.js", ".github/workflows/pages.yml"}
+SITE_FILES = {
+    "site/index.html", "site/page.html", "site/glossary.html", "site/study.html", "site/transcript.html",
+    "site/style.css", "site/library.js", "site/reader.js", "site/search.js", "site/glossary.js",
+    "site/mark.svg", ".github/workflows/pages.yml",
+}
+SITE_IMAGES = {"site/scout.webp", "site/portraits.webp"}
 
 
 def sha(data):
@@ -111,15 +116,27 @@ def main(update_manifest=False):
     private_fields(concepts, "concepts")
     private_fields(concept_annotations, "concept_annotations")
     files = sorted(path for path in ROOT.rglob("*") if path.is_file() and ".git" not in path.relative_to(ROOT).parts and "__pycache__" not in path.parts)
+    # Local editor state is outside the edition. Fail closed in an export or if staged.
+    if (ROOT / ".serena").exists() and (ROOT / ".git").is_dir():
+        tracked = subprocess.run(["git", "ls-files", "--", ".serena"], cwd=ROOT, capture_output=True, check=True)
+        require(not tracked.stdout, "Local editor state must not be published")
+        files = [path for path in files if path.relative_to(ROOT).parts[0] != ".serena"]
     actual = {}
     patterns = [r"\bsk-[A-Za-z0-9_-]{20,}", r"\bgh[pousr]_[A-Za-z0-9]{25,}", r"\bgithub_pat_[A-Za-z0-9_]{25,}", r"-----BEGIN [A-Z ]*PRIVATE KEY-----", r"/(?:home|Users)/[A-Za-z0-9_.-]+/", r"\breq_[A-Za-z0-9]{12,}", r"\bproj_[A-Za-z0-9]{12,}", r"\b(?:pi4\.)?home\.arpa\b", r"\b(?:192\.168|10\.\d+)\.\d+\.\d+\b"]
     for path in files:
         relative = path.relative_to(ROOT).as_posix()
         require(not path.is_symlink(), f"Symlink in publication: {relative}")
-        require(path.suffix in {".md", ".jsonl", ".json", ".py"} or relative == ".gitignore" or relative in SITE_FILES, f"Unexpected publication file: {relative}")
+        require(path.suffix in {".md", ".jsonl", ".json", ".py"} or relative == ".gitignore" or relative in SITE_FILES or relative in SITE_IMAGES, f"Unexpected publication file: {relative}")
         data = path.read_bytes()
         require(len(data) < 50 * 1024 * 1024, f"Oversized file: {relative}")
-        content = data.decode("utf-8")
+        if relative in SITE_IMAGES:
+            # Permit only the two static, metadata-free WebP assets. Keep scanning for private strings.
+            require(data[:4] == b"RIFF" and int.from_bytes(data[4:8], "little") + 8 == len(data) and
+                    data[8:16] == b"WEBPVP8 " and data[23:26] == b"\x9d\x01\x2a" and
+                    int.from_bytes(data[16:20], "little") + 20 == len(data), f"Unexpected WebP contents in {relative}")
+            content = data.decode("latin-1")
+        else:
+            content = data.decode("utf-8")
         for number, pattern in enumerate(patterns):
             require(not re.search(pattern, content), f"Private data pattern {number} in {relative}; matched value withheld")
         if relative != "manifest.json":

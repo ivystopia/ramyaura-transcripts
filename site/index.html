@@ -1,33 +1,49 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Matchup library · RamyAura Field Notes</title>
-  <meta name="description" content="Find a Teemo matchup, search RamyAura’s transcripts and watch the original game.">
-  <link rel="stylesheet" href="./style.css?v={{edition}}"><script src="./library.js?v={{edition}}" defer></script>
-</head>
-<body>
-<a class="skip" href="#library">Skip to search</a>
-<header class="mast"><div class="wrap mast-inner"><a class="brand" href="./"><strong>RamyAura</strong> Field Notes</a><nav aria-label="Main"><a aria-current="page" href="./">Library</a><a href="./study.html">Study guide</a></nav></div></header>
-<main class="wrap">
-  <section class="intro"><div><p class="kicker">Teemo / Transcript archive</p><h1>Matchup library</h1><p>Find a game, search the commentary and watch the play.</p></div>
-    <dl class="stats"><div><dt>Videos</dt><dd>{{videos}}</dd></div><div><dt>Opponents</dt><dd>{{opponents}}</dd></div></dl></section>
-  <div class="layout">
-    <section id="library" aria-label="Browse and search">
-      <form id="filters" role="search"><div><label for="opponent">Opponent</label><select id="opponent" name="opponent"><option value="">All opponents</option></select></div>
-        <div><label for="query">Search spoken words</label><input id="query" type="search" name="q" placeholder="e.g. freeze, recall, blind" autocomplete="off"></div>
-      </form>
-      <div class="results-head"><h2 id="results-label" aria-live="polite">Loading recordings…</h2><button id="clear" type="button" hidden>Clear filters</button></div>
-      <div id="results"></div><button id="more" class="more" type="button" hidden>Show more</button>
-      <noscript>Browse the <a href="https://github.com/ivystopia/ramyaura-transcripts/blob/main/MATCHUPS.md">matchup index on GitHub</a> or open the study guide.</noscript>
-    </section>
-    <aside class="margin"><p class="kicker">From the study guide</p><h2>Hold the freeze?</h2>
-      <p>Darius has left for mid. You can shove the wave now, but what does that give him when he comes back?</p>
-      <a class="arrow" href="./study.html#freeze">Make your call →</a>
-      <hr><h3>Videos with several games</h3><p>Choose an opponent to jump to their game. If a passage spans two games, you can still find it by searching with “All opponents” selected.</p>
-      <a href="https://github.com/ivystopia/ramyaura-transcripts/blob/main/GLOSSARY.md">Gameplay glossary on GitHub ↗</a>
-    </aside>
+<header class="intro">
+  <div>
+    <h1>Transcript archive</h1>
+    <ul class="stats">
+      <li><svg aria-hidden="true"><use href="#ico-videos"/></svg>$videos videos</li>
+      <li><svg aria-hidden="true"><use href="#ico-time"/></svg>$duration</li>
+      <li><svg aria-hidden="true"><use href="#ico-swords"/></svg>$opponents opponents</li>
+    </ul>
   </div>
-</main>
-<footer><div class="wrap">A free community archive of <a href="https://www.youtube.com/channel/UChk2Zu5h5yJ9BBD4VS-_chQ">RamyAura’s videos</a>. <a href="https://github.com/ivystopia/ramyaura-transcripts">Transcripts and corrections ↗</a></div></footer>
-</body></html>
+</header>
+<form id="filters" role="search">
+  <div class="search-box">
+    <svg aria-hidden="true"><use href="#ico-search"/></svg>
+    <input id="query" type="search" name="q" placeholder="Search transcripts, titles or champions…" aria-label="Search transcripts, titles or champions" autocomplete="off" maxlength="180" aria-keyshortcuts="/">
+    <kbd>/</kbd>
+  </div>
+  <div class="picker">
+    <svg aria-hidden="true"><use href="#ico-swords"/></svg>
+    <select id="opponent" name="opponent" aria-label="Matchup"><option value="">All matchups</option>$options</select>
+    <svg aria-hidden="true"><use href="#ico-down"/></svg>
+  </div>
+  <div class="picker">
+    <svg aria-hidden="true"><use href="#ico-role"/></svg>
+    <select id="role" name="role" aria-label="Role"><option value="">All roles</option>$roles<option value="unknown">Unspecified</option></select>
+    <svg aria-hidden="true"><use href="#ico-down"/></svg>
+  </div>
+</form>
+<div id="term" hidden></div>
+<section class="library" aria-labelledby="results-label">
+  <div class="results-head">
+    <div>
+      <h2 id="results-label" aria-live="polite">All transcripts</h2>
+      <button id="clear" hidden>Clear filters</button>
+    </div>
+    <div class="picker sort">
+      <svg aria-hidden="true"><use href="#ico-sort"/></svg>
+      <select id="sort" name="sort" aria-label="Sort results">
+        <option value="">Newest first</option><option value="old">Oldest first</option>
+        <option value="long">Longest first</option><option value="short">Shortest first</option>
+      </select>
+      <svg aria-hidden="true"><use href="#ico-down"/></svg>
+    </div>
+  </div>
+  <div id="results"><noscript><a href="https://github.com/ivystopia/ramyaura-transcripts/blob/main/TRANSCRIPTS.md">Browse all transcripts on GitHub</a></noscript></div>
+  <nav id="pages" aria-label="Transcript pages" hidden></nav>
+</section>
+<p class="note">Machine transcripts may contain errors. Dates refer to uploads. The patch each game was played on is unknown.</p>
+<script type="application/json" id="terms">$terms</script>
+$offline

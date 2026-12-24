@@ -2,17 +2,21 @@
 
 Searchable, timestamped transcripts of **204 regular YouTube uploads by RamyAura**, covering **93.81 hours** of Teemo gameplay and discussion. Shared free of charge with RamyAura's permission; his agreement to sharing is conditional on it being free.
 
-**[Search the matchup library](https://ivystopia.github.io/ramyaura-transcripts/)** · **[Browse by matchup](MATCHUPS.md)** · **[Browse all videos](TRANSCRIPTS.md)** · **[Gameplay glossary](GLOSSARY.md)** · **[Download the complete repository](https://github.com/ivystopia/ramyaura-transcripts/archive/refs/heads/main.zip)**
+**[Search the transcripts](https://ivystopia.github.io/ramyaura-transcripts/)** · **[Browse by matchup](MATCHUPS.md)** · **[Browse all videos](TRANSCRIPTS.md)** · **[Gameplay glossary](GLOSSARY.md)** · **[Download the complete repository](https://github.com/ivystopia/ramyaura-transcripts/archive/refs/heads/main.zip)**
 
 Original creator: **RamyAura** — https://www.youtube.com/channel/UChk2Zu5h5yJ9BBD4VS-_chQ · https://www.twitch.tv/ramyaura
 
 ## Read the transcripts
 
-Open the [matchup library](https://ivystopia.github.io/ramyaura-transcripts/) to read a transcript, share a passage or watch its game on YouTube. You can also choose an opponent in [MATCHUPS.md](MATCHUPS.md), or a video in [TRANSCRIPTS.md](TRANSCRIPTS.md). Each transcript has its original title, publication date, recorded opponent and role where established, and links to the relevant moments on YouTube. For uploads containing multiple games, the matchup index links into the appropriate game.
+Open the [transcript archive](https://ivystopia.github.io/ramyaura-transcripts/) to read a transcript, share a passage or watch its game on YouTube. You can also choose an opponent in [MATCHUPS.md](MATCHUPS.md), or a video in [TRANSCRIPTS.md](TRANSCRIPTS.md). Each transcript has its original title, publication date, recorded opponent and role where established, and links to the relevant moments on YouTube. For uploads containing multiple games, the matchup index links into the appropriate game.
 
 The collection contains 203 videos with detected speech and one guide presented as on-screen text. The latter has a separately labelled OCR transcript. Livestreams and Shorts are outside this snapshot. Collection last updated on **2026-12-24**, including regular uploads published through **2026-12-23**. New regular uploads are checked daily at 06:00 Europe/London; see [Automation](AUTOMATION.md).
 
-The [gameplay glossary](GLOSSARY.md) explains **19 recurring terms**, starting with [level one cheese](GLOSSARY.md#level-one-cheese), then XP denial, wave control, cheater recalls, trading and sustain, shadowing, priority, team timing and shroom setup. Each entry links to examples of Ramy using the concept. Editorial explanations stay separate from transcript wording, and patch-sensitive interactions such as the Dusk and Dawn trick are explicitly qualified.
+The [searchable glossary](https://ivystopia.github.io/ramyaura-transcripts/glossary.html) explains **19 recurring terms**, including [level one cheese](GLOSSARY.md#level-one-cheese), XP denial, wave control, cheater recalls, trading and sustain, shadowing, priority, team timing and shroom setup. Each entry links to examples of Ramy using the concept. Editorial explanations stay separate from transcript wording, and patch-sensitive interactions such as the Dusk and Dawn trick are explicitly qualified.
+
+Search for a phrase, title or champion. Choose a matchup to limit the results to games against that champion. A passage that crosses a game boundary stays in the full transcript. Select an excerpt to jump to its highlighted words, or a time to open the original video. Use **/** to focus search and **Enter** or **Shift+Enter** to move between matches in the reader. The link beside a timestamp copies a direct link to that passage.
+
+To read and search offline, run `python3 scripts/build_pages.py ../ramyaura-reader --offline` from the repository root and open `../ramyaura-reader/index.html`. The normal Pages build loads the full text only when you search. Both versions use the same published data and require no model calls.
 
 ## For search and future AI use
 

@@ -1,5 +1,8 @@
 """Keep the published reader linked to the correct game and transcript passage."""
+from collections import defaultdict
+from html import escape
 import json
+import re
 from pathlib import Path
 import sys
 import tempfile
@@ -51,3 +54,53 @@ class ReaderTests(unittest.TestCase):
     def test_recordings_without_an_opponent_keep_their_title(self):
         source = {'title': 'Playing the opening wave', 'kind': 'unclassified', 'encounters': []}
         self.assertEqual(build_pages.recording_label(source), source['title'])
+
+    def test_search_index_reaches_every_recording_and_correct_passage(self):
+        indexed = defaultdict(set)
+        for key, row in self.passages.items():
+            indexed[row['id']].add('p-' + key)
+        for video in self.catalog:
+            with self.subTest(video=video['id']):
+                reader = (self.site / 'transcripts' / (video['id'] + '.html')).read_text()
+                self.assertTrue(indexed[video['id']])
+                self.assertCountEqual(re.findall(r'class="passage" id="([^"]+)"', reader), indexed[video['id']])
+                self.assertIn(escape(video['original']), reader)
+                self.assertGreater(video['duration'], 0)
+                if video['coarse']:
+                    self.assertIn('several minutes', reader)
+        for row in build_pages.records('visual-captions.jsonl'):
+            passage = self.passages['ocr-' + row['frame_sha256']]
+            self.assertEqual((passage['id'], passage['text']), (row['video_id'], row['text']))
+
+    def test_glossary_keeps_published_entries_and_all_their_example_links(self):
+        source = (build_pages.ROOT / 'GLOSSARY.md').read_text()
+        glossary = (self.site / 'glossary.html').read_text()
+        terms = re.findall(r'<a id="([\w-]+)"></a>\s+## ', source)
+        self.assertCountEqual(re.findall(r'<article id="([^"]+)"', glossary), terms)
+        for anchor in re.findall(r'href="#([^"]+)"', glossary):
+            self.assertIn(f'id="{anchor}"', glossary)
+        references = re.findall(r'\(transcripts/([\w-]+)\.md#p-([a-f0-9]+)\)', source)
+        self.assertTrue(references)
+        self.assertCountEqual(re.findall(r'href="\./transcripts/([\w-]+)\.html#p-([a-f0-9]+)"', glossary), references)
+        for video, key in references:
+            self.assertEqual(self.passages[key]['id'], video)
+        self.assertIn('does not establish that the interaction works on the current patch', glossary)
+
+    def test_page_controls_have_unique_ids_and_no_study_navigation(self):
+        for filename in ('index.html', 'glossary.html', 'transcripts/-QCM7ZLOu1Q.html'):
+            page = (self.site / filename).read_text()
+            ids = re.findall(r'\bid="([^"]+)"', page)
+            self.assertEqual(len(ids), len(set(ids)))
+            self.assertNotIn('study.html', page)
+            for local in re.findall(r'(?:src|href)="(\.{1,2}/[^?#"]+)', page):
+                self.assertTrue((self.site / filename).parent.joinpath(local).is_file(), local)
+
+    def test_offline_search_contains_the_same_data_without_executable_markup(self):
+        self.assertNotIn('</script>', build_pages.compact_json({'title': '</script><script>'}))
+        with tempfile.TemporaryDirectory() as directory:
+            build_pages.build(Path(directory), offline=True)
+            html = (Path(directory) / 'index.html').read_text()
+            for name in ('catalog', 'passages'):
+                pattern = f'<script type="application/json" id="{name}">(.*?)</script>'
+                self.assertNotRegex((self.site / 'index.html').read_text(), pattern)
+                self.assertEqual(re.search(pattern, html)[1], (self.site / (name + '.json')).read_text())

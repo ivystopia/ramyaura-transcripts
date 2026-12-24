@@ -1,23 +1,32 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>$label · RamyAura Field Notes</title>
-  <meta name="description" content="$description">
-  <link rel="stylesheet" href="../style.css?v={{edition}}">
-</head>
-<body>
-<a class="skip" href="#reading">Skip to $section_name</a>
-<header class="mast"><div class="wrap mast-inner"><a class="brand" href="../"><strong>RamyAura</strong> Field Notes</a><nav aria-label="Main"><a href="../">Library</a><a href="../study.html">Study guide</a></nav></div></header>
-<main class="wrap reader">
-  <header class="reader-intro"><p class="kicker">$kind · <time datetime="$date">$display_date</time></p>
-    <h1>$label</h1>$original_title
-    <a href="$video_url">Watch on YouTube · $duration</a>
+<article class="reader">
+  <a class="back" href="../index.html"><svg aria-hidden="true"><use href="#ico-arrow"/></svg>All transcripts</a>
+  <header class="reader-intro">
+    <div class="record">
+      $portraits
+      <div><h1>$label</h1>$original_title</div>
+    </div>
+    <div class="byline">
+      <time datetime="$date"><svg aria-hidden="true"><use href="#ico-calendar"/></svg>$display_date</time>
+      <span><svg aria-hidden="true"><use href="#ico-time"/></svg>$duration</span>
+      $role
+      <a href="$video_url"><svg aria-hidden="true"><use href="#ico-yt"/></svg>Watch on YouTube</a>
+    </div>
   </header>
   $chapters
-  <section id="reading"><h2>$section_name</h2><p class="reading-note">$note</p>
-    $passages
+  <section id="reading">
+    <h2>$section_name</h2>
+    <p class="note">$note The recording patch is unknown.</p>
+    <div id="finder" hidden role="search">
+      <div class="search-box">
+        <svg aria-hidden="true"><use href="#ico-search"/></svg>
+        <input type="search" id="query" placeholder="Find in this transcript" aria-label="Find in this transcript" autocomplete="off" maxlength="180" aria-keyshortcuts="/">
+        <span id="position" role="status"></span>
+        <button id="prev" aria-label="Previous match" title="Previous (Shift + Enter)" disabled><svg aria-hidden="true"><use href="#ico-down"/></svg></button>
+        <button id="next" aria-label="Next match" title="Next (Enter)" disabled><svg aria-hidden="true"><use href="#ico-down"/></svg></button>
+      </div>
+    </div>
+    <div id="text">$passages</div>
   </section>
-</main>
-<footer><div class="wrap"><a href="../">Browse the matchup library</a> · <a href="$source_url">Transcript notes on GitHub</a></div></footer>
-</body></html>
+  <div class="end-links"><a href="#main">Back to top</a><a href="$source_url">Transcript notes on GitHub <svg aria-hidden="true"><use href="#ico-out"/></svg></a></div>
+  <span id="copy-status" role="status"></span>
+</article>

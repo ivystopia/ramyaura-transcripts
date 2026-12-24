@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title · RamyAura</title>
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#fbfaf5">
+  <link rel="icon" href="$base/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="$base/style.css?v=$edition">
+  <script src="$base/search.js?v=$edition" defer></script>
+  <script src="$base/$script.js?v=$edition" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="ico-archive" viewBox="0 0 24 24"><path d="M4 8h16v12H4zM3 4h18v4H3zM10 12h4"/></symbol>
+  <symbol id="ico-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+  <symbol id="ico-yt" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M23.4 6.45a3.02 3.02 0 0 0-2.12-2.14C19.4 3.8 12 3.8 12 3.8s-7.4 0-9.28.51A3.02 3.02 0 0 0 .6 6.45C.1 8.34.1 12 .1 12s0 3.66.5 5.55a3.02 3.02 0 0 0 2.12 2.14C4.6 20.2 12 20.2 12 20.2s7.4 0 9.28-.51a3.02 3.02 0 0 0 2.12-2.14c.5-1.89.5-5.55.5-5.55s0-3.66-.5-5.55ZM9.6 15.55v-7.1L16 12z"/></symbol>
+  <symbol id="ico-out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+  <symbol id="ico-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="ico-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 1.8"/></symbol>
+  <symbol id="ico-swords" viewBox="0 0 24 24"><path d="m3 3 4 1 12 13-2 2L4 7zm12 17 5-5m-2 3 3 3M14.5 7.7 17 4l4-1-1 4-3.3 3.2M7.5 13.5 5 17l2 2 3.4-3.2M4 15l5 5m-3-2-3 3"/></symbol>
+  <symbol id="ico-role" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 15 15 4M9 20 21 9M3 4l5 5m8 6 5 5"/></symbol>
+  <symbol id="ico-videos" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path fill="currentColor" stroke="none" d="M10 8.5v7l5.5-3.5Z"/></symbol>
+  <symbol id="ico-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 3v4m8-4v4"/></symbol>
+  <symbol id="ico-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="ico-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="ico-sort" viewBox="0 0 24 24"><path d="M3 6h11M3 11h8m-8 5h5m10-11v14m-4-4 4 4 4-4"/></symbol>
+  <symbol id="ico-chain" viewBox="0 0 24 24"><path d="M9 15l6-6m-5 0 4-4a4 4 0 1 1 5 5l-4 4m-1 1-4 4a4 4 0 1 1-5-5l4-4"/></symbol>
+</svg>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="$base/index.html"><img src="$base/mark.svg" alt="" width="40" height="40">RamyAura</a>
+    <nav aria-label="Main">
+      <a $archive_nav href="$base/index.html"><svg aria-hidden="true"><use href="#ico-archive"/></svg>Transcripts</a>
+      <a $glossary_nav href="$base/glossary.html"><svg aria-hidden="true"><use href="#ico-book"/></svg>Glossary</a>
+    </nav>
+    <a class="channel" href="https://www.youtube.com/channel/UChk2Zu5h5yJ9BBD4VS-_chQ" aria-label="RamyAura on YouTube"><svg aria-hidden="true"><use href="#ico-yt"/></svg><span>YouTube</span><svg aria-hidden="true"><use href="#ico-out"/></svg></a>
+  </div>
+</header>
+<main class="wrap" id="main">
+$content
+</main>
+<footer><div class="wrap">
+  <span>Free community archive shared with RamyAura’s permission.</span>
+  <span><a href="https://github.com/ivystopia/ramyaura-transcripts/blob/main/NOTICE.md">Credits</a><a href="https://github.com/ivystopia/ramyaura-transcripts/issues">Report a correction</a><a href="https://github.com/ivystopia/ramyaura-transcripts">GitHub <svg aria-hidden="true"><use href="#ico-out"/></svg></a></span>
+</div></footer>
+</body>
+</html>
