@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=bJvJnIzkc-8&t=0s
 
-> Yo, Monster, what's up, bro? Good luck. Bro, the thing is, I actually knew it was Yi top, even though, like, it's Camille, just because of the swap. Like, why would you pick Yi last, last pick when you're red side? If you picked it earlier, I would have assumed it's Camille top, and I would have not taken these runes. But I was like, it's gotta be Monster. Anyway, good luck, bro. Good luck. All right, let's go. This is gonna be a banger. We're playing against Rami on the Teemo, probably the best Teemo on the EUW server, to be honest. He's going bomb plating as well,
+> Yo, Monster, what's up, bro? Good luck. Bro, the thing is, I actually knew it was Yi top, even though, like, it's Camille, just because of the swap. Like, why would you pick Yi last, last pick when you're red side? If you picked it earlier, I would have assumed it's Camille top, and I would have not taken these runes. But I was like, it's gotta be Monster. Anyway, good luck, bro. Good luck. All right, let's go. This is gonna be a banger. We're playing against Ramy on the Teemo, probably the best Teemo on the EUW server, to be honest. He's going bomb plating as well,
 
 <a id="p-aa8bcf481b428e21fe887c84b31fbed97916ac4afece65b463d5178d479b8981"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=bJvJnIzkc-8&t=1317s
 
 https://www.youtube.com/watch?v=bJvJnIzkc-8&t=1347s
 
-> Harvest, I never go Dark Harvest on top lane because you just need PTA. You get way more value out of PTA in lane. Like, look how much damage my PTA's done, 1.5k. Dark Harvest could never. And Yi honestly would be able to 1v1 me the whole game if I had Dark Harvest and not PTA, I think. And just in general, even the easy matchups, you get more value out of PTA than Dark Harvest, I'd say. We do need to recall and buy our Zhonya's because we did use our seekers, but I want to quickly throw some shrooms here before Baron. It's a bit unlucky that we didn't
+> Harvest, I never go Dark Harvest on top lane because you just need PTA. You get way more value out of PTA in lane. Like, look how much damage my PTA's done, 1.5k. Dark Harvest could never. And Yi honestly would be able to 1v1 me the whole game if I had Dark Harvest and not PTA, I think. And just in general, even the easy matchups, you get more value out of PTA than Dark Harvest, I'd say. We do need to recall and buy our Zhonya's because we did use our Seeker's, but I want to quickly throw some shrooms here before Baron. It's a bit unlucky that we didn't
 
 <a id="p-0d84087a71b5bfcad79894e0fd791b63a0241bd811a9f006be7097062cf6eff6"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=bJvJnIzkc-8&t=1647s
 
 https://www.youtube.com/watch?v=bJvJnIzkc-8&t=1677s
 
-> Varus and Sona are the wave clearers. These guys don't have wave clear. I blinded the minion. I'm sorry. At least you have Sonyas. I blinded the minion and so did Camille. All right, GGs. GG, well played. Very nice. Yeah, I think support would be Dark Harvest or Aery. I think mostly Dark Harvest. I'm not sure, to be honest, what they build now, the support players. Well played to Monster and well played to Zed.
+> Varus and Sona are the wave clearers. These guys don't have wave clear. I blinded the minion. I'm sorry. At least you have Zhonya's. I blinded the minion and so did Camille. All right, GGs. GG, well played. Very nice. Yeah, I think support would be Dark Harvest or Aery. I think mostly Dark Harvest. I'm not sure, to be honest, what they build now, the support players. Well played to Monster and well played to Zed.
 
 <a id="p-b1eb895e0787237bb88f150a03c1289fef3a22c2803abaac9836f13ec10347c7"></a>
 

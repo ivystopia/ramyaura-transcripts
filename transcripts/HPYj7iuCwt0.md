@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=HPYj7iuCwt0&t=720s
 
 https://www.youtube.com/watch?v=HPYj7iuCwt0&t=750s
 
-> Have I heard about Aether Lances? Of course, man. Of course I know Aether Lances. I was talking to him the other day in DMs about the new items. He said he thinks Statikk Shiv is gonna get nerfed very quickly if it is good, and so the biggest winner of next patch will be Gunblade because of the AD buffs.
+> Have I heard about Arthur Lanches? Of course, man. Of course I know Arthur Lanches. I was talking to him the other day in DMs about the new items. He said he thinks Statikk Shiv is gonna get nerfed very quickly if it is good, and so the biggest winner of next patch will be Gunblade because of the AD buffs.
 
 <a id="p-d4716632c90389417a7299afd8d2d2f47b02ce51ffb671f9aa9adb645e894d75"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=HPYj7iuCwt0&t=990s
 
 https://www.youtube.com/watch?v=HPYj7iuCwt0&t=1020s
 
-> then a bit later. If you're a bit ahead, then a bit earlier. 12, 13 minutes. Then after that you get your TP, but it's a really long cooldown, seven minutes. And if you take TP like Nodid, then your TP gets improved. It gives you a shield as well. And obviously you keep the original cooldown. Okay, I'm Rengar ulted, I think. Yep. Okay, just ulted the wave. This bush is probably warded from when Nautilus was here, to be honest. I
+> then a bit later. If you're a bit ahead, then a bit earlier. 12, 13 minutes. Then after that you get your TP, but it's a really long cooldown, seven minutes. And if you take TP like Gnar did, then your TP gets improved. It gives you a shield as well. And obviously you keep the original cooldown. Okay, I'm Rengar ulted, I think. Yep. Okay, just ulted the wave. This bush is probably warded from when Nautilus was here, to be honest. I
 
 <a id="p-3a2323748d4a95ffc6b6a31db8e9d85a67febf5aa2a67affd615e4fec76f7636"></a>
 

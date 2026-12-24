@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=jJKGOBe_E8A&t=1020s
 
 https://www.youtube.com/watch?v=jJKGOBe_E8A&t=1050s
 
-> then you're gonna have an Anivia problem. That's not my problem. I gave you the Drake, and you decided to do the camps instead, so. I think they should still be able to get it, hopefully. Draven and Lulu are walking topside, so they're not contesting. Oh, almost. Oh, he does die. All right, what do we buy? Do we buy Liandry's, I think? Unless it's something I'm forgetting of, no. Zhonya's is
+> then you're gonna have an Anivia problem. That's not my problem. I gave you the Drake, and you decided to do the camps instead, so. I think they should still be able to get it, hopefully. Draven and Lillia are walking topside, so they're not contesting. Oh, almost. Oh, he does die. All right, what do we buy? Do we buy Liandry's, I think? Unless it's something I'm forgetting of, no. Zhonya's is
 
 <a id="p-1cbe304485be3349d8795d883bf0e19db657984309fe5721062603667383bf3e"></a>
 
@@ -356,4 +356,4 @@ https://www.youtube.com/watch?v=jJKGOBe_E8A&t=1230s
 
 https://www.youtube.com/watch?v=jJKGOBe_E8A&t=1260s
 
-> Wukong. Not Skarner, because he flamed me. I mean, Wukong also flamed me, but he also was the echo from last game. But still, he spelled Michael Elise wrong. Like, it's Michael, the A is before the E.
+> Wukong. Not Skarner, because he flamed me. I mean, Wukong also flamed me, but he also was the Ekko from last game. But still, he spelled Michael Elise wrong. Like, it's Michael, the A is before the E.

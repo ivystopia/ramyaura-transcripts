@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=iiXQdU4LnDM&t=1200s
 
 https://www.youtube.com/watch?v=iiXQdU4LnDM&t=1260s
 
-> Chogath is alive. Nice.
+> Cho'Gath is alive. Nice.
 
 <a id="p-3514142b6a60cf795fc6b6253f0c7a8998c49fde1f75377a9b707756df7796aa"></a>
 

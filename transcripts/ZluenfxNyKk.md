@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=ZluenfxNyKk&t=1380s
 
 https://www.youtube.com/watch?v=ZluenfxNyKk&t=1410s
 
-> Stupid action. I think it might have killed him. Nice.
+> Stupid Akshan. I think it might have killed him. Nice.
 
 <a id="p-f1b6cf8eac2eb103eda5024d7cd01bb3e74ec60229ed5801ac202044e3271651"></a>
 

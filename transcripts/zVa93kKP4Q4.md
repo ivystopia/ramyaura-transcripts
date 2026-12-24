@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=783s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=813s
 
-> Oh, my bad. I was trying to flash away through the tower, but I was slowed. 800 gold for lock, that's so sad, man. I didn't see the lock TP. Well, like, I think they must have double TP'd, right? Nasus as well.
+> Oh, my bad. I was trying to flash away through the tower, but I was slowed. 800 gold for Locke, that's so sad, man. I didn't see the Locke TP. Well, like, I think they must have double TP'd, right? Nasus as well.
 
 <a id="p-6779869ce6bd5da52701bb8e5ae1be0927e49cf4ec58147f3c319d51a11ca334"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1113s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1143s
 
-> My bad. Mine and Skanna's bad that fight for walking that way. I should have walked bot with our team. Pantheon was vamping in to walk that way.
+> My bad. Mine and Skarner's bad that fight for walking that way. I should have walked bot with our team. Pantheon was vamping in to walk that way.
 
 <a id="p-d0210ce4b6af130426c7b586a244b40ade3dadd3667f22e1fd5be09ea6d26e1d"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1173s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1204s
 
-> My bad. Ignite didn't, he was dead actually. Nice, you hit the lock. Nice.
+> My bad. Ignite didn't, he was dead actually. Nice, you hit the Locke. Nice.
 
 <a id="p-8b8621677d65385b27f9b12b8bd084f06f16031b97b60f7ace2c7fa66f5277b1"></a>
 
@@ -388,9 +388,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1534s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1564s
 
-> They're gonna get stalled with
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> They're gonna get soul if Skarner dies.
 
 <a id="p-d37f369feb07c63f27b06c5028e964ebe3c90b579bd7e5e61a6ab9f0500b6c8d"></a>
 
@@ -478,7 +476,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1864s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1894s
 
-> Seraphine as well. She's the one that got lock killed, right? I would have died if she didn't move the lock. We did throw a little bit though. Like I threw a few times. Well played though, team. How
+> Seraphine as well. She's the one that got Locke killed, right? I would have died if she didn't move the Locke. We did throw a little bit though. Like I threw a few times. Well played though, team. How
 
 <a id="p-ca14bf4ab7e7cd774371993267b44fce6a4c9e064d269adf9651657ff0dc3208"></a>
 
@@ -486,7 +484,7 @@ https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1894s
 
 https://www.youtube.com/watch?v=zVa93kKP4Q4&t=1924s
 
-> did you kill Shyvana and Nasus? Well, I killed Shyvana at the start. She was already low. And then Nasus, I think because Skarner just CC'd him away from the tower. The Nexus, I mean. And the lock just got rooted by Peng. Poor Aegir is so tilted. I don't blame him, bro. He was like trying to win this game with losing top and losing
+> did you kill Shyvana and Nasus? Well, I killed Shyvana at the start. She was already low. And then Nasus, I think because Skarner just CC'd him away from the tower. The Nexus, I mean. And the Locke just got rooted by Peng. Poor Aegir is so tilted. I don't blame him, bro. He was like trying to win this game with losing top and losing
 
 <a id="p-2ea31afe6331fe402a76bb8050b40ac6a35e26cbf495493179161b94e334d5dc"></a>
 

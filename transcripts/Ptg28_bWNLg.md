@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=90s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=120s
 
-> Perfect. Yeah, I know he's gonna push the wave, but, like, it's too risky for me to stay. If I take a bad trade there, I am never pushing the wave in before he TPs back. Swifties and Statikk Shiv, yep, that's exactly what I'm gonna go. Although, I mean, they are four melee champs, so maybe I go Dusk and Dawn, just because of how strong it is into melee champs. Even though I'd rather Statikk Shiv for the matchup, I think I'll go Dusk and Dawn, actually. Especially also because the Andries is also really good into them, because all of them build health. So I'll go Dusk and Dawn into the Andrie, and then I can buy Bloodletter's third
+> Perfect. Yeah, I know he's gonna push the wave, but, like, it's too risky for me to stay. If I take a bad trade there, I am never pushing the wave in before he TPs back. Swifties and Statikk Shiv, yep, that's exactly what I'm gonna go. Although, I mean, they are four melee champs, so maybe I go Dusk and Dawn, just because of how strong it is into melee champs. Even though I'd rather Statikk Shiv for the matchup, I think I'll go Dusk and Dawn, actually. Especially also because Liandry's is also really good into them, because all of them build health. So I'll go Dusk and Dawn into Liandry, and then I can buy Bloodletter's third
 
 <a id="p-9ebc1ed4d325864868ad3e3c5e3a3263a673b4080e58719098a6dcb8fd716742"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=898s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=928s
 
-> All right, I have Bloodletters now. Just found a YouTube channel last night, good and fun vids, brother.
+> All right, I have Bloodletter's now. Just found a YouTube channel last night, good and fun vids, brother.
 
 <a id="p-5dce6271299a7a1e89eac9909e5f880d6d0a711e36355e98fc212ddd733a23a7"></a>
 
@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=928s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=958s
 
-> Yo, thank you, man. Appreciate it. Welcome, bro. I have red buff and I have Bloodletters now. I should be able to 1v1 this guy. Can't even get his shield. You sure you want to do this, son? I think so. Keep running, bro.
+> Yo, thank you, man. Appreciate it. Welcome, bro. I have red buff and I have Bloodletter's now. I should be able to 1v1 this guy. Can't even get his shield. You sure you want to do this, son? I think so. Keep running, bro.
 
 <a id="p-50100f0227806dc73fed31b7929988dbc12b024ed93c5304995f308466420b7f"></a>
 
@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1232s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1262s
 
-> I have to go bot, okay. Sure. Just keep the Bloodletters on M.
+> I have to go bot, okay. Sure. Just keep the Bloodletter's on M.
 
 <a id="p-82fe6c73e87196413a5747b689f3d49e4fb5463bd07b4704a45627113ae76f36"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1292s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1322s
 
-> If I position better, I wouldn’t have needed Flash. You losing that? Got the Bloodletters stacking on him.
+> If I position better, I wouldn’t have needed Flash. You losing that? Got the Bloodletter's stacking on him.
 
 <a id="p-a1fdaad789394fc1df9a3f92e449bf54aac79ee20362871b1aedd6bcbf5df335"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1322s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1352s
 
-> Okay, mid Jayce. Guys, we just gave them soul. I don’t know, they trolled. What do you mean you can’t just base like that? You guys have the same base timers as us. You can base with us. You chose not to. I
+> Okay, Mejai's. Guys, we just gave them soul. I don’t know, they trolled. What do you mean you can’t just base like that? You guys have the same base timers as us. You can base with us. You chose not to. I
 
 <a id="p-3b333ca83c93a9db98c4312bbfd19eb36f1a99b55255f020ab31e759a4261bce"></a>
 
@@ -444,7 +444,7 @@ https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1622s
 
 https://www.youtube.com/watch?v=Ptg28_bWNLg&t=1652s
 
-> Yo, can we kill this guy? We can if you come, guys. Vel'Koz finally trying to build void stuff. It's taking you a bit of time, bro. Have you seen the amount of MR they have? Maw, Force of Nature, Abyssal, Sion obviously has every MR item in the game. I think be careful. Sylas will be there.
+> Yo, can we kill this guy? We can if you come, guys. Vel'Koz finally trying to build Void Staff. It's taking you a bit of time, bro. Have you seen the amount of MR they have? Maw, Force of Nature, Abyssal, Sion obviously has every MR item in the game. I think be careful. Sylas will be there.
 
 <a id="p-b6d63ff7dd6d987be31bf44bd83b1b3d7d945d719caf192fc58b4310248a1b1a"></a>
 

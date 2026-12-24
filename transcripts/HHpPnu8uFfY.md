@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=HHpPnu8uFfY&t=30s
 
 https://www.youtube.com/watch?v=HHpPnu8uFfY&t=60s
 
-> it's, uh, it's not transparent for a reason. That's all I'll say. Rare Rammy perfect CSing.
+> it's, uh, it's not transparent for a reason. That's all I'll say. Rare Ramy perfect CSing.
 
 <a id="p-1e89da355a24ee106db39061070fc0ceba05b0ab2338a6a5e7ba81eab76398de"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=HHpPnu8uFfY&t=660s
 
 https://www.youtube.com/watch?v=HHpPnu8uFfY&t=690s
 
-> this is big. Nice. If we get Drake as well, it's massive. I could push top and go to Drake as well, or go mid. Oh, he stayed. He didn't know if I was in this, cheesing him.
+> this is big. Nice. If we get Drake as well, it's massive. I could push top and go to Drake as well, or go mid. Oh, he stayed. He didn't know if I was invis, cheesing him.
 
 <a id="p-dd3e43f02443a8d265b4635e5a0be0961ce268fe3118119bf0ef12524bbafc9b"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=HHpPnu8uFfY&t=1200s
 
 https://www.youtube.com/watch?v=HHpPnu8uFfY&t=1230s
 
-> Dragon mid, guys. Dragon's on, yes. Thinking Zhonya's. I'm gonna go Magi's, whatever. I'm not gonna buy anyway. Yo, Opos, what's up? Hey, by the way, is your name Opos? Like, is it pronounced Opos or Opos?
+> Dragon mid, guys. Dragon's on, yes. Thinking Zhonya's. I'm gonna go Mejai's, whatever. I'm not gonna buy anyway. Yo, Opos, what's up? Hey, by the way, is your name Opos? Like, is it pronounced Opos or Opos?
 
 <a id="p-127df37aa541f87e3fc095cf6a059d1e7687209526ee8715913bf04f101cb519"></a>
 

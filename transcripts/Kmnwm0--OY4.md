@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=Kmnwm0--OY4&t=660s
 
 https://www.youtube.com/watch?v=Kmnwm0--OY4&t=690s
 
-> have top priority, Belveth's able to invade and do whatever she wants, even though she's weaker than Naafiri. Nice, I got her wolf. The big one. What is she looking for? Is she going to take Vayne's farm? Yep. Fantastic. Wow,
+> have top priority, Bel'Veth's able to invade and do whatever she wants, even though she's weaker than Naafiri. Nice, I got her wolf. The big one. What is she looking for? Is she going to take Vayne's farm? Yep. Fantastic. Wow,
 
 <a id="p-90b584988c95b012f8b830f7e55e15fea1201e80b0f25a0c886e185707f893e8"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=Kmnwm0--OY4&t=840s
 
 https://www.youtube.com/watch?v=Kmnwm0--OY4&t=870s
 
-> But if Naafiri or Taliyah come, yeah, then I won't get it. Come on, Bove. All right, got Exhaust and Ignite out. Do I beat this guy 1v1? I mean, I think I do.
+> But if Naafiri or Taliyah come, yeah, then I won't get it. Come on, Bel'Veth. All right, got Exhaust and Ignite out. Do I beat this guy 1v1? I mean, I think I do.
 
 <a id="p-402ab529466e6bfc9deafee145116204d25db1770354f993f18aee2bbcff46f2"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=Kmnwm0--OY4&t=900s
 
 https://www.youtube.com/watch?v=Kmnwm0--OY4&t=930s
 
-> for Fury. I've got a good feeling about today. I
+> for Naafiri. I've got a good feeling about today. I
 
 <a id="p-3d25382b8b365d5909fec3f3da99db988cf33846219ef224b641dc6d8fc03770"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=Kmnwm0--OY4&t=1020s
 
 https://www.youtube.com/watch?v=Kmnwm0--OY4&t=1050s
 
-> for the fury. I'll kill Vayne and then I can TP to Drake if needed. Okay, I'm not gonna kill Vayne. Never mind, I will. Shouldn't E move for some reason. I can't TP to that, guys. I don't know why you fight there when Drake is up.
+> for Naafiri. I'll kill Vayne and then I can TP to Drake if needed. Okay, I'm not gonna kill Vayne. Never mind, I will. Shouldn't E move for some reason. I can't TP to that, guys. I don't know why you fight there when Drake is up.
 
 <a id="p-d42fd1b806a3b96bf43faf79e8e13cfcc6e20e01e7628f7b4965bee1215b0c93"></a>
 

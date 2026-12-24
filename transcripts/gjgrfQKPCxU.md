@@ -84,7 +84,7 @@ https://www.youtube.com/watch?v=gjgrfQKPCxU&t=210s
 
 https://www.youtube.com/watch?v=gjgrfQKPCxU&t=240s
 
-> flash on me, because he still has flash, right? He can't proc C. Eve could also be in the bush. Okay, we see her. Highbridge is taking her raptors, which is very nice to see.
+> flash on me, because he still has flash, right? He can't proxy. Eve could also be in the bush. Okay, we see her. Hybradge is taking her raptors, which is very nice to see.
 
 <a id="p-66635f1e54921eb9615b6f133ac968098a9bb88091c250e0c4944df72bb52fcb"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1169s
 
 https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1201s
 
-> In W. I got banshees.
+> In W. I got Banshee's.
 
 <a id="p-eb6c4a1b71b75519d0677534b2165d0eb3fec99ba177f0ba089b74237a4e8743"></a>
 
@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1321s
 
 https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1351s
 
-> time, yeah, hopefully. I still need to win though for most game MVP. Gonna go Banshees next. I think maybe I could have gone Banshees there. I had the gold for Banshees. Maybe I should have because I— I'm not doing that, sorry. Not struggling with damage, right? Nice,
+> time, yeah, hopefully. I still need to win though for most game MVP. Gonna go Banshee's next. I think maybe I could have gone Banshee's there. I had the gold for Banshee's. Maybe I should have because I— I'm not doing that, sorry. Not struggling with damage, right? Nice,
 
 <a id="p-49f9020d7e489bfff8482cc85c7b57f96e33a769bb1233347056fe0a422937c2"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1411s
 
 https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1441s
 
-> buff. Eve is looking for me. She needs this to carry. I'll just keep running. We don't see her here. Now we see her. Now I get Banshees. Well, I can't, but I get MR at least. I can get this.
+> buff. Eve is looking for me. She needs this to carry. I'll just keep running. We don't see her here. Now we see her. Now I get Banshee's. Well, I can't, but I get MR at least. I can get this.
 
 <a id="p-1d32fd658292723ea033b77e22a74035ccce010418f44743eea20225baefc81d"></a>
 
@@ -460,7 +460,7 @@ https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1741s
 
 https://www.youtube.com/watch?v=gjgrfQKPCxU&t=1771s
 
-> He doesn't die. If I auto Q'd maybe, but I thought he would react to auto Q with the Zolt. No R.
+> He doesn't die. If I auto Q'd maybe, but I thought he would react to auto Q with his ult. No R.
 
 <a id="p-9a796fdc45e74279c610bde07cd409d4a9e8f9268589cfccc24a0589e82556b0"></a>
 

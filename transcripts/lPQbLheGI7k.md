@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=lPQbLheGI7k&t=1320s
 
 https://www.youtube.com/watch?v=lPQbLheGI7k&t=1350s
 
-> I'm actually, like, focusing a bit because we just kind of threw the game a little bit, but we recovered it by ganking Atakan. Oh, someone ran in my shroom. Nice. Okay, I'm three levels up on this guy. No way he beats me. All
+> I'm actually, like, focusing a bit because we just kind of threw the game a little bit, but we recovered it by getting Atakhan. Oh, someone ran in my shroom. Nice. Okay, I'm three levels up on this guy. No way he beats me. All
 
 <a id="p-a95d9191d8ad4d1491346d17f88e8986a73f81b682567b1f6164caaeeb764b2f"></a>
 

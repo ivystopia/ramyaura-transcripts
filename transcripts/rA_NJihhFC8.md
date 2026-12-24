@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=rA_NJihhFC8&t=0s
 
-> Camille top. Good tabbies game, by the way. Camille, Kha'Zix and Aphelios. Okay, okay, okay, okay, okay. We have Camille matchup, very easy matchup for Teemo in the 1v1. The problem is it's never a 1v1, especially in high elo. Like, this game is really high elo. I'm gonna get camped, right? Oh, but they have Kalista as well, with Azap and Peng. Like, this matchup is really good for me. I don't know who the Camille is, by the way. Who does it say it is? Sangrod. Okay, isn't he a Garen main? He has PTA, so when Camille has PTA,
+> Camille top. Good tabbies game, by the way. Camille, Kha'Zix and Aphelios. Okay, okay, okay, okay, okay. We have Camille matchup, very easy matchup for Teemo in the 1v1. The problem is it's never a 1v1, especially in high elo. Like, this game is really high elo. I'm gonna get camped, right? Oh, but they have Kalista as well, with Azzapp and Peng. Like, this matchup is really good for me. I don't know who the Camille is, by the way. Who does it say it is? Sangrod. Okay, isn't he a Garen main? He has PTA, so when Camille has PTA,
 
 <a id="p-c6c357ac8d5211fb031b83e86b5387f07749e72e6913d518482809bd4c3d0f58"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=rA_NJihhFC8&t=960s
 
 https://www.youtube.com/watch?v=rA_NJihhFC8&t=990s
 
-> They have to go for some stupid play like camping this bush. To win this game, I think. Rylai should be bought, yeah. Push and roam, push and roam, push and roam to my fed bot lane. Kha'Zix is top, no? Yo, Vel'Koz, why did—
+> They have to go for some stupid play like camping this bush. To win this game, I think. Ryze should be bot, yeah. Push and roam, push and roam, push and roam to my fed bot lane. Kha'Zix is top, no? Yo, Vel'Koz, why did—
 
 <a id="p-4aa524e83685feac08a9a3cca45997dd4df966e055d1d8978c4ada9ff3acea78"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=rA_NJihhFC8&t=990s
 
 https://www.youtube.com/watch?v=rA_NJihhFC8&t=1020s
 
-> Azap, why do you not want to hit this tower with me? I might not get it in time. Yeah. The good thing is, in this elo people listen to pings a lot. Like, I pinged Ahri that Kha'Zix is top and she just listened to me instantly. And they just listened to me now that I pinged that Ryze is top.
+> Azzapp, why do you not want to hit this tower with me? I might not get it in time. Yeah. The good thing is, in this elo people listen to pings a lot. Like, I pinged Ahri that Kha'Zix is top and she just listened to me instantly. And they just listened to me now that I pinged that Ryze is top.
 
 <a id="p-5542bbbd4d7008419fa7e11ad31e429c1aa5f7ad24942cb5c1a15be8f979d898"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=rA_NJihhFC8&t=1350s
 
 https://www.youtube.com/watch?v=rA_NJihhFC8&t=1380s
 
-> My blind got dodged by Herald. Hey, she made her KDA look better from 1 and 8 to 4 and 9. Well done. Or 2 and 8.
+> My blind got dodged by her ult. Hey, she made her KDA look better from 1 and 8 to 4 and 9. Well done. Or 2 and 8.
 
 <a id="p-a74089b88b33257a67270d0049341ab30c5c64df2987b720c2d3e1e23423f366"></a>
 

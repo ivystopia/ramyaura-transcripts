@@ -301,7 +301,7 @@ https://www.youtube.com/watch?v=F26kgKnSaHI&t=1018s
 
 https://www.youtube.com/watch?v=F26kgKnSaHI&t=1048s
 
-> I think, actually, I should go something defensive. I'm thinking Zhonya's or Banshees. I'm just thinking which one. Banshees seems pretty good into them. They have no easy way of proccing it apart from, like, Yone Q. Also, Annie flash ulted me there, so no flash ult. Nice. I think there were in shrooms, by the way, over here. I saw Annie was slowed. I don't
+> I think, actually, I should go something defensive. I'm thinking Zhonya's or Banshee's. I'm just thinking which one. Banshee's seems pretty good into them. They have no easy way of proccing it apart from, like, Yone Q. Also, Annie flash ulted me there, so no flash ult. Nice. I think there were in shrooms, by the way, over here. I saw Annie was slowed. I don't
 
 <a id="p-de578893ede136ef15c16f549485f8e301c6be10ce91302449fa0d8a210511f5"></a>
 
@@ -325,7 +325,7 @@ https://www.youtube.com/watch?v=F26kgKnSaHI&t=1108s
 
 https://www.youtube.com/watch?v=F26kgKnSaHI&t=1138s
 
-> My bad, my bad. I shouldn't actually base there. My team's engaged on. I'm trolling. I shouldn't base, my bad. My team should wait for me, one or the other. She's dead, don't worry. And I don't know why I bought this fucking Mejais. Bought the Mejais just to flash in and die.
+> My bad, my bad. I shouldn't actually base there. My team's engaged on. I'm trolling. I shouldn't base, my bad. My team should wait for me, one or the other. She's dead, don't worry. And I don't know why I bought this fucking Mejai's. Bought the Mejai's just to flash in and die.
 
 <a id="p-a1d428700f79e278d11326e3f1fd6fec77ec50424fd7b46a65a9a7ebec02ebd4"></a>
 
@@ -333,7 +333,7 @@ https://www.youtube.com/watch?v=F26kgKnSaHI&t=1138s
 
 https://www.youtube.com/watch?v=F26kgKnSaHI&t=1168s
 
-> I could sell the Mejais for Banshees. I'll just do it, whatever. I need it for Annie. Are we gonna have to wait for next Baron, or can we just run down mid? Can we just run down mid and 5v5 them? They have no Nexus towers. Okay, if you can kill Quinn. Nice charm. Blinded him. Oh, stunned.
+> I could sell the Mejai's for Banshee's. I'll just do it, whatever. I need it for Annie. Are we gonna have to wait for next Baron, or can we just run down mid? Can we just run down mid and 5v5 them? They have no Nexus towers. Okay, if you can kill Quinn. Nice charm. Blinded him. Oh, stunned.
 
 <a id="p-b24b11119ff01aef1caff0b21e51909001d5168fc96fe4bd85e61e3e1abde88c"></a>
 
@@ -429,7 +429,7 @@ https://www.youtube.com/watch?v=F26kgKnSaHI&t=1492s
 
 https://www.youtube.com/watch?v=F26kgKnSaHI&t=1522s
 
-> Actually, he might get six off that. No, he didn't. He bought Swifties, so he has no damage. He's playing movement speed Chogath—I mean, not Cho'Gath, movement speed Mordekaiser. He still beats me, obviously, in ult, but I can maybe survive it and then run away after. He has Ignite. That is one—actually, did he Ignite me? I think he probably didn't. So he has Ignite as well. That makes it a bit hard. If the wave's over here, it's a bit harder for him to ult us, because
+> Actually, he might get six off that. No, he didn't. He bought Swifties, so he has no damage. He's playing movement speed Cho'Gath—I mean, not Cho'Gath, movement speed Mordekaiser. He still beats me, obviously, in ult, but I can maybe survive it and then run away after. He has Ignite. That is one—actually, did he Ignite me? I think he probably didn't. So he has Ignite as well. That makes it a bit hard. If the wave's over here, it's a bit harder for him to ult us, because
 
 <a id="p-a606b209c157b877dfc82ccdcab6e589b2564aa7190de81d462cba6cb567a9fb"></a>
 
@@ -557,7 +557,7 @@ https://www.youtube.com/watch?v=F26kgKnSaHI&t=1971s
 
 https://www.youtube.com/watch?v=F26kgKnSaHI&t=2001s
 
-> That was pretty nice blind timing by me. Did you see that? The first blind. I blinded as I thought he was gonna Q, and he did. All right, let's get malignant. Good damage. It's like 40% of his HP. If I face check Mordekaiser, he could beat me, by the way. I don't see him, so he could be in that bush. I don't really want to face check him. I was waiting for the wave to go past
+> That was pretty nice blind timing by me. Did you see that? The first blind. I blinded as I thought he was gonna Q, and he did. All right, let's get Malignance. Good damage. It's like 40% of his HP. If I face check Mordekaiser, he could beat me, by the way. I don't see him, so he could be in that bush. I don't really want to face check him. I was waiting for the wave to go past
 
 <a id="p-bf1bb3f5d4662a2a7950d49e496af55c9a9c7c894a399a7bf2fdc85778df39d2"></a>
 

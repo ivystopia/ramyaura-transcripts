@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=GmI89SsM-lU&t=0s
 
-> No! Teemo! Teemo! No, no, no, no, no, no! Ramy was said you on Teemo, you're perma banned, bro. You're actually perma banned. Vayne ban. Could it be Geishuu? It is Geishuu, is it actually? I just saw the Vayne ban, and I know he bans Vayne. He beat me last time pretty badly, by the way. Yeah, bro, don't tell me it's Ramyura, man. It is Ramyura, isn't he? I mean, there is no other Teemo in, like, the entire server than Ramy, bro. God damn it, Ramy! Don't go the Teemo skin, man. Don't go the Teemo skin, man. Up against Geishuu with the Teemo skin, of course, just to annoy him. They have general debt there as well. All right, good luck, Geishuu.
+> No! Teemo! Teemo! No, no, no, no, no, no! Ramy was said you on Teemo, you're perma banned, bro. You're actually perma banned. Vayne ban. Could it be Geishuu? It is Geishuu, is it actually? I just saw the Vayne ban, and I know he bans Vayne. He beat me last time pretty badly, by the way. Yeah, bro, don't tell me it's RamyAura, man. It is RamyAura, isn't he? I mean, there is no other Teemo in, like, the entire server than Ramy, bro. God damn it, Ramy! Don't go the Teemo skin, man. Don't go the Teemo skin, man. Up against Geishuu with the Teemo skin, of course, just to annoy him. They have general debt there as well. All right, good luck, Geishuu.
 
 <a id="p-728757b6722bad893a6bd23da9d34e8505958c4a78eb2ae6af119f65f993cfa3"></a>
 

@@ -188,7 +188,7 @@ https://www.youtube.com/watch?v=PNacCG7Q4x4&t=600s
 
 https://www.youtube.com/watch?v=PNacCG7Q4x4&t=630s
 
-> or when his E, like early game, was OP and he'd just go E and spam E on you. But now his E does zero damage, so he can't play anymore. He's gonna freeze this wave and stack a lot of stacks here, but it's fine. I need to recall, I have no mana anyway. I'll just cover mid while Viktor is going to help them.
+> or when his E, like early game, was OP and he'd just go E and spam E on you. But now his E does zero damage, so he can't play anymore. He's gonna freeze this wave and stack a lot of stacks here, but it's fine. I need to recall, I have no mana anyway. I'll just cover mid while Viego, uh, Viktor is going to help them.
 
 <a id="p-8d13d2e1ec5304f286d056c6ea3c74251c3a02f9daefebf503a78a5d098957ed"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=PNacCG7Q4x4&t=840s
 
 https://www.youtube.com/watch?v=PNacCG7Q4x4&t=960s
 
-> What are they dying to? Minus one. If I get hooked, we lose. I can't get hooked. A hook? Can we go? If bot hits, oh, I ult them as well. Wait, is Dustin doing it? Yes. Ramy, what do you think about American accent? I don't have an opinion on it. It's an accent. There's also multiple accents in America, so it depends which one you mean specifically, unless you just mean like standard one. We have to play for mid turret. Let me just push out and then, yeah, go mid. Or can we not get hooked when we have Baron and lose? No, that also works.
+> What are they dying to? Minus one. If I get hooked, we lose. I can't get hooked. A hook? Can we go? If bot hits, oh, I ult them as well. Wait, is Dusk— is Dusk and Dawn it? Yes. Ramy, what do you think about American accent? I don't have an opinion on it. It's an accent. There's also multiple accents in America, so it depends which one you mean specifically, unless you just mean like standard one. We have to play for mid turret. Let me just push out and then, yeah, go mid. Or can we not get hooked when we have Baron and lose? No, that also works.
 
 <a id="p-c0102d799005ea75d944d73c64170b3881186e646d75da36eda2fbf7847fc6a6"></a>
 

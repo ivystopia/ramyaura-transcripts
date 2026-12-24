@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=990s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=1020s
 
-> play it. He has TP, but please don't tell me Skana's doing it right now. He shouldn't be, but if he is and my team is just farming, it's gonna be quite annoying. Okay, he's not. Wait, he's dead. No TP. Saw it. Varus thinks I'm cheesing him or what? He's not pushing. Now he's gonna see— oh no,
+> play it. He has TP, but please don't tell me Skarner's doing it right now. He shouldn't be, but if he is and my team is just farming, it's gonna be quite annoying. Okay, he's not. Wait, he's dead. No TP. Saw it. Varus thinks I'm cheesing him or what? He's not pushing. Now he's gonna see— oh no,
 
 <a id="p-948cea4132146828311a2406d281b94885163a1a66ed3fb378588cf4f36d2216"></a>
 
@@ -460,7 +460,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=1620s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=1650s
 
-> No. I'll TP and end if they... Vi got TPing. Due to... okay, go Baron, go Baron, yeah, go Baron. I could TP with him, but I think they're gonna recall, right? Good call. Set to the
+> No. I'll TP and end if they... Veigar's TPing. Due to... okay, go Baron, go Baron, yeah, go Baron. I could TP with him, but I think they're gonna recall, right? Good call. Set to the
 
 <a id="p-7ebc0d5f74fb02aac6945d0d920562536d665f3159611b79ad584b70228cbf18"></a>
 
@@ -628,7 +628,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2250s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2280s
 
-> Let's go, let's go. Go in, go in, go in here. Got three, two top. Vi got with the cage. Oh. At
+> Let's go, let's go. Go in, go in, go in here. Got three, two top. Veigar with the cage. Oh. At
 
 <a id="p-0bbeba30b5de0f8cbfc5f60c784b602c8663bbb99c81b3543c92f22eadca094a"></a>
 
@@ -716,7 +716,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2578s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2608s
 
-> Viego's going there. Wait, wait, recall. Go, go, go, go. Wait, recall. Where's their biggest threat? There's no TP. Nice, Graves. I'm here. Where's, uh, Wei? Ah,
+> Viego's going there. Wait, wait, recall. Go, go, go, go. Wait, recall. Where's their biggest threat? There's no TP. Nice, Graves. I'm here. Where's, uh, Hwei? Ah,
 
 <a id="p-37e35187711b4f75e00da993e2a51877da34b30ab478b795a608ccef3e2dd611"></a>
 
@@ -724,7 +724,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2608s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2638s
 
-> my Q is not in range. I'm gonna TP, but I need to get out of his range. But Ezreal recalled though. Ezreal recalled. The pressure, this guy can't do anything to me. Maybe he can. Go Baronian, go Baron, go Baron. Wei's behind me.
+> my Q is not in range. I'm gonna TP, but I need to get out of his range. But Ezreal recalled though. Ezreal recalled. The pressure, this guy can't do anything to me. Maybe he can. Go Baronian, go Baron, go Baron. Hwei's behind me.
 
 <a id="p-6de9dbe0d782ecec0fed1d40b74d85f7296b7986c1537a013c63da9f22db78be"></a>
 
@@ -740,7 +740,7 @@ https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2668s
 
 https://www.youtube.com/watch?v=fCxq0xHwFPE&t=2698s
 
-> Or Lich Bane? So I still have some movement speed. Only thing is it's way harder to dodge Wei's spells when I have no boots. That blue buff gives me some CDR for more shrooms and so does Cosmic.
+> Or Lich Bane? So I still have some movement speed. Only thing is it's way harder to dodge Hwei's spells when I have no boots. That blue buff gives me some CDR for more shrooms and so does Cosmic.
 
 <a id="p-7664c01faca9efc8a07e9054b40f9017518d20b07127ba4cbcd36c2f6ff0216b"></a>
 

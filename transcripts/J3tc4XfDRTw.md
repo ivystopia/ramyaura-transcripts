@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=J3tc4XfDRTw&t=659s
 
 https://www.youtube.com/watch?v=J3tc4XfDRTw&t=689s
 
-> people that are high elo, they should be good enough to be able to carry master games. The only problem will be if, like, you know, there's like two challenger players on the enemy. You know, actually everyone's just gonna duo, aren't they? Duoing might be the best way to get out of the early season mess that's gonna happen. Maybe I need to duo with Hybridge for the first few games. Hey,
+> people that are high elo, they should be good enough to be able to carry master games. The only problem will be if, like, you know, there's like two challenger players on the enemy. You know, actually everyone's just gonna duo, aren't they? Duoing might be the best way to get out of the early season mess that's gonna happen. Maybe I need to duo with Hybradge for the first few games. Hey,
 
 <a id="p-1527417dea8945f95d7f461559cab4a6d943917ca649e689f4edda217ace207d"></a>
 
@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1079s
 
 https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1109s
 
-> 1k gold, perfect. I'm so fed now. Look at my gold. 3k gold I have in my inventory. Yone went bot, so I'll push another wave top before Annie gets here. This game is very winnable, enemy team threw. Annie is kind of useless as well. Actually, she's just a sunbot. She has no damage. She's 120 CS at
+> 1k gold, perfect. I'm so fed now. Look at my gold. 3k gold I have in my inventory. Yone went bot, so I'll push another wave top before Annie gets here. This game is very winnable, enemy team threw. Annie is kind of useless as well. Actually, she's just a stun bot. She has no damage. She's 120 CS at
 
 <a id="p-a41c1a857310c5675614342abfff030803311511b66971f2ee2211b5e9d47249"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1409s
 
 https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1439s
 
-> Well played. Well played, well played. What do I buy? Do I buy Banshees? I think I might just buy Banshees. So stop getting hit by an Annie stun at the start of a fight or a Taliyah knockup. Like they have to get rid of my Banshees first. It also gives me some MR so I don't get one-shot too.
+> Well played. Well played, well played. What do I buy? Do I buy Banshee's? I think I might just buy Banshee's. So stop getting hit by an Annie stun at the start of a fight or a Taliyah knockup. Like they have to get rid of my Banshee's first. It also gives me some MR so I don't get one-shot too.
 
 <a id="p-84ffea4b49fdb2ed50a22cd92b9a4330d87acf4047c59fae87c6982484201539"></a>
 
@@ -444,7 +444,7 @@ https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1559s
 
 https://www.youtube.com/watch?v=J3tc4XfDRTw&t=1589s
 
-> I go invis here, away from that ward? I think that doesn't see me, right? They got my banshees, nine seconds. You brought it into the shroom. Don't play, Danny. They might enter through bot side if they're smart. Let me ward this. Yeah,
+> I go invis here, away from that ward? I think that doesn't see me, right? They got my Banshee's, nine seconds. You brought it into the shroom. Don't play, Danny. They might enter through bot side if they're smart. Let me ward this. Yeah,
 
 <a id="p-afddcf758a2e955238f2f0bbb263438fb23f91a317963c8cd438735a4ae6e84c"></a>
 

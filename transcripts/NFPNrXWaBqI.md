@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=NFPNrXWaBqI&t=450s
 
 https://www.youtube.com/watch?v=NFPNrXWaBqI&t=480s
 
-> Server EUS. EUS, EUS. Um, okay. Yo, Siggy, what's up, bro? And what's up, Brownie? Bro, we have 50 CS up. 50 CS, three plates. Um, I guess I would just go Sheen. I know Sheen's not great on Teemo, but
+> Server EU West. EU West, EU West. Um, okay. Yo, Siggy, what's up, bro? And what's up, Brownie? Bro, we have 50 CS up. 50 CS, three plates. Um, I guess I would just go Sheen. I know Sheen's not great on Teemo, but
 
 <a id="p-a3c5566b2cbea3ce5d17008dc1bfaab0dea50ddcd4ac4212f180d611465ad9a0"></a>
 
@@ -180,7 +180,7 @@ https://www.youtube.com/watch?v=NFPNrXWaBqI&t=570s
 
 https://www.youtube.com/watch?v=NFPNrXWaBqI&t=600s
 
-> come, or Vi got, I don't know. No, Vi got spot. Okay. He took barrier. I didn't even notice that. I should have looked at that before diving him. I forgot he has spellbook, because that could have surprised me if he had that. I don't know when he switched it, but if he had barrier, I would not be able to dive him, I don't think, without my ignite. I need 50 gold. Dusk and Dawn, I might as well take the tower, I think, while I'm here. Need to be careful if he all-ins me. He can all-in me, I think.
+> come, or Veigar, I don't know. No, Veigar's bot. Okay. He took barrier. I didn't even notice that. I should have looked at that before diving him. I forgot he has spellbook, because that could have surprised me if he had that. I don't know when he switched it, but if he had barrier, I would not be able to dive him, I don't think, without my ignite. I need 50 gold. Dusk and Dawn, I might as well take the tower, I think, while I'm here. Need to be careful if he all-ins me. He can all-in me, I think.
 
 <a id="p-1fe0493b4572850b6a9e82546ae21e28b7a2a1a6e2401d580aec180f72d50c8e"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=NFPNrXWaBqI&t=1350s
 
 https://www.youtube.com/watch?v=NFPNrXWaBqI&t=1380s
 
-> Why do we die with Baron up, Syndra? Need to end on this Baron. Doesn't Dawnproc poison twice? Not the poison, it procs the on-hit, the E on-hit. I shouldn't get this wave. That Viego's dead anyway, I don't need to move.
+> Why do we die with Baron up, Syndra? Need to end on this Baron. Dusk and Dawn proc poison twice? Not the poison, it procs the on-hit, the E on-hit. I shouldn't get this wave. That Viego's dead anyway, I don't need to move.
 
 <a id="p-8f8e3a83fa8c53d3d12582303e22a82a7ca43e87537be1304926f6dcdb508feb"></a>
 

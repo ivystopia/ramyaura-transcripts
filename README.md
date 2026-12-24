@@ -32,7 +32,9 @@ The large JSONL file is intended for downloading or cloning; GitHub's preview ma
 
 ## Accuracy and patch context
 
-The spoken material is transcribed with OpenAI `gpt-transcribe`. Daily additions apply conservative spelling rules and carry an explicit automated-review flag; ambiguous names and matchups require further review. The reading layer includes **1,702 traceable terminology corrections across 1,204 passages**, including champion names, player names, items and the cheater recall concept. Original GPT wording and the exact correction spans are retained so readers can inspect those decisions. 183 detected terminology questions remain unresolved and are flagged; that count is not a claim that no other errors remain.
+OpenAI `gpt-transcribe` supplies the initial wording. The archive includes **2,740 traceable terminology corrections across 1,647 passages**, covering champion and player names, items and gameplay phrases such as [go invis](GLOSSARY.md#passive-and-invis) and [cheater recall](GLOSSARY.md#cheater-recall). Each edit preserves the original wording, its position and the reason for the change. Where a reviewer checked a short clip, the correction links to that part of the video.
+
+Daily additions use spelling rules and cues from the same upload. They carry an automated-review flag. Currently 3 detected terminology questions remain unresolved. Other errors may still be present.
 
 **These are machine transcripts, not a fully proofread or creator-approved script.** Speakers have not been reliably separated, so another speaker's dialogue should not automatically be attributed to RamyAura. A small, explicitly scoped human wording check is preserved separately from the surrounding machine text and from editorial gameplay interpretation.
 

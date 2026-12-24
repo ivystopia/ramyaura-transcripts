@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=m_KxTTvJg-I&t=0s
 
 https://www.youtube.com/watch?v=m_KxTTvJg-I&t=30s
 
-> Okay, that's good. I was gonna go invade there, but he side Q. He could just Q me a couple times, it'd be a bit annoying. Might be going around the long way over here. I don't know if he'll reach in time though. Yeah,
+> Okay, that's good. I was gonna go invis there, but he side Q. He could just Q me a couple times, it'd be a bit annoying. Might be going around the long way over here. I don't know if he'll reach in time though. Yeah,
 
 <a id="p-a002b8ac56421f7721b96303e8cc1ac311c09784bcbaadbd85c882576e1edf81"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=m_KxTTvJg-I&t=630s
 
 https://www.youtube.com/watch?v=m_KxTTvJg-I&t=660s
 
-> Bro saw me throw the shroom and they just walked into it. Yo, Nadjo, what's up? He can only do that if he has stormraiders, because then he can run away. I'm besta should be top side. I need to be very
+> Bro saw me throw the shroom and they just walked into it. Yo, Nadjo, what's up? He can only do that if he has Stormraider's, because then he can run away. Ambessa should be top side. I need to be very
 
 <a id="p-5646c884ce85c21c958817746900cb5c5043fcc156a6c1956ca73de926073c13"></a>
 
@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=m_KxTTvJg-I&t=1230s
 
 https://www.youtube.com/watch?v=m_KxTTvJg-I&t=1290s
 
-> I don't know if we can end, bro. Maybe because Draven's really strong. My Statikk Shiv's gonna hit, and Bessa here. Okay,
+> I don't know if we can end, bro. Maybe because Draven's really strong. My Statikk Shiv's gonna hit, Ambessa here. Okay,
 
 <a id="p-94e6df867a1f11868d40a05e4a267e0a46e4ec768e4c6e0dc6d85119e99edbf9"></a>
 

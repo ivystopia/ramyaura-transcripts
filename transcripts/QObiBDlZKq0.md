@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=811s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=841s
 
-> Although I am level 11. If I can poke him a little bit, then I can 1v1 him. At least, I mean, Ahri is top. That's why I put a shroom there. Bro, even another person coming top. Anyone else want to come? Kaylin, you want to come? Come top, bro.
+> Although I am level 11. If I can poke him a little bit, then I can 1v1 him. At least, I mean, Ahri is top. That's why I put a shroom there. Bro, even another person coming top. Anyone else want to come? Caitlyn, you want to come? Come top, bro.
 
 <a id="p-7418e221296b74cb0d37dac71115e7a5785ea0f5879bfe6dec327cedbe64dbc1"></a>
 
@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=871s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=901s
 
-> It's not just about the damage. I haven't had a chance to fight him. If you've watched the game, I've been camped all game. What about Ahri? Same thing, right? I just wouldn't have damage. Ahri is only like poke, and if Darius sees that I'm playing a poke build, he would just all-in me. He would just Ghost and run at me. I need to play some sort of all-in build. Stuffing from all-ining me.
+> It's not just about the damage. I haven't had a chance to fight him. If you've watched the game, I've been camped all game. What about Aery? Same thing, right? I just wouldn't have damage. Aery is only like poke, and if Darius sees that I'm playing a poke build, he would just all-in me. He would just Ghost and run at me. I need to play some sort of all-in build. Stuffing from all-ining me.
 
 <a id="p-5448419ddd340a108ca3077fb03abce98c577e928a84744afe7c784ccc2bf8eb"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1291s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1351s
 
-> Nice, we played team. Well played, well played, well played.
+> Nice, well played, team. Well played, well played, well played.
 
 <a id="p-71206bbf916b720149de0f8b319ce01b12ef2698c378fd86e018e8a0acd71d0f"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1381s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1411s
 
-> solo AP— no, I'm not. We have an Irelia. What am I on about? All right, I'll catch mid while Ashe is dead. Bloodletters, I'm thinking about it. But I need Zhonya's first, I think. Well, I don't need it, but I'd rather have it because of their champs. Naafiri will go on me. I need to Zhonya's sometimes if Elise E is, like, if Elise throws her E and I don't have flash, I'll just get one-shot,
+> solo AP— no, I'm not. We have an Irelia. What am I on about? All right, I'll catch mid while Ashe is dead. Bloodletter's, I'm thinking about it. But I need Zhonya's first, I think. Well, I don't need it, but I'd rather have it because of their champs. Naafiri will go on me. I need to Zhonya's sometimes if Elise E is, like, if Elise throws her E and I don't have flash, I'll just get one-shot,
 
 <a id="p-7710b2da54d4d1f42de9fd87c87dc35d3c32200fee41354dadf07e2bd4b9a2e3"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1531s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1561s
 
-> Maybe I'll start building towards Bloodletters, I guess. I still have my seekers, so I don't need to finish my Zhonya's yet. I had to BM him, bro, for all the camping he's done me. Flash ignite, and then flash mastery,
+> Maybe I'll start building towards Bloodletter's, I guess. I still have my Seeker's, so I don't need to finish my Zhonya's yet. I had to BM him, bro, for all the camping he's done me. Flash ignite, and then flash mastery,
 
 <a id="p-f9997891fa8083354f085353f2a10778b6b49456fa5cac06f9ce436495d516bc"></a>
 
@@ -460,7 +460,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1651s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1681s
 
-> it. I had a big shutdown as well. It's fine, I guess Zhonya's here, and then TP back in. I could go Bloodletters now as well. I think Zhonya's is better though. Especially because I have no flash for the next fight. These guys don't fight. I'm not there.
+> it. I had a big shutdown as well. It's fine, I guess Zhonya's here, and then TP back in. I could go Bloodletter's now as well. I think Zhonya's is better though. Especially because I have no flash for the next fight. These guys don't fight. I'm not there.
 
 <a id="p-c7981cdc926361aaab61a04ae6e52defc0a924c399349c3436aaeb9a4ee72317"></a>
 
@@ -476,7 +476,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1711s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1741s
 
-> Nice team, well done. Go Baron. Go Baron, go Baron. Yo, what's up, Highridge? Yeah bro, I have two losses on Teemo, one win on Varus. First time Varus.
+> Nice team, well done. Go Baron. Go Baron, go Baron. Yo, what's up, Hybradge? Yeah bro, I have two losses on Teemo, one win on Varus. First time Varus.
 
 <a id="p-1f6125a2e0722012542c900861bac92d95913f8521e244de0b768c3f44ca4518"></a>
 
@@ -524,7 +524,7 @@ https://www.youtube.com/watch?v=QObiBDlZKq0&t=1891s
 
 https://www.youtube.com/watch?v=QObiBDlZKq0&t=1921s
 
-> I just threw the game, by the way. Like, low-key, but it's still winnable. Like, soul is up in 20. He's in the shroom, get him. Ooh, that damage. The bloodletters is just one-shotting him. Giving Nidalee the damage there. Thresh is
+> I just threw the game, by the way. Like, low-key, but it's still winnable. Like, soul is up in 20. He's in the shroom, get him. Ooh, that damage. The Bloodletter's is just one-shotting him. Giving Nidalee the damage there. Thresh is
 
 <a id="p-5c69a304b1ecf31e8d4547bd769576f84fa1cb55b6ffe8391919c233ec59ef1c"></a>
 

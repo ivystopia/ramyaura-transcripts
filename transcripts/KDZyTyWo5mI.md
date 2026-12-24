@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=KDZyTyWo5mI&t=1200s
 
 https://www.youtube.com/watch?v=KDZyTyWo5mI&t=1350s
 
-> I need 150 gold. So, Bloodletters. 80 gold now because we took the tower.
+> I need 150 gold. So, Bloodletter's. 80 gold now because we took the tower.
 
 <a id="p-3dec1e4bd48b1934367da8408b4bd7cb7d528a3d2232b9406ac8e3d4a2bfc658"></a>
 

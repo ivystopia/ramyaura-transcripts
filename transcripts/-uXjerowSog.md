@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=-uXjerowSog&t=390s
 
 https://www.youtube.com/watch?v=-uXjerowSog&t=420s
 
-> And if he comes, I can go invis in the bush. I just want to get these plates while I have a chance. Maybe I'm overstaying slightly. Hopefully those minions finish that off for me. I don't want to stay too much longer. Oh, I'm gonna miss it, aren't I? Come on. No. It's so close to dying. I knew he was coming back though. I had to recall quickly. I was greeting a little bit for that
+> And if he comes, I can go invis in the bush. I just want to get these plates while I have a chance. Maybe I'm overstaying slightly. Hopefully those minions finish that off for me. I don't want to stay too much longer. Oh, I'm gonna miss it, aren't I? Come on. No. It's so close to dying. I knew he was coming back though. I had to recall quickly. I was greeding a little bit for that
 
 <a id="p-9f256ed7cac77d68084fdb37858d6f34800586f2c2ed7f41146f78fe70d6355d"></a>
 
@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=-uXjerowSog&t=1230s
 
 https://www.youtube.com/watch?v=-uXjerowSog&t=1260s
 
-> I almost have Liandry's. Do I go Bloodletters? I have enough for it. This guy has MR. This guy has MR, yeah, Bloodletters. Why am I going Liandry's? They have so much MR. This guy will probably build MR as well. Tristana is building Negatron Cloak. That's how you know they're building MR. We have Kai'Sa who does magic damage and Karma. Do I TP for this drake? Karma, don't die.
+> I almost have Liandry's. Do I go Bloodletter's? I have enough for it. This guy has MR. This guy has MR, yeah, Bloodletter's. Why am I going Liandry's? They have so much MR. This guy will probably build MR as well. Tristana is building Negatron Cloak. That's how you know they're building MR. We have Kai'Sa who does magic damage and Karma. Do I TP for this drake? Karma, don't die.
 
 <a id="p-487eb17d203e41b005001db5f48e07961207d7e555b6b3d40c478273eee467bb"></a>
 
@@ -420,7 +420,7 @@ https://www.youtube.com/watch?v=-uXjerowSog&t=1470s
 
 https://www.youtube.com/watch?v=-uXjerowSog&t=1500s
 
-> Baron for a bit. Rel was over this wall. I don't want to get hexflashed on, or even flashed on. No, she already flashed last fight, didn't she? I have no wave. I would go and bring the next wave, but I want to stay close enough to
+> Baron for a bit. Rell was over this wall. I don't want to get hexflashed on, or even flashed on. No, she already flashed last fight, didn't she? I have no wave. I would go and bring the next wave, but I want to stay close enough to
 
 <a id="p-f2f7aae01645b5604f05d1f0d24c481df98352d36b2555dfdf1b545c6d5ee5ea"></a>
 

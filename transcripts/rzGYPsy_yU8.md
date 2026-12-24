@@ -508,7 +508,7 @@ https://www.youtube.com/watch?v=rzGYPsy_yU8&t=1798s
 
 https://www.youtube.com/watch?v=rzGYPsy_yU8&t=1828s
 
-> Nice. In the shroom, in the shroom. Get him, he's in the shroom, get him. That's the main target, come on. Nice. And Fury is dead. I need to not get hit by Lux root.
+> Nice. In the shroom, in the shroom. Get him, he's in the shroom, get him. That's the main target, come on. Nice. Naafiri is dead. I need to not get hit by Lux root.
 
 <a id="p-530cdbedf5125db92f78d63fde37b7a0c1250cac3ec5653d1552d4123bdca26f"></a>
 

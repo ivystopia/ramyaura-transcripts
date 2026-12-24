@@ -340,9 +340,7 @@ https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1141s
 
 https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1171s
 
-> the wave. I still want him to be strong, but I just want to pressure. I think I can look for Thresh here, maybe. I don't think that's gonna be too fruitful, unless he walks towards Sona, then we can. I think Qiyana might be here, and that's why Zeri. I think they can clean him up, and that's a big 1K shutdown for our team, or for me. Very nice, which is why I didn't mind her going on me, right? Because my team was here. Very nice. So yeah, you want to use the time when you've pushed out all the way
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> the wave. I still want him to be strong, but I just want to pressure. I think I can look for Thresh here, maybe. I don't think that's gonna be too fruitful, unless he walks towards Sona, then we can. I think Qiyana might be here, and that's why he’s doing this. Yeah. I think they can clean him up, and that's a big 1K shutdown for our team, or for me. Very nice, which is why I didn't mind her going on me, right? Because my team was here. Very nice. So yeah, you want to use the time when you've pushed out all the way
 
 <a id="p-eeb570d334dcdddbea43aaa8ed438075bc4ca0d4159ca9a72cd07ab5c5cd890e"></a>
 
@@ -398,9 +396,7 @@ https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1322s
 
 https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1352s
 
-> him, Thresh at this point might have recalled and Syndra just respawned, so they'll be coming out to top. So I'll just recall here and we'll start building towards this. We'll go Frostfire, and third drake is up. I'm just not sure that we can contest this at all. I will walk out through mid and see if something happens, but Kennen has TP, so this won't even be a 4v5. Corki's still dead. Again, I don't really want to take his farm, but like if we can get a pick, then we can play drake. If not, we just can't, right? Is that a pick?
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> him, Thresh at this point might have recalled and Syndra just respawned, so they'll be coming out to top. So I'll just recall here and we'll start building towards this. We'll go Farsight, and third drake is up. I'm just not sure that we can contest this at all. I will walk out through mid and see if something happens, but Kennen has TP, so this won't even be a 4v5. Corki's still dead. Again, I don't really want to take his farm, but like if we can get a pick, then we can play drake. If not, we just can't, right? Is that a pick?
 
 <a id="p-e45c5dd62e1e88002df17132c7a504308f256310d46685b526bd2e914bb8cf26"></a>
 
@@ -432,7 +428,7 @@ https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1442s
 
 https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1472s
 
-> we can go for Kennen here. Very nice. I had to kill him quick because these guys are on their way. Is he gonna kill Akshan? He is, I think. No, not quite. Should be fine against Qiyana here. I can flash if I need to. Oh, I did go Akshan. Very nice. We'll stay in this here. I can maybe kill Qiyana, but nah, not with Thresh there. We can shroom the wave at least. Syndra's also on her way over here, we saw on
+> we can go for Kennen here. Very nice. I had to kill him quick because these guys are on their way. Is he gonna kill Akshan? He is, I think. No, not quite. Should be fine against Qiyana here. I can flash if I need to. Oh, I did go Akshan. Very nice. We'll stay invis here. I can maybe kill Qiyana, but nah, not with Thresh there. We can shroom the wave at least. Syndra's also on her way over here, we saw on
 
 <a id="p-d7991711953b3778b3fea4c84dbb5493ea3f83cc150a176f29803efb754acddb"></a>
 
@@ -544,7 +540,7 @@ https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1862s
 
 https://www.youtube.com/watch?v=Z86RdWK4P3s&t=1892s
 
-> bot and top. I don't know if Talon can even kill Kennen. Okay, with Flash he can. That's good to know. He can kill the one and nine Kennen. With flash. Ooh, I think Corki's dead. Yeah, no crux to block the actual. Man, Akshan is ridiculous.
+> bot and top. I don't know if Talon can even kill Kennen. Okay, with Flash he can. That's good to know. He can kill the one and nine Kennen. With flash. Ooh, I think Corki's dead. Yeah, no Krugs to block the Akshan ult. Man, Akshan is ridiculous.
 
 <a id="p-9d818aaaa4c60149e4c176a933ca0a1a244a36b211c669c8d03210c0a5ddd41f"></a>
 

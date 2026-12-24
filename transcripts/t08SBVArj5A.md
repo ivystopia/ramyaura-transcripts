@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=t08SBVArj5A&t=390s
 
 https://www.youtube.com/watch?v=t08SBVArj5A&t=420s
 
-> Let's just keep farming here. Farm is more important at this point than trying to harass him. Like, I will kill him in an all-in if he walks up, but getting poke on him isn't that big of a deal. I mean, I can still do it, but, like, if I'm going to miss minions for it, it's not worth it. Initial on-hit applies the entries with Statikk Shiv. No, nothing. Autos don't apply to minions, and neither do items. He should be dead here. Very nice. Throw his ignite as well out.
+> Let's just keep farming here. Farm is more important at this point than trying to harass him. Like, I will kill him in an all-in if he walks up, but getting poke on him isn't that big of a deal. I mean, I can still do it, but, like, if I'm going to miss minions for it, it's not worth it. Initial on-hit applies Liandry’s with Statikk Shiv. No, nothing. Autos don't apply to minions, and neither do items. He should be dead here. Very nice. Throw his ignite as well out.
 
 <a id="p-396a614a9f39e065e43ab73cba4dddc78df3383cd4cea5cc8976405e9b911c9a"></a>
 

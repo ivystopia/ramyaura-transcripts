@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=CBxqEicq8_c&t=1079s
 
 https://www.youtube.com/watch?v=CBxqEicq8_c&t=1109s
 
-> He's dead. For real, man. Shadowflame next? No, no, no. Malignance first, and then probably have to go Bloodletters. They'll probably have MR on these two. These two can build, what do you call it, and we have three AP if you count Seraphine. We'll see. We'll see what they build. Might also go Zhonya's. But
+> He's dead. For real, man. Shadowflame next? No, no, no. Malignance first, and then probably have to go Bloodletter's. They'll probably have MR on these two. These two can build, what do you call it, and we have three AP if you count Seraphine. We'll see. We'll see what they build. Might also go Zhonya's. But
 
 <a id="p-9962dcbd178392294ad7f6cc5d6d1a70c18e596b0ba6b46ce8003b04f268aee5"></a>
 
@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=CBxqEicq8_c&t=1139s
 
 https://www.youtube.com/watch?v=CBxqEicq8_c&t=1169s
 
-> I have to watch out for Zilean. Do I get those? I got one. Nice to challenge the Teemo main. Yo, what's up, Hokage? Or Hokage, however you say it. That's good for short trade matchups or just in general. I do it, the way I build it is I build it either if the enemy team is low ranged or if I'm stomping side. So this game I was stomping side.
+> I have to watch out for Zilean. Do I get those? I got one. Nice to challenge the Teemo main. Yo, what's up, Hokage? Or Hokage, however you say it. Dusk and Dawn good for short trade matchups or just in general. I do it, the way I build it is I build it either if the enemy team is low ranged or if I'm stomping side. So this game I was stomping side.
 
 <a id="p-487ce09332378e3d0522a83c2b47dfeacefc06b2675d026e8952469298505fd3"></a>
 
@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=CBxqEicq8_c&t=1436s
 
 https://www.youtube.com/watch?v=CBxqEicq8_c&t=1466s
 
-> not on it, they're not on it. Chill. In the shroom though, three people in one shroom. I need anti-heal, actually. I need that before I get Bloodletters. I will go Bloodletters though, because they are building MR. But I think anti-heal would be really good here. They could be on it. Asol could be doing it. I think I might just walk in here,
+> not on it, they're not on it. Chill. In the shroom though, three people in one shroom. I need anti-heal, actually. I need that before I get Bloodletter's. I will go Bloodletter's though, because they are building MR. But I think anti-heal would be really good here. They could be on it. Asol could be doing it. I think I might just walk in here,
 
 <a id="p-08298136d7956f0e39e1a37952b1ba9be57029a18898fac2a6e9633051fa4f80"></a>
 
@@ -484,4 +484,4 @@ https://www.youtube.com/watch?v=CBxqEicq8_c&t=1706s
 
 https://www.youtube.com/watch?v=CBxqEicq8_c&t=1736s
 
-> Teemo is not. Because Teemo keeps the haunting guys active for longer than most champs, right? Because of the poison, it keeps ticking, so it keeps the extra 6% damage active all the time. And also, Teemo only procs haunting guys— not haunting guys, only procs Fated Ashes with his Q or his R. He can't proc it with E, so it's not as good on Teemo as it is on, like, mages or, like, Rumble. That's why he says to go that.
+> Teemo is not. Because Teemo keeps the Haunting Guise active for longer than most champs, right? Because of the poison, it keeps ticking, so it keeps the extra 6% damage active all the time. And also, Teemo only procs Haunting Guise— not Haunting Guise, only procs Fated Ashes with his Q or his R. He can't proc it with E, so it's not as good on Teemo as it is on, like, mages or, like, Rumble. That's why he says to go that.

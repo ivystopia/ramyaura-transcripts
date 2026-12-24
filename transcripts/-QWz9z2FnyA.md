@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=-QWz9z2FnyA&t=0s
 
 https://www.youtube.com/watch?v=-QWz9z2FnyA&t=30s
 
-> but they do have TF gold card. Okay, we'll auto Q auto, then go in this. Very nice. It's a good start. I think we can zone him from the wave now with that start. He might go towards the river.
+> but they do have TF gold card. Okay, we'll auto Q auto, then go invis. Very nice. It's a good start. I think we can zone him from the wave now with that start. He might go towards the river.
 
 <a id="p-9d31916821ea28cb7f317f02fe4ed21b21d8d33d5f6fadab8acaea46095e6507"></a>
 
@@ -612,4 +612,4 @@ https://www.youtube.com/watch?v=-QWz9z2FnyA&t=2190s
 
 https://www.youtube.com/watch?v=-QWz9z2FnyA&t=2220s
 
-> miss Gasi? Yes, I missed Gasi. I don't miss playing against him, but I miss just him existing.
+> miss Gassy? Yes, I missed Gassy. I don't miss playing against him, but I miss just him existing.

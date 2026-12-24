@@ -484,9 +484,7 @@ https://www.youtube.com/watch?v=_aAZMW255RU&t=1705s
 
 https://www.youtube.com/watch?v=_aAZMW255RU&t=1735s
 
-> Got them with the shroom. I think we end quicker than Kai'Sa if she doesn't recall, so she's recalling now. She has QSS for my ult off the Sona. I think back off, back off, back off, back off. Back off, back off. Yone is respawning. Just get the inhib
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> Got them with the shroom. I think we end quicker than Kai'Sa if she doesn't recall, so she's recalling now. She has QSS for my, uh, ult or for Skarner. I think back off, back off, back off, back off. Back off, back off. Yone is respawning. Just get the inhib
 
 <a id="p-600751a54834da014eb484800009371c008b1f3fdd2a0fec7d4f13a7a31bb6be"></a>
 

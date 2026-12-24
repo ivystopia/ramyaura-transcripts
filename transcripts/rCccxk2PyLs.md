@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=330s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=360s
 
-> Um, and they both used sums. I knew she was coming, but, like, I have to get that wave in or I can't play anymore. This is the best— I mean, the best solution would have been to flash when I wasn't taking damage. They saw my flash because I was taking damage, right? Because Belveth used E. But the thing is, Belveth W, I can't remember if it reveals or not. I think it might reveal. I'm pretty sure it does. What's Egyptian food like? It's very, very good. It's like Middle Eastern food, but
+> Um, and they both used sums. I knew she was coming, but, like, I have to get that wave in or I can't play anymore. This is the best— I mean, the best solution would have been to flash when I wasn't taking damage. They saw my flash because I was taking damage, right? Because Bel'Veth used E. But the thing is, Bel'Veth W, I can't remember if it reveals or not. I think it might reveal. I'm pretty sure it does. What's Egyptian food like? It's very, very good. It's like Middle Eastern food, but
 
 <a id="p-52f2cc7c943e69fcbc7a6fdf2a72023d58b025aba9079ae562ed88665857b146"></a>
 
@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=360s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=390s
 
-> a bit different. Yo, Olaf, you're the one with the bad wave state now, and my Shaco is topside, but he won't gank you. But it's fine. I don't need him. I will zone you by myself because I have ignite. I should be able to kill you. I think Belveth W knocks up. Yeah, it definitely knocks up. I'm just not sure if the knock-up reveals. I think it does, but I'll have to double-check that one. I don't really remember.
+> a bit different. Yo, Olaf, you're the one with the bad wave state now, and my Shaco is topside, but he won't gank you. But it's fine. I don't need him. I will zone you by myself because I have ignite. I should be able to kill you. I think Bel'Veth W knocks up. Yeah, it definitely knocks up. I'm just not sure if the knock-up reveals. I think it does, but I'll have to double-check that one. I don't really remember.
 
 <a id="p-e692956eb79cb61bf532d5799759ccae3b8a80a921c5ea14744547d70689a548"></a>
 
@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=390s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=420s
 
-> It might be one of those that only knocks up if you're slowed. I mean, only reveals if you're slowed, sorry. It always knocks up. That's why I flashed early. I should have flashed after the Olaf Q before the Belveth got there, when I wasn't taking damage and they wouldn't have seen me. Well, they might have seen the particles, but when I'm taking damage, they definitely see because they see the silhouette, and I definitely did it when I was taking damage. Yeah, take that,
+> It might be one of those that only knocks up if you're slowed. I mean, only reveals if you're slowed, sorry. It always knocks up. That's why I flashed early. I should have flashed after the Olaf Q before the Bel'Veth got there, when I wasn't taking damage and they wouldn't have seen me. Well, they might have seen the particles, but when I'm taking damage, they definitely see because they see the silhouette, and I definitely did it when I was taking damage. Yeah, take that,
 
 <a id="p-7082155b4a8795be2aef09c14aca1b3698662034cdbbbc97994cabf58dc05645"></a>
 
@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=420s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=450s
 
-> Olaf. You don't want to mess with me. Is he gonna hit six? Kind of want to kill him, but he might hit six while I'm fighting him, which would be a disaster. I think he will hit six very soon. He might hit six on this minion here. No, he didn't hit six. I guess he shared a lot of XP with Belveth or what? No, actually, when they ganked me,
+> Olaf. You don't want to mess with me. Is he gonna hit six? Kind of want to kill him, but he might hit six while I'm fighting him, which would be a disaster. I think he will hit six very soon. He might hit six on this minion here. No, he didn't hit six. I guess he shared a lot of XP with Bel'Veth or what? No, actually, when they ganked me,
 
 <a id="p-57f77e2391b949330c614f54ae25b79970bdc1ac749ac2440a9963b2f119b92f"></a>
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=450s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=480s
 
-> his minions died under the tower, so he lost a lot from that. But he should definitely be six very soon. Yeah, there he is. He still has Flash, that's one thing we have to keep in mind. He didn't use Flash there. It was Belveth that flashed, and he used only Ghost. Olaf
+> his minions died under the tower, so he lost a lot from that. But he should definitely be six very soon. Yeah, there he is. He still has Flash, that's one thing we have to keep in mind. He didn't use Flash there. It was Bel'Veth that flashed, and he used only Ghost. Olaf
 
 <a id="p-d38194ac6a7910b1eef00637e41996225725919b2f23f89f60b12be212f2b80f"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=1141s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=1171s
 
-> They killed Beoweth. Olaf used ult. I'm here to protect. Nice. I think my shroom must have hit them because I got an assist. I'll stay invis here. If Sylas facechecks me.
+> They killed Bel'Veth. Olaf used ult. I'm here to protect. Nice. I think my shroom must have hit them because I got an assist. I'll stay invis here. If Sylas facechecks me.
 
 <a id="p-08defbc36d3e69a5b84c4f519a29dfe0e48b87354e05cf06f581597388d0dc52"></a>
 
@@ -452,7 +452,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=1618s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=1648s
 
-> think I might go Zhonya. He's not dead. Oh, he is, nice. You can't go, you can't go Bloodletters with Terminus. Terminus is already a magic pen item, you can't buy another one. Why'd you take my red buff? It's Taliyah. Oh,
+> think I might go Zhonya. He's not dead. Oh, he is, nice. You can't go, you can't go Bloodletter's with Terminus. Terminus is already a magic pen item, you can't buy another one. Why'd you take my red buff? It's Taliyah. Oh,
 
 <a id="p-44f55b7699ffceb771bf72350f33f8a1bbb9c29329c6d7dea541635962ef68f7"></a>
 
@@ -556,7 +556,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=2009s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=2039s
 
-> gonna use my shrooms for dusting little procs, because they don't really do anything. Like, how? Bro. What are we doing? Now you want a TP after they've already got position? Why
+> gonna use my shrooms for Dusk and Dawn procs, because they don't really do anything. Like, how? Bro. What are we doing? Now you want a TP after they've already got position? Why
 
 <a id="p-ca7e63bf2a0ca2dd291e969201b43a396f15d6cf53e2e9dac2e844fec56f19fc"></a>
 
@@ -580,7 +580,7 @@ https://www.youtube.com/watch?v=rCccxk2PyLs&t=2099s
 
 https://www.youtube.com/watch?v=rCccxk2PyLs&t=2129s
 
-> Vel'Beth's here. Yo, can we end? Olaf's still alive. They have Elder only on Belveth. Olaf doesn't have it. Do we need to wait for our team? I think
+> Vel'Beth's here. Yo, can we end? Olaf's still alive. They have Elder only on Bel'Veth. Olaf doesn't have it. Do we need to wait for our team? I think
 
 <a id="p-0b71b052d4b84fc5c59d9d4779b96e1fa906a82d0f6ce4eb1ff0c50c1fe9d14c"></a>
 

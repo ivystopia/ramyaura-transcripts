@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=RutzYrhPnTs&t=330s
 
 https://www.youtube.com/watch?v=RutzYrhPnTs&t=360s
 
-> Although before he ults me. Let's recall. Can buy a blasted one here. Man, I wish I had the Dark Seal instead of this Ruby Crystal. Oh, Vi got got hit by the Ashe arrow. But— oh, why did he flash forwards? Why did he flash forwards? He must have done that by accident, right? He meant to flash backwards and Q forwards maybe. Ended up doing it the opposite way around. I don't know.
+> Although before he ults me. Let's recall. Can buy a blasted one here. Man, I wish I had the Dark Seal instead of this Ruby Crystal. Oh, Veigar got hit by the Ashe arrow. But— oh, why did he flash forwards? Why did he flash forwards? He must have done that by accident, right? He meant to flash backwards and Q forwards maybe. Ended up doing it the opposite way around. I don't know.
 
 <a id="p-893282a60705490291655c7f1cc9abf53d9ac5369cd5767eb0d08ecb7f9fdf1b"></a>
 

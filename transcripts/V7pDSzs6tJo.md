@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=V7pDSzs6tJo&t=990s
 
 https://www.youtube.com/watch?v=V7pDSzs6tJo&t=1020s
 
-> I'm not gonna risk fighting Voli because he could flash on me, and I can't, again, I can't react to that with, like, if he Qs on me. I need anti-heal. I need Bloodletters, but, like, they're not building MR. This guy's building MR now, but he's useless anyway, and the others won't build MR, so I kind of don't need it right now. So am I going to be Lich
+> I'm not gonna risk fighting Voli because he could flash on me, and I can't, again, I can't react to that with, like, if he Qs on me. I need anti-heal. I need Bloodletter's, but, like, they're not building MR. This guy's building MR now, but he's useless anyway, and the others won't build MR, so I kind of don't need it right now. So am I going to be Lich
 
 <a id="p-6e218890cf45f4bf283ede5035372c6bcc6abab1fbc4e0144723f98dfbd8cb61"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=V7pDSzs6tJo&t=1020s
 
 https://www.youtube.com/watch?v=V7pDSzs6tJo&t=1050s
 
-> Bane, and then Bloodletters. Take
+> Bane, and then Bloodletter's. Take
 
 <a id="p-830d4f3c0e42241ffb81da4f5508224c217084894f4f114884c35daa5a5f2a0d"></a>
 

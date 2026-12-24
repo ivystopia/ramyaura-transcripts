@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=JQ0cvJoIf2E&t=30s
 
 https://www.youtube.com/watch?v=JQ0cvJoIf2E&t=60s
 
-> on the minion there. Bro, I'm missing so many minions. Lock in, Rami, lock in, lock in. I say that as I miss another one. I won't miss the cannon though. There we go. Sword quickly for Xin Zhao. Is he gonna try E me? I want to blind him on the cannon here. Oh, missed my opportunity there.
+> on the minion there. Bro, I'm missing so many minions. Lock in, Ramy, lock in, lock in. I say that as I miss another one. I won't miss the cannon though. There we go. Sword quickly for Xin Zhao. Is he gonna try E me? I want to blind him on the cannon here. Oh, missed my opportunity there.
 
 <a id="p-c00244799fcfc74220788a2329abd701b339a6e4340d8ce73ca46ef6fb578d02"></a>
 

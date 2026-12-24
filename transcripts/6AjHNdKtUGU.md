@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=6AjHNdKtUGU&t=480s
 
 https://www.youtube.com/watch?v=6AjHNdKtUGU&t=510s
 
-> I don't have mana to push out. I don't have health. Yo, Zapsup. I learned so much from your Eclipse, and Teemo too. No worries, man. Welcome, bro. Oh, he hit it. He can kill, no? Just E and— oh, nice flash by her. Unlucky. I think if he went instantly, he would have got her before Viego got there. If Akali went instantly, maybe he was waiting for Q or something, or energy, I don't know.
+> I don't have mana to push out. I don't have health. Yo, Zapsup. I learned so much from your clips, I’m a Teemo main too. No worries, man. Welcome, bro. Oh, he hit it. He can kill, no? Just E and— oh, nice flash by her. Unlucky. I think if he went instantly, he would have got her before Viego got there. If Akali went instantly, maybe he was waiting for Q or something, or energy, I don't know.
 
 <a id="p-452b7a2bdb0858b285dcbaae188cae9344596be78c92b710c69ae31d094bbd4b"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=6AjHNdKtUGU&t=600s
 
 https://www.youtube.com/watch?v=6AjHNdKtUGU&t=630s
 
-> Avengers, man. Bro, I literally had vision. I walked away as soon as I saw them, and that E did not hit me. Like, what is that range? That's insane. They brought the whole squad top to deal with the Teemo. I was only 200 gold away from my Dusk and Dawn as well. I have TP at least. Maybe I don't need to TP if this guy's gonna clear the wave. Yeah, he cleared it before the next wave arrived, so I don't need to TP. Can even get the red buff on the way back. They got Ambessa also bad? Yeah, but they buffed Ambessa in return.
+> Avengers, man. Bro, I literally had vision. I walked away as soon as I saw them, and that E did not hit me. Like, what is that range? That's insane. They brought the whole squad top to deal with the Teemo. I was only 200 gold away from my Dusk and Dawn as well. I have TP at least. Maybe I don't need to TP if this guy's gonna clear the wave. Yeah, he cleared it before the next wave arrived, so I don't need to TP. Can even get the red buff on the way back. They gut Ambessa ult so bad? Yeah, but they buffed Ambessa in return.
 
 <a id="p-16aa11e9b3014279ef11c6e1dcf683fd14810e7d2027985f20d01089023200e7"></a>
 
@@ -212,7 +212,7 @@ https://www.youtube.com/watch?v=6AjHNdKtUGU&t=660s
 
 https://www.youtube.com/watch?v=6AjHNdKtUGU&t=690s
 
-> I had Dusk and Dawn, I'd kill her easily, but because I don't have my item yet, I don't do that much damage. Let's recall and buy it. Viego is recalling, so he'll probably become in top side, so we have to watch out for him when we get back here. I'm dead. Never mind, I killed her. She's dead. She
+> I had Dusk and Dawn, I'd kill her easily, but because I don't have my item yet, I don't do that much damage. Let's recall and buy it. Viego is recalling, so he'll probably be coming topside, so we have to watch out for him when we get back here. I'm dead. Never mind, I killed her. She's dead. She
 
 <a id="p-7c73710ba3e0cb6923638a406d4aa89c481ff2052cfc54ff4512655787a9e482"></a>
 
@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=6AjHNdKtUGU&t=690s
 
 https://www.youtube.com/watch?v=6AjHNdKtUGU&t=720s
 
-> had no abilities up onto shield to me. I didn't expect it to ult me because I was like, I didn't think it would be even close. I thought I'd win pretty hard. But, um, yeah, she does a lot of damage.
+> had no abilities up once she ulted me. I didn't expect her to ult me because I was like, I didn't think it would be even close. I thought I'd win pretty hard. But, um, yeah, she does a lot of damage.
 
 <a id="p-ff86a8cc5e2f61816ace525209d08ad9cd0f7c0fe61b464028a4d6a690ae2397"></a>
 
@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=6AjHNdKtUGU&t=900s
 
 https://www.youtube.com/watch?v=6AjHNdKtUGU&t=930s
 
-> Ambessa is fine, because she ulted me. It should not have me, she was dead, because I had red buff slowing her and I have Ignite for Nimbus Cloak. LeBlanc will be top. Nocturne tried ulting MF. There we go, he got it. She doesn't have flash. She should be dead. LeBlanc could be, no, LeBlanc spot.
+> Ambessa is fine, because she ulted me. If she didn’t ult me, she was dead, because I had red buff slowing her and I have Ignite for Nimbus Cloak. LeBlanc will be top. Nocturne tried ulting MF. There we go, he got it. She doesn't have flash. She should be dead. LeBlanc could be, no, LeBlanc's bot.
 
 <a id="p-6cd471f1e1cc8429e6c9d2d0e99f740db065bde0ed35af340aa9642ad6e32f32"></a>
 

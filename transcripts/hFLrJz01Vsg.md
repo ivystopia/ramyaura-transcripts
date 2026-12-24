@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=390s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=420s
 
-> He has to flash on us if he wants to kill us. He has flash because I have it. He's gonna flash away here. Okay, but why would he flash into me? I know he's flashing to hit his Q, but that's not gonna save him. He could have just flashed instantly as soon as he gets hit by the shroom, just flash away. He was fine. He was, like, greeting a little bit there.
+> He has to flash on us if he wants to kill us. He has flash because I have it. He's gonna flash away here. Okay, but why would he flash into me? I know he's flashing to hit his Q, but that's not gonna save him. He could have just flashed instantly as soon as he gets hit by the shroom, just flash away. He was fine. He was, like, greeding a little bit there.
 
 <a id="p-4547821c807609be5bdb03abb34fd79ec908a68610eb4c9b50cb84f9189c0917"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=626s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=656s
 
-> won't. This wave is pushing into me. Make sure when you're walking, like even if you're walking there, like you might think it's quicker to walk through the jungle, but you get the homeguard, so it's quicker to walk through lane. If you walk through lane— if you walk in the jungle, you lose the homeguard. Graves could be here. Gromp is gone. Let's see if Darius walks up here. This shouldn't be warded, so he doesn't know I'm here. Yeah, he walks up. Why am I walking away from him? Run into him, Rammy. He has nothing up. He's dead.
+> won't. This wave is pushing into me. Make sure when you're walking, like even if you're walking there, like you might think it's quicker to walk through the jungle, but you get the homeguard, so it's quicker to walk through lane. If you walk through lane— if you walk in the jungle, you lose the homeguard. Graves could be here. Gromp is gone. Let's see if Darius walks up here. This shouldn't be warded, so he doesn't know I'm here. Yeah, he walks up. Why am I walking away from him? Run into him, Ramy. He has nothing up. He's dead.
 
 <a id="p-38f09530fef4adb1bef71b598c07ff54b215f951815b5c8b3884dc9d74069f79"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1106s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1136s
 
-> for Baron. I don't have TP. My Yasuo is probably not playing TP. He might be actually into Akali. No, he's not. So someone has to be bot, and I'm quicker, even though neither of us have TP right now. Someone has to be here. I'm quicker than him, and I also have prio. Bro, oh, he grumped? Wait, did Zac ult the gromp? I didn't see. I thought he just eat it. 145 for the tower? Yeah, it's just the plate you get, I guess. That's why I wasn't too worried about getting it earlier. It's not like last season where, like,
+> for Baron. I don't have TP. My Yasuo is probably not playing TP. He might be actually into Akali. No, he's not. So someone has to be bot, and I'm quicker, even though neither of us have TP right now. Someone has to be here. I'm quicker than him, and I also have prio. Bro, oh, he ulted Gromp? Wait, did Zac ult the gromp? I didn't see. I thought he just eat it. 145 for the tower? Yeah, it's just the plate you get, I guess. That's why I wasn't too worried about getting it earlier. It's not like last season where, like,
 
 <a id="p-4fe31eb8c53e1c86849ed9df10e1311482557533c6fae833b8b1e9716fc8caa4"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1341s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1371s
 
-> I'm annoyed my Zac took so long to go in on them, and he also went on the wrong target. Like, he should E on Karma. Why is he trying to E on Ezreal here? Like, he wasted time going for this. We took so much damage from the Baron because he was not going in on them. Like, is Ezreal focus? Like, just go in on them instantly when they walk up. Like, I don't have to ping it, man. Like, he only went in after I pinged it. It should be obvious. Like, there's still four people alive. We only killed Graves. You have to turn when they go in.
+> I'm annoyed my Zac took so long to go in on them, and he also went on the wrong target. Like, he should E on Karma. Why is he trying to E on Ezreal here? Like, he wasted time going for this. We took so much damage from the Baron because he was not going in on them. Like, he's letting Ezreal poke us. Like, just go in on them instantly when they walk up. Like, I don't have to ping it, man. Like, he only went in after I pinged it. It should be obvious. Like, there's still four people alive. We only killed Graves. You have to turn when they go in.
 
 <a id="p-88bba9dac574037237a1b4a2b1d0c032aab2215046d12da52bd7a338f260a9a6"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1401s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1431s
 
-> especially, like, top two auto attackers. Let's place some shrooms around Baron, but I don't want to die to face-checking Akali or something. I think I should be okay. My whole team's here if they do go on me. We'll go Bloodletters, and then last item we'll get Zhonya's. Akali has bought no TP, but we can't start this. We have to fight them first. If
+> especially, like, top two auto attackers. Let's place some shrooms around Baron, but I don't want to die to face-checking Akali or something. I think I should be okay. My whole team's here if they do go on me. We'll go Bloodletter's, and then last item we'll get Zhonya's. Akali has bought no TP, but we can't start this. We have to fight them first. If
 
 <a id="p-6aaef7fc0ab9cfe3d21a6449f58a6de3bc930053ea794ffd1cd085cf2f8fbc42"></a>
 
@@ -420,7 +420,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1461s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1491s
 
-> Yasuo's kind of cooking them 1v3. I have my Bloodletters now. I have TP when I respawn, but it will be gone by the time I respawn. She's in a shroom, right? Yeah, she is. Why no Zhonya's this game? I will. I will go Zhonya's, but the thing is, Zhonya's, you guys, like, it does help against Akali, but it doesn't always save you, because you can just wait out your Zhonya's. You have to
+> Yasuo's kind of cooking them 1v3. I have my Bloodletter's now. I have TP when I respawn, but it will be gone by the time I respawn. She's in a shroom, right? Yeah, she is. Why no Zhonya's this game? I will. I will go Zhonya's, but the thing is, Zhonya's, you guys, like, it does help against Akali, but it doesn't always save you, because you can just wait out your Zhonya's. You have to
 
 <a id="p-21c37e154eddbe8e4f64f255c45e0210b9d9d0ded9ff14f4b73db3446394a449"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1491s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1521s
 
-> predict her R when Zhonya's. It's hard to react to her R. You have to predict it, and then if you just predict it wrong, then she just waits and kills you. But it's still helpful, and I will go with last item. But Bloodletters is important here. Look at the amount of MR they have. Well, these two. Graves also has his E. Remember, his E gives him like 200 MR. And I also have a Zac and a Brand. He's going Liandry's, okay good. I thought he was building Bloodletters for a second. I was gonna tell him to not build it
+> predict her R when Zhonya's. It's hard to react to her R. You have to predict it, and then if you just predict it wrong, then she just waits and kills you. But it's still helpful, and I will go with last item. But Bloodletter's is important here. Look at the amount of MR they have. Well, these two. Graves also has his E. Remember, his E gives him like 200 MR. And I also have a Zac and a Brand. He's going Liandry's, okay good. I thought he was building Bloodletter's for a second. I was gonna tell him to not build it
 
 <a id="p-fbb983ece91eb9224b64a981a1310c6b8b3d550f1ee7cf23102eb244ed47da06"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1641s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1671s
 
-> Is Bloodletter always better than Void Staff? No, but honestly usually it is. If you're solo AP, then Void Staff is better, or if, like, if your teammates that are AP are not that useful, then Void Staff can be better. Or if someone else on your team has Bloodletters as well. You know what's funny? Brand would have caught up to Graves if he went instantly, but he waited a little bit. Oh, unlucky.
+> Is Bloodletter always better than Void Staff? No, but honestly usually it is. If you're solo AP, then Void Staff is better, or if, like, if your teammates that are AP are not that useful, then Void Staff can be better. Or if someone else on your team has Bloodletter's as well. You know what's funny? Brand would have caught up to Graves if he went instantly, but he waited a little bit. Oh, unlucky.
 
 <a id="p-849a7e47c30ac11042d9534b2e19306a0346bfae5e59c03850a40c44ab8064cd"></a>
 
@@ -476,7 +476,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1671s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1701s
 
-> Let's just secure this top jungle with shrooms so that we can push out top. I don't want to be alone in side lane against Akali, that's why I'm not going bot. She'll just kill me one v one, even with Zhonya's and stuff. Honestly, it's probably a ward on the Fae Light, so they probably saw me there that whole time. Nice, that's the main target, and he got one-shot, perfect. Now I can— I'm good into everyone else on their team. Like I can
+> Let's just secure this top jungle with shrooms so that we can push out top. I don't want to be alone in side lane against Akali, that's why I'm not going bot. She'll just kill me one v one, even with Zhonya's and stuff. Honestly, it's probably a ward on the Faelight, so they probably saw me there that whole time. Nice, that's the main target, and he got one-shot, perfect. Now I can— I'm good into everyone else on their team. Like I can
 
 <a id="p-0bf93d948f2d73fe19ac47869a5770dc49ecf521dfdc350a08ecaac1b5255e01"></a>
 
@@ -500,7 +500,7 @@ https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1761s
 
 https://www.youtube.com/watch?v=hFLrJz01Vsg&t=1790s
 
-> I don't really know why. I just feel like it doesn't fill the niche that I want it to. Because if I want damage, then Void Staff is always better because it gives 10% extra magic pen. And then Bloodletters just has the other value where it increases my teammate's damage and also gives HP. So I don't see what reason to go Cryptbloom. The only thing that Cryptbloom gives over the other two is CDR. Well played, Yasuo and Draven as well,
+> I don't really know why. I just feel like it doesn't fill the niche that I want it to. Because if I want damage, then Void Staff is always better because it gives 10% extra magic pen. And then Bloodletter's just has the other value where it increases my teammate's damage and also gives HP. So I don't see what reason to go Cryptbloom. The only thing that Cryptbloom gives over the other two is CDR. Well played, Yasuo and Draven as well,
 
 <a id="p-b28f0f376116e82436e15cfc1211ee89f0c99dccecbccc6ba35d44557e400385"></a>
 

@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=906s
 
 https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=936s
 
-> There's a ward here that she TP'd to because I was like, I didn't see her walk there. Only procs off Liandry? No, it procs on Q and R. By that point, right, like, you're playing with no rune in lane, basically no rune. Like, it only procs on your Q in lane. Whereas Ahri, at least, Ahri procs on Q and on your auto attacks, so it procs on two things. But Deathfire Touch doesn't proc on your auto attacks.
+> There's a ward here that she TP'd to because I was like, I didn't see her walk there. Only procs off Liandry? No, it procs on Q and R. By that point, right, like, you're playing with no rune in lane, basically no rune. Like, it only procs on your Q in lane. Whereas Aery, at least, Aery procs on Q and on your auto attacks, so it procs on two things. But Deathfire Touch doesn't proc on your auto attacks.
 
 <a id="p-4b05ffe3760e7986549f0a911f7995d716fba56ae2e329af57b259e54c30621f"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=936s
 
 https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=966s
 
-> So I think Ahri is just a better version of it. Of course, it has a little bit less scaling than, like, I'm sure Deathfire Touch does more damage in the late game, but Ahri actually does something in lane. So if you really want to go that type of rune, then I would go Ahri. And there's also Dark Harvest, which is a similar rune, in my opinion, because it's just a late-game shroom rune. Heralding for one plate is not worth, by the way, but sure.
+> So I think Aery is just a better version of it. Of course, it has a little bit less scaling than, like, I'm sure Deathfire Touch does more damage in the late game, but Aery actually does something in lane. So if you really want to go that type of rune, then I would go Aery. And there's also Dark Harvest, which is a similar rune, in my opinion, because it's just a late-game shroom rune. Heralding for one plate is not worth, by the way, but sure.
 
 <a id="p-4cfc4fd57f4eae774b57e348b835eb640db7f8033ce380792245b6c90b9b196c"></a>
 
@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=1056s
 
 https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=1086s
 
-> have been if we had the Herald for this. But we Heralded one plate. Ahri betrays herself, yeah, it does. That is one downside to Ahri. Please tell me I can get this. Zaahen recalled, I think, though. Oh, okay, the crystal sworn. It's just one auto from dying. We get this then. Bro, my shroom doesn't kill the backline. That's crazy to me, by the way.
+> have been if we had the Herald for this. But we Heralded one plate. Aery betrays herself, yeah, it does. That is one downside to Aery. Please tell me I can get this. Zaahen recalled, I think, though. Oh, okay, the crystal sworn. It's just one auto from dying. We get this then. Bro, my shroom doesn't kill the backline. That's crazy to me, by the way.
 
 <a id="p-cb3623f9486aa654282b88520cb5a3205ff34c3729ed2b76e868a46a84d20346"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=1299s
 
 https://www.youtube.com/watch?v=IzyUTsN9Ksk&t=1329s
 
-> Do I need to go help? Nah, Voli is dead. Nothing we can do here. I'll go top. I should recall because Irelia is not up yet to defend top. Instead of taking these crugs. Please don't cancel me. Thank you.
+> Do I need to go help? Nah, Voli is dead. Nothing we can do here. I'll go top. I should recall because Irelia is not up yet to defend top. Instead of taking these Krugs. Please don't cancel me. Thank you.
 
 <a id="p-b40c384b55bb5017042280d6cb5e2ec4868b2164ddfc3ca7887970a796e6aaa8"></a>
 

@@ -92,7 +92,7 @@ https://www.youtube.com/watch?v=9C7opI3Ixp8&t=240s
 
 https://www.youtube.com/watch?v=9C7opI3Ixp8&t=270s
 
-> Missed the minion. Ward for Graves. I don't have no idea where he is. I need to try kill Aatrox, I think. Care about bloodletters even
+> Missed the minion. Ward for Graves. I don't have no idea where he is. I need to try kill Aatrox, I think. Care about Bloodletter's even
 
 <a id="p-272582fd68323ddce8fb415a755811da9ba9cb255d5ce146b6d467716e5bebdb"></a>
 
@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=9C7opI3Ixp8&t=270s
 
 https://www.youtube.com/watch?v=9C7opI3Ixp8&t=300s
 
-> if they're not proper tanks? If my team's full AP, I will, yeah. My bad. He probably warded the bush, so he saw me going this here. That hit me.
+> if they're not proper tanks? If my team's full AP, I will, yeah. My bad. He probably warded the bush, so he saw me go invis here. That hit me.
 
 <a id="p-59f21f251bf0b508c5fdf39e5357e88816e023b474feef1fbba2f007bda1ceaa"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=9C7opI3Ixp8&t=1200s
 
 https://www.youtube.com/watch?v=9C7opI3Ixp8&t=1230s
 
-> can shroom everything here and they can't walk in. I one-shot all the squishies with my shrooms. Oh, they said Bloodletters next? Nah, they have no MR. I'm not gonna buy Bloodletters. Into the shroom. We just griefed. I have TP, five seconds. Okay, Ezreal.
+> can shroom everything here and they can't walk in. I one-shot all the squishies with my shrooms. Oh, they said Bloodletter's next? Nah, they have no MR. I'm not gonna buy Bloodletter's. Into the shroom. We just griefed. I have TP, five seconds. Okay, Ezreal.
 
 <a id="p-5af26e0dcd8bce7a87f86a7cf4f56e95b072ab6571ec766afb5ece3a3efe8961"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=9C7opI3Ixp8&t=1320s
 
 https://www.youtube.com/watch?v=9C7opI3Ixp8&t=1350s
 
-> You know what, maybe I will. This time to build MR. Bloodletters. I'll just go Void, I think. They keep walking into the shrooms, Senna and Zilean together. Zilean? I mean, Zinzal. Ezreal died.
+> You know what, maybe I will. This time to build MR. Bloodletter's. I'll just go Void, I think. They keep walking into the shrooms, Senna and Zilean together. Zilean? I mean, Xin Zhao. Ezreal died.
 
 <a id="p-54d7b3b93b0df7a2cea86f58a7bc1804bdb5e4cc727654215132e718d0439db3"></a>
 

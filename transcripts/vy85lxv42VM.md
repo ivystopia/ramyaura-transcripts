@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=vy85lxv42VM&t=30s
 
 https://www.youtube.com/watch?v=vy85lxv42VM&t=60s
 
-> Now we just stay in this. We got all the XP. We wait for the next wave and then we'll fight him again. Aatrox could come, yeah. Let's wait for the wave to fully meet. He's gonna base and TP. We'll keep zoning him though.
+> Now we just stay invis. We got all the XP. We wait for the next wave and then we'll fight him again. Aatrox could come, yeah. Let's wait for the wave to fully meet. He's gonna base and TP. We'll keep zoning him though.
 
 <a id="p-bc1ef10b66cb5cf4847f0fa22c29cb3d54a0eebad77a0910d6c9a5ec9723bbb1"></a>
 
@@ -44,7 +44,7 @@ https://www.youtube.com/watch?v=vy85lxv42VM&t=60s
 
 https://www.youtube.com/watch?v=vy85lxv42VM&t=90s
 
-> No, I can't go in this. I wanted to all-in him. I'll go in this in the bush first and then I'll go. No way, I'm aggroing the wave.
+> No, I can't go invis. I wanted to all-in him. I'll go invis in the bush first and then I'll go. No way, I'm aggroing the wave.
 
 <a id="p-f357bad4f37c7e2db308ee10a200f5cec41fdcc4c07292305f2f12ff9c090e28"></a>
 

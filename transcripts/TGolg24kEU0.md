@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=TGolg24kEU0&t=0s
 
 https://www.youtube.com/watch?v=TGolg24kEU0&t=30s
 
-> a little bit though. Really, you think you can do this? He forces my ward, I guess. I probably shouldn't have warded. I'm not really scared of him. Level 1, I'd probably win, to be honest, if he went on me. It's a waste of a ward because I could get ganked now. Okay, bad spacing. Gave him a grasp Q proc. I should have autoed him on that. Okay, lock in, Rami, lock in. You're making mistakes.
+> a little bit though. Really, you think you can do this? He forces my ward, I guess. I probably shouldn't have warded. I'm not really scared of him. Level 1, I'd probably win, to be honest, if he went on me. It's a waste of a ward because I could get ganked now. Okay, bad spacing. Gave him a grasp Q proc. I should have autoed him on that. Okay, lock in, Ramy, lock in. You're making mistakes.
 
 <a id="p-5fd0089f5b8ce2f095fdb7a014e7d8a113f897e68ced956332d26744a7bfbd0a"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=TGolg24kEU0&t=1200s
 
 https://www.youtube.com/watch?v=TGolg24kEU0&t=1230s
 
-> Could TP. Riven best OTP for top? Yeah, but Riven's kind of generic. I don't like that. Okay, huge Velkoz ult. I'm actually dead because I used my blind before he... Okay, I went.
+> Could TP. Riven best OTP for top? Yeah, but Riven's kind of generic. I don't like that. Okay, huge Vel'Koz ult. I'm actually dead because I used my blind before he... Okay, I went.
 
 <a id="p-7bc3842b82ff522fd1be98f9e098cfecfd5d818bd6424331c2c336a1d2f6934b"></a>
 

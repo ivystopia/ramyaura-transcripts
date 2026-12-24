@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=85tr4Vmwcz8&t=660s
 
 https://www.youtube.com/watch?v=85tr4Vmwcz8&t=690s
 
-> I'm holding the wave anyway, might as well run at him. Does Statikk Shiv better to win lane. If you're trying to win lane, then Dusk and Dawn is better because it's better in the 1v1. The Statikk Shiv could be better if you're trying to win through CS. This
+> I'm holding the wave anyway, might as well run at him. Dusk or Statikk better to win lane? If you're trying to win lane, then Dusk and Dawn is better because it's better in the 1v1. The Statikk Shiv could be better if you're trying to win through CS. This
 
 <a id="p-8ca5f74dd19f29dbcf8583758ed6d5236e3721baac514ffa182394071fa321c4"></a>
 

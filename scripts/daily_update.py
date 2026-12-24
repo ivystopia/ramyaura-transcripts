@@ -24,18 +24,6 @@ import sys
 import tempfile
 
 REMOTE = 'git@github.com:ivystopia/ramyaura-transcripts.git'
-SAFE_RULES = {
-    'champion-Naafiri-000', 'champion-Xerath-003', 'champion-Skarner-004',
-    'champion-Cassiopeia-007', 'champion-Kassadin-008', 'champion-KSante-009',
-    'champion-Sejuani-011', 'champion-XinZhao-012', 'champion-Tryndamere-016',
-    'champion-Illaoi-019', 'champion-Wukong-022', 'champion-Veigar-024',
-    'item-3041-040', 'item-2504-041', 'item-3137-042', 'item-4645-043',
-    'item-3155-044', 'item-1052-045', 'player-Crownie-046', 'player-SkewMond-048',
-    'player-BrokenBlade-049', 'expanded-Naafiri', 'expanded-RekSai',
-    'expanded-MonkeyKing', 'expanded-Gangplank', 'expanded-Lissandra',
-    'expanded-3157', 'expanded-4645', 'expanded-3077', 'expanded-1082',
-    'item-leandry', 'item-nashers', 'rune-electricute', 'concept-cheater-recall',
-}
 
 
 def utc():
@@ -189,6 +177,7 @@ def prepare_reading(archive, batch):
     from ramyaura.library import ASSETS
     from ramyaura.riot_reference import RiotReference
     from ramyaura.terminology import Terminology, apply_corrections, text_hash
+    rules = load_script(Path(__file__).resolve().parents[1], 'reading_rules')
     export = archive / 'data/exports' / batch
     manifest = read(export / 'manifest.json')
     for name, entry in manifest['files'].items():
@@ -197,11 +186,12 @@ def prepare_reading(archive, batch):
     lexicon = Terminology(ASSETS, reference, archive / 'data/exports/regular-uploads/manifest.json')
     processed = []
     grouped = defaultdict(list)
-    for row in rows(export / 'corpus.jsonl'):
+    originals = rows(export / 'corpus.jsonl')
+    vocabulary = rules.video_vocabulary(originals)
+    for row in originals:
         require(row['text'].strip(), 'An empty speech response needs source review before automatic publication')
-        proposed = lexicon.corrections(row)
-        edits = [edit for edit in proposed if edit['rule_id'] in SAFE_RULES]
-        uncertain = [dict(api=e['original'], start=e['start'], end=e['end'], target='Possible ' + e['replacement'] + '; needs contextual review before correction.') for e in proposed if e['rule_id'] not in SAFE_RULES]
+        edits, uncertain = rules.reading_decisions(
+            row['text'], lexicon.corrections(row), vocabulary[row['source']['video_id']])
         text = apply_corrections(row['text'], edits)
         row = dict(row, text=text, text_original=row['text'], text_sha256=text_hash(text),
                    terminology_corrections=edits, terminology_uncertainties=uncertain,
@@ -224,7 +214,7 @@ def prepare_reading(archive, batch):
         'correction_count': sum(len(r['terminology_corrections']) for r in processed),
         'corrected_passages': sum(bool(r['terminology_corrections']) for r in processed),
         'unresolved_terminology_candidates': sum(len(r['terminology_uncertainties']) for r in processed),
-        'scope': 'Automatic spelling rules only; no per-passage editorial or audio review.',
+        'scope': 'Automatic spelling and context rules only. No per-passage editorial or audio review.',
     })
     return destination
 

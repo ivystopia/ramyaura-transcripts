@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=at3BFFWjylo&t=1080s
 
 https://www.youtube.com/watch?v=at3BFFWjylo&t=1110s
 
-> just ult you and then just get away, and yeah, because I just killed that Jarvan if he just stays in the pit with me. My bad though. Nice, well played team. At least I got the shrooms off so my team could finish them off after. Oh, the snipe. Oh. One more building. Shadowflame. I think Shadowflame's good. Man, that bot wave is so bad for us. I can't go bot. Man, it's not Azap. I mean, he hit
+> just ult you and then just get away, and yeah, because I just killed that Jarvan if he just stays in the pit with me. My bad though. Nice, well played team. At least I got the shrooms off so my team could finish them off after. Oh, the snipe. Oh. One more building. Shadowflame. I think Shadowflame's good. Man, that bot wave is so bad for us. I can't go bot. Man, it's not Azzapp. I mean, he hit
 
 <a id="p-67d0704cc0e629bdef9fad78c813c48aa680d15bf9e96689ea9dc071a597a36f"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=at3BFFWjylo&t=1650s
 
 https://www.youtube.com/watch?v=at3BFFWjylo&t=1680s
 
-> Nice. I told you we were gonna win this game. GG. Hey, well played to Talon. Talon popped off. Near the game was over and he had 0/7 Rek'Sai and 0/3 Janna. Yeah, I mean, I know Rek'Sai's still a useful champ even if he's 0/3. All he has to do is knock people up. That was Yozu on Lux? Why is he not duo with Qwik? Is it the real Yozu? Well
+> Nice. I told you we were gonna win this game. GG. Hey, well played to Talon. Talon popped off. Near the game was over and he had 0/7 Rek'Sai and 0/3 Janna. Yeah, I mean, I know Rek'Sai's still a useful champ even if he's 0/3. All he has to do is knock people up. That was Yozu on Lux? Why is he not duo with Cupic? Is it the real Yozu? Well
 
 <a id="p-0063f090fb6ca520b3999aa5cab5eb49c7a2d5b26671d8eb4e56e382a5fe1dc2"></a>
 

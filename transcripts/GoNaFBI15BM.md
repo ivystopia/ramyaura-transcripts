@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=GoNaFBI15BM&t=270s
 
 https://www.youtube.com/watch?v=GoNaFBI15BM&t=300s
 
-> Kill him quickly before he gets mega, and then we'll push out the wave. He has TP. We should still be able to push out the wave. Just shroom it. The next wave. And we can start building towards our stack Shiv. I think we buy the Aether Wisp component first, and then the dagger component, whatever they were, Scout's Slingshot. He's not
+> Kill him quickly before he gets mega, and then we'll push out the wave. He has TP. We should still be able to push out the wave. Just shroom it. The next wave. And we can start building towards our Statikk Shiv. I think we buy the Aether Wisp component first, and then the dagger component, whatever they were, Scout's Slingshot. He's not
 
 <a id="p-dbb5da283ff6eccef23b485ccdf693a1f161bdd087012a3425d306ab1600cc94"></a>
 
@@ -172,7 +172,7 @@ https://www.youtube.com/watch?v=GoNaFBI15BM&t=540s
 
 https://www.youtube.com/watch?v=GoNaFBI15BM&t=570s
 
-> the same Rammy. All right, let's get some plates, finally. We do actually have enough for Statikk Shiv, don't we? Should we go and base and get it? Low-key, won't having Statikk Shiv, like, means that I can't just, I can't freeze on the Gnar at all? Because
+> the same Ramy. All right, let's get some plates, finally. We do actually have enough for Statikk Shiv, don't we? Should we go and base and get it? Low-key, won't having Statikk Shiv, like, means that I can't just, I can't freeze on the Gnar at all? Because
 
 <a id="p-52ec1cf3cd82d02552a94e20428dc50ba100965c8ea03c3d7400af8d27ce91ff"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=GoNaFBI15BM&t=1110s
 
 https://www.youtube.com/watch?v=GoNaFBI15BM&t=1140s
 
-> quickly go catch top wave. I'm level 16, by the way. I'm insanely strong. Akali wants top wave? Okay, never mind, I'll take it. I would have left it for you, Akali. You decided to recall. The good thing is, like, with stack Shiv, like my CS is so good. I'm 10 CS per minute because I just can't miss any minions. You
+> quickly go catch top wave. I'm level 16, by the way. I'm insanely strong. Akali wants top wave? Okay, never mind, I'll take it. I would have left it for you, Akali. You decided to recall. The good thing is, like, with Statikk Shiv, like my CS is so good. I'm 10 CS per minute because I just can't miss any minions. You
 
 <a id="p-3d13c620bb2269e9f1d1c850b191c471652820e266ec7f051de53b100af5f9c7"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=GoNaFBI15BM&t=1170s
 
 https://www.youtube.com/watch?v=GoNaFBI15BM&t=1200s
 
-> lane because Ezreal's top, so. Okay, now I can hit him. There we go, with the stack Shiv. Burn with the Dusk and Dawn there. I'm taking a bit of damage, but I can heal up. If the Krugs are up, then I'll heal up off them quickly. They're about to spawn with the lifesteal we have from the Omnivamp boots. Also, if you
+> lane because Ezreal's top, so. Okay, now I can hit him. There we go, with the Statikk Shiv. Burn with the Dusk and Dawn there. I'm taking a bit of damage, but I can heal up. If the Krugs are up, then I'll heal up off them quickly. They're about to spawn with the lifesteal we have from the Omnivamp boots. Also, if you
 
 <a id="p-7099e69d4024277f7e2305cf7a956bd8d65c8c0ad00531d4f2eebea9d976e350"></a>
 

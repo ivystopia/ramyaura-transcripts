@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=y-RqY2eGXAo&t=1412s
 
 https://www.youtube.com/watch?v=y-RqY2eGXAo&t=1442s
 
-> gonna die. I'm in this. I should just focus on the Kindred, get her ult out and then go in. Oh no, I played that badly, but positioning from our team is bad. I don't know why we're flanking them.
+> gonna die. I'm invis. I should just focus on the Kindred, get her ult out and then go in. Oh no, I played that badly, but positioning from our team is bad. I don't know why we're flanking them.
 
 <a id="p-bce66f4bb1942c25b4e580f054e284ab99401a6c2002cf2f50716ce5e01e7c9e"></a>
 

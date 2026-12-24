@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=TXoUtYWYOf8&t=660s
 
 https://www.youtube.com/watch?v=TXoUtYWYOf8&t=690s
 
-> without taking damage. Poppy might be coming top again. I think I'm gonna recall here because I have Dusk and Dawn and I think Poppy will be topside. Oh, shizbot. Anyway, I have Dusk and Dawn. I also have TP, but I think it's not needed. Or, like, even if it was, like, I'm
+> without taking damage. Poppy might be coming top again. I think I'm gonna recall here because I have Dusk and Dawn and I think Poppy will be topside. Oh, she's bot. Anyway, I have Dusk and Dawn. I also have TP, but I think it's not needed. Or, like, even if it was, like, I'm
 
 <a id="p-ce1d7580a1cfbfc271c8aeefc60bfb8e86b4c8a837bf45fc97362484a2331bfe"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=TXoUtYWYOf8&t=900s
 
 https://www.youtube.com/watch?v=TXoUtYWYOf8&t=930s
 
-> I felt like I didn't need to blind Zeri because Nidalee was there to one-shot her, so I could blind lock and try and save Rell, but guess not. Anyway, at least I didn't die. Remember, Kayle no sums, and I have red buff, so I can slow her when I run at her, and I have Swifties. She's not allowed XP. You
+> I felt like I didn't need to blind Zeri because Nidalee was there to one-shot her, so I could blind Locke and try and save Rell, but guess not. Anyway, at least I didn't die. Remember, Kayle no sums, and I have red buff, so I can slow her when I run at her, and I have Swifties. She's not allowed XP. You
 
 <a id="p-a09051e5d21da30434acd803813b086c80b5bb783c354255ed3d6f88315f05bd"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=TXoUtYWYOf8&t=1020s
 
 https://www.youtube.com/watch?v=TXoUtYWYOf8&t=1050s
 
-> will just kill her. To be fair, it is third drake, like maybe I should be there. Definitely should be. Anyway, let's recall and we can TP if needed, as long as Zeri doesn't cancel me. Oh, I don't have TP actually, one moment, I forgot I used it. We can walk there. Start walking towards mid, and then if something happens, we're at drake. If not, we'll just walk back to top. Maybe look for a lock as
+> will just kill her. To be fair, it is third drake, like maybe I should be there. Definitely should be. Anyway, let's recall and we can TP if needed, as long as Zeri doesn't cancel me. Oh, I don't have TP actually, one moment, I forgot I used it. We can walk there. Start walking towards mid, and then if something happens, we're at drake. If not, we'll just walk back to top. Maybe look for Locke as
 
 <a id="p-37d3f8cea571ec29a9327218babd023a51dd18ad6e8ae54ac7ca3467f45b0e78"></a>
 

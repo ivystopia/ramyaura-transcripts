@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1204s
 
 https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1294s
 
-> Maybe I go Zhonya actually. Why do you go Statikk Shiv already, and why doesn't Dustin do so AP? I go Statikk into
+> Maybe I go Zhonya actually. Why do you go Statikk so rarely, and why is Dusk and Dawn so OP? I go Statikk into
 
 <a id="p-6b5c5dd7a0ab1a4566b21242cb9156de208fa2afa08ca0ea616f6961055ec7f8"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1294s
 
 https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1324s
 
-> uninteractive matchups, so I could have gone it this game, but I don't know, I felt fine this game, so I didn't. And Dustin does strong because it procs your E on-hit twice after you use an ability. I'll go shroom around Baron.
+> uninteractive matchups, so I could have gone it this game, but I don't know, I felt fine this game, so I didn't. And Dusk and Dawn is strong because it procs your E on-hit twice after you use an ability. I'll go shroom around Baron.
 
 <a id="p-8165f9edb686a71a48887ba5460b79119c2e7fb8f165c6ead2828d1a8367b3da"></a>
 
@@ -396,7 +396,7 @@ https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1504s
 
 https://www.youtube.com/watch?v=4zG2tGpBdl8&t=1534s
 
-> play there. How long do you usually stream for? Like four to six hours until I get hungry. We play team. Arthur has double LP for a second. I was gonna be so happy. Top damage. Bro, that last fight, I
+> play there. How long do you usually stream for? Like four to six hours until I get hungry. Well played, team. Arthur has double LP for a second. I was gonna be so happy. Top damage. Bro, that last fight, I
 
 <a id="p-868f632e49da27ea53e7bc6298d286e7fcb07c0a3f8a35af8ea3dd9a470d1f1b"></a>
 

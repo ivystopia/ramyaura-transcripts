@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=8PeC8_rb8zc&t=300s
 
 https://www.youtube.com/watch?v=8PeC8_rb8zc&t=330s
 
-> to flash assault. Come on, go push the wave. There's the level six. When he goes to the cannon, I'll go for him. Nice. Can always use the cannons.
+> to flash his ult. Come on, go push the wave. There's the level six. When he goes to the cannon, I'll go for him. Nice. Can always use the cannons.
 
 <a id="p-dfae76ee6d60a45df67c8b4a9f6a0cf8ea3eff37b8e44cd30726522d197a7a83"></a>
 

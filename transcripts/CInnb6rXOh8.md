@@ -212,7 +212,7 @@ https://www.youtube.com/watch?v=CInnb6rXOh8&t=690s
 
 https://www.youtube.com/watch?v=CInnb6rXOh8&t=720s
 
-> Don't let him enter. Leonis, I mean, not Leonid, LeBlanc behind him.
+> Don't let him enter. Leona's, I mean, not Leona, LeBlanc's behind him.
 
 <a id="p-804fdb6cf3eacd23046ae78d50a994b7c5f6c5c6afe06e845627fc24a1f4078e"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=CInnb6rXOh8&t=810s
 
 https://www.youtube.com/watch?v=CInnb6rXOh8&t=840s
 
-> Wait, he ulted me. What? I didn't even notice that. I thought he ulted Pant. I think he ulted me just because he knew he was gonna kill Panth with the auto anyway. That Q was insane.
+> Wait, he ulted me. What? I didn't even notice that. I thought he ulted Panth. I think he ulted me just because he knew he was gonna kill Panth with the auto anyway. That Q was insane.
 
 <a id="p-cbaa7945e2aa228bf71307cd3d245d380389dd7ab623bf7e5a54ce82e2d0de4c"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=CInnb6rXOh8&t=1110s
 
 https://www.youtube.com/watch?v=CInnb6rXOh8&t=1140s
 
-> All right, nice game. 1600 LP secured. Bangin' game for 1600 LP. Nice. Hey, well played to my jungle mid— jungle support, sorry. Well, all of them, but jungle support were the ones. Oh, it's Spear Shot on Pant. Jungle support. Well played, guys. Thank you, Spear Shot. I didn't realize it was Spear Shot. That's the three
+> All right, nice game. 1600 LP secured. Bangin' game for 1600 LP. Nice. Hey, well played to my jungle mid— jungle support, sorry. Well, all of them, but jungle support were the ones. Oh, it's Spear Shot on Panth. Jungle support. Well played, guys. Thank you, Spear Shot. I didn't realize it was Spear Shot. That's the three
 
 <a id="p-73818e83612839365cbc04ce920127f747fae4bab8a241b20c5c198b1c5e3a29"></a>
 

@@ -269,7 +269,7 @@ https://www.youtube.com/watch?v=MghML1o54zw&t=901s
 
 https://www.youtube.com/watch?v=MghML1o54zw&t=931s
 
-> wall. You have to make sure against Chondo you don't stand next to the wall, because then he pillars you between the wall and the pillar and you get stuck. So if you just walk away from the wall, you're fine. I could have gone invis in the bush, but they have a Sion and he can Q me, so I thought it was just— and he also was far away, so I was like, I'll just walk away. It works? Oh, it did work. Okay. I didn't see the nightbot message pop up. Loving the stream, keep up. Thank you, man. I'm also really enjoying streaming.
+> wall. You have to make sure against Trundle you don't stand next to the wall, because then he pillars you between the wall and the pillar and you get stuck. So if you just walk away from the wall, you're fine. I could have gone invis in the bush, but they have a Sion and he can Q me, so I thought it was just— and he also was far away, so I was like, I'll just walk away. It works? Oh, it did work. Okay. I didn't see the nightbot message pop up. Loving the stream, keep up. Thank you, man. I'm also really enjoying streaming.
 
 <a id="p-4475ec73152b5abca7e1c35c8efd8aee7a85160aa1bef03b2133da3c3ac89d29"></a>
 
@@ -437,7 +437,7 @@ https://www.youtube.com/watch?v=MghML1o54zw&t=1531s
 
 https://www.youtube.com/watch?v=MghML1o54zw&t=1561s
 
-> do go into Sett and Warwick as well, but that's only because the Setts and Warwicks I play against are really, really good. If they're not good, if they're not Challenger, I wouldn't go into them. The only Sett I play into is Keshi, right? So I need one more wave for my item. That's why I'm staying. Nice. Enemy team is just trolling now. I think they got really tilted after that top play.
+> do go into Sett and Warwick as well, but that's only because the Setts and Warwicks I play against are really, really good. If they're not good, if they're not Challenger, I wouldn't go into them. The only Sett I play into is Geishuu, right? So I need one more wave for my item. That's why I'm staying. Nice. Enemy team is just trolling now. I think they got really tilted after that top play.
 
 <a id="p-132a8d675a81e0f1151c791bc1fd0ba374127eac2dde24033c65ed4addcf435b"></a>
 
@@ -445,7 +445,7 @@ https://www.youtube.com/watch?v=MghML1o54zw&t=1561s
 
 https://www.youtube.com/watch?v=MghML1o54zw&t=1591s
 
-> Actually, after both top plays. I haven't even died this game, I just realized. I somehow keep living just by going invis or, I don't know, getting out 1 HP. Like when Quinn ganked me the first time. And my trumpet is kind of OP into them because I can blind them. I can blind the Trundle or the Quinn when she goes in, and even the Kai'Sa if she ults in. Obviously I can't do anything to Sion. All right, do I go Bloodletters next? I think I will. We are 3 AP, right? So I'll go Bloodletters. Trundle and Sion, and even Quinn has MR. I'll go Bloodletters. I'll tell them,
+> Actually, after both top plays. I haven't even died this game, I just realized. I somehow keep living just by going invis or, I don't know, getting out 1 HP. Like when Quinn ganked me the first time. And my trumpet is kind of OP into them because I can blind them. I can blind the Trundle or the Quinn when she goes in, and even the Kai'Sa if she ults in. Obviously I can't do anything to Sion. All right, do I go Bloodletter's next? I think I will. We are 3 AP, right? So I'll go Bloodletter's. Trundle and Sion, and even Quinn has MR. I'll go Bloodletter's. I'll tell them,
 
 <a id="p-9683c09c4af582d155d1f129bcd3041eaeb6d09e5c336e10a4983cc559d822b9"></a>
 
@@ -453,7 +453,7 @@ https://www.youtube.com/watch?v=MghML1o54zw&t=1591s
 
 https://www.youtube.com/watch?v=MghML1o54zw&t=1621s
 
-> I go Bloodletters now. Just because Zac could build it. She's building Liandry's, so that's fine. Need to make sure we're there for the next drake. Two minutes and a half though, still. No one's top right now, so my team needs to be careful because Quinn is roaming. I think they're trying to put Sion back into me. Okay, Quinn's bot. Sion's also bot. I have no TP, so nothing I can do about this other than push. I think, don't fight, don't fight, don't fight, don't fight. I don't
+> I go Bloodletter's now. Just because Zac could build it. She's building Liandry's, so that's fine. Need to make sure we're there for the next drake. Two minutes and a half though, still. No one's top right now, so my team needs to be careful because Quinn is roaming. I think they're trying to put Sion back into me. Okay, Quinn's bot. Sion's also bot. I have no TP, so nothing I can do about this other than push. I think, don't fight, don't fight, don't fight, don't fight. I don't
 
 <a id="p-81f71c278ab04e4fb11eb52978fd519c8f20f0de5c4edd101e7626151eb05c54"></a>
 
@@ -501,7 +501,7 @@ https://www.youtube.com/watch?v=MghML1o54zw&t=1771s
 
 https://www.youtube.com/watch?v=MghML1o54zw&t=1798s
 
-> Nice, I ignited a bit too early. I forgot that he is super fast and could get away, and then he has healing with his W and stuff. Can we go Baron? I have Bloodletters now as well, and I'm insanely strong. What did I just— Okay, I accidentally clicked on Herald. Like, where am I taking this? I'll just get the mid wave.
+> Nice, I ignited a bit too early. I forgot that he is super fast and could get away, and then he has healing with his W and stuff. Can we go Baron? I have Bloodletter's now as well, and I'm insanely strong. What did I just— Okay, I accidentally clicked on Herald. Like, where am I taking this? I'll just get the mid wave.
 
 <a id="p-2404beaeed7eea9c2d7529fd73e54e504f0a7cac6065be6a802ede1874634056"></a>
 

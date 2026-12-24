@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=0s
 
-> Oh, their Mel is the AD Seraphine from last game. Hopefully it goes AD Mel. He definitely won't go AD Mel because on the enemy team. Please take his LP. I'm gonna try. Right, we're up against Zyra top here. Why is it, why are they pinging? Oh. Sure, man.
+> Oh, their Mel is the AD Seraphine from last game. Hopefully it goes AD Mel. He definitely won't go AD Mel because on the enemy team. Please take his LP. I'm gonna try. Right, we're up against Yone top here. Why is it, why are they pinging? Oh. Sure, man.
 
 <a id="p-821fc4ae8d74d7840d2c3a1c4e7cbcba5af88698a4a31a18ace62a1e8ae35854"></a>
 
@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1138s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1168s
 
-> I'm just gonna push here, and then when I push this wave out and someone comes to answer it, then I'll move to the team. Hopefully they don't die before then, but might be a bit difficult. And if no one comes to answer me, then I'll just get topped out. Mel's recalling. Don't know if Yone recalled. I didn't see him. I think I'll just grab the plate here, and I'll go to my team. Yone TP'd.
+> I'm just gonna push here, and then when I push this wave out and someone comes to answer it, then I'll move to the team. Hopefully they don't die before then, but might be a bit difficult. And if no one comes to answer me, then I'll just get top tower. Mel's recalling. Don't know if Yone recalled. I didn't see him. I think I'll just grab the plate here, and I'll go to my team. Yone TP'd.
 
 <a id="p-030106b384349e7cc80adf8aca8a1bd2d78675dff9ce5f9c05d710d31b0d639e"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1377s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1407s
 
-> Zhonya's or do I need to buy Banshee's or do I need to buy damage? Zhonya's, I don't see it helping me too much. It would help me, but I don't think it'd be a required item. Banshees, I can see it helping me more than Zhonya's, but again, not really, right? I mean, kind of. I don't know, I'm kind of tempted to just go Shadowflame here. What do you guys think, Shadowflame or Banshees? I'll go Banshees. You know why? Because I can just buy this part now, whereas if I go Shadowflame, I'd only have a rod.
+> Zhonya's or do I need to buy Banshee's or do I need to buy damage? Zhonya's, I don't see it helping me too much. It would help me, but I don't think it'd be a required item. Banshee's, I can see it helping me more than Zhonya's, but again, not really, right? I mean, kind of. I don't know, I'm kind of tempted to just go Shadowflame here. What do you guys think, Shadowflame or Banshee's? I'll go Banshee's. You know why? Because I can just buy this part now, whereas if I go Shadowflame, I'd only have a rod.
 
 <a id="p-a4661fcc521100632b55a77b99dc8581061c0a3f6881441821ee04d51c206f1c"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1407s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1437s
 
-> I asked you guys, two of you said Shadowflame and I still went Banshees. Yeah, that's what I'm thinking. Like, it would reduce their one-shot potential, and also it reduces me getting caught, because, like, you know, if Rell wants to flash on me, she has to get rid of my Banshees first.
+> I asked you guys, two of you said Shadowflame and I still went Banshee's. Yeah, that's what I'm thinking. Like, it would reduce their one-shot potential, and also it reduces me getting caught, because, like, you know, if Rell wants to flash on me, she has to get rid of my Banshee's first.
 
 <a id="p-3860ca05874e614ffa57f9e8e013dfd134457caa9ac2387e3ca96017abd30312"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1497s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1527s
 
-> Yep, fix the side waves, I agree. I need to go buy my Banshees first. The waves are pushing into us, so let's go buy this. We'll fix one of the waves, whether it's top or bot, it doesn't really matter. I guess we'll do top because we have TP, in case we need to TP to Drake early if the team fight breaks out while they're getting vision, and Zed can clear the bot wave because he doesn't have TP.
+> Yep, fix the side waves, I agree. I need to go buy my Banshee's first. The waves are pushing into us, so let's go buy this. We'll fix one of the waves, whether it's top or bot, it doesn't really matter. I guess we'll do top because we have TP, in case we need to TP to Drake early if the team fight breaks out while they're getting vision, and Zed can clear the bot wave because he doesn't have TP.
 
 <a id="p-2901f9e27a1d15ceb425cc648750c10ad69dd71272a2881c3ef42bad9abf7da3"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1587s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1617s
 
-> Go Drake. We can one-shot it. Very nice. My anti-heal's not really done too much. Maybe I'll buy Zhonya as well. Zhonya and Banshee, because I can buy— sell the Oblivion Orb, I can buy the Seekers.
+> Go Drake. We can one-shot it. Very nice. My anti-heal's not really done too much. Maybe I'll buy Zhonya as well. Zhonya and Banshee, because I can buy— sell the Oblivion Orb, I can buy the Seeker's.
 
 <a id="p-c2119039697fb3e0261142a15585e2f32599cad00744b35a554eec707440b856"></a>
 
@@ -436,7 +436,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1617s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1647s
 
-> Or do I just go Shadowflame at that point? I want a shroom Baron, but I don't really know where they are. I see Lissandra and Yone, but I don't see the other three. Should be okay, I think. Wait, I just reset. Stupid liquidity, bro. I haven't seen Yone in so long. Take it. I don't need any gold. I'm not gonna get my full item. I'll just buy a Seekers now. Double
+> Or do I just go Shadowflame at that point? I want a shroom Baron, but I don't really know where they are. I see Lissandra and Yone, but I don't see the other three. Should be okay, I think. Wait, I just reset. Stupid liquidity, bro. I haven't seen Yone in so long. Take it. I don't need any gold. I'm not gonna get my full item. I'll just buy a Seeker's now. Double
 
 <a id="p-8745441edbc58b9274b23b8247cdf194caf1509fcc9c6a089fa7d651477d9341"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1737s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1767s
 
-> off of the thing though. The raptors. I know there's no ward around, so I think because we have a control ward here. Yeah, start it, start it, start it. It's a good start. We do this quite quickly, although Senna's not hitting it. Try not to let the Baron get my banshees, making sure I'm dodging the abilities.
+> off of the thing though. The raptors. I know there's no ward around, so I think because we have a control ward here. Yeah, start it, start it, start it. It's a good start. We do this quite quickly, although Senna's not hitting it. Try not to let the Baron get my Banshee's, making sure I'm dodging the abilities.
 
 <a id="p-8ac89e6e63d441c0b36ebb48febf47203ad92632bd5d881db660a8c815fd13f2"></a>
 
@@ -492,7 +492,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1801s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1831s
 
-> The thing is, they have a Lissandra. It's very scary. Lissandra can easily engage on someone. I'm okay because I have banshees. Like, she needs to Q me before she Rs me, meaning I can flash in time. But the others, I'm scared like Nidalee or Senna or something will get one shot here, or Zed.
+> The thing is, they have a Lissandra. It's very scary. Lissandra can easily engage on someone. I'm okay because I have Banshee's. Like, she needs to Q me before she Rs me, meaning I can flash in time. But the others, I'm scared like Nidalee or Senna or something will get one shot here, or Zed.
 
 <a id="p-071fb4122f440103338a770220ecef420c88da646fdd5dc2ed280c09654cadda"></a>
 
@@ -500,7 +500,7 @@ https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1831s
 
 https://www.youtube.com/watch?v=zeKH9_VTkeE&t=1861s
 
-> Try not to lose my banshees, but it's kind of hard. All right, we got the tower here. Yeah, I lost my banshees. Lee Sin engaged on Senna.
+> Try not to lose my Banshee's, but it's kind of hard. All right, we got the tower here. Yeah, I lost my Banshee's. Lee Sin engaged on Senna.
 
 <a id="p-f528897c9354a69e661644249662c26ce4ba9423d306d864c3ade838a5763c02"></a>
 

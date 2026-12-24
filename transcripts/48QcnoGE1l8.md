@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=360s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=390s
 
-> Really? This shroom is gonna ruin my wave when it's coming back now. Okay, Olaf walked into it before the wave did, nice. Isn't Lok the Akali from yesterday? Uh, no. The Akali was someone else. He was
+> Really? This shroom is gonna ruin my wave when it's coming back now. Okay, Olaf walked into it before the wave did, nice. Isn't Locke the Akali from yesterday? Uh, no. The Akali was someone else. He was
 
 <a id="p-d3be0bd7946877031a91781388e678606a14bd3d54670acba1d6378a884b9b57"></a>
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=450s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=480s
 
-> The fury is around. You going the shroom? Oh, you're going the other way. I'm gonna walk to grubs anyway. We're just taking the grubs 3v4. Enemy team had four people, but they're all low. Olaf recalled. Let's push this out. I did lose a bit for this, but it's worth it. We get the three grubs. Nice.
+> Naafiri is around. You going the shroom? Oh, you're going the other way. I'm gonna walk to grubs anyway. We're just taking the grubs 3v4. Enemy team had four people, but they're all low. Olaf recalled. Let's push this out. I did lose a bit for this, but it's worth it. We get the three grubs. Nice.
 
 <a id="p-32de75daaa48fd712320ba6917683afe26e476ce6f306814a034920984f1321d"></a>
 
@@ -204,7 +204,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=693s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=723s
 
-> my shroom will kill the wave. Oh, it does. I think I have enough darks of stacks then. It does. All right, let's go recall. This lock needs to die. He has mid Jays and a big shutdown. He still has W up. Do
+> my shroom will kill the wave. Oh, it does. I think I have enough darks of stacks then. It does. All right, let's go recall. This Locke needs to die. He has Mejai's and a big shutdown. He still has W up. Do
 
 <a id="p-886693b75137725747082681e15cbcbe6f686d745f4b17398b953f4b9496af64"></a>
 
@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=933s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=963s
 
-> Should we fight this? Should we fight this? 5v3, let's go. Get that lock, he's the main target here.
+> Should we fight this? Should we fight this? 5v3, let's go. Get that Locke, he's the main target here.
 
 <a id="p-870e8a4089a49fde3994cfe27cde2b47bd8ac3b8873c3d72b885311cc3137c47"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=1443s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=1473s
 
-> ten stack Dark Seal for Zhonya? Feels kind of bad, no? For just seekers. I think I have to. Push out top then recall so we can push bot. Or do I sell the anti-heal? I mean, I used my ignite last fight, so I think I need the anti-heal. I'm slowed.
+> ten stack Dark Seal for Zhonya? Feels kind of bad, no? For just Seeker's. I think I have to. Push out top then recall so we can push bot. Or do I sell the anti-heal? I mean, I used my ignite last fight, so I think I need the anti-heal. I'm slowed.
 
 <a id="p-7f96a655f2019576f0eb42195f6d3fd3c113eb008e650bcec97941e7db272519"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=1533s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=1563s
 
-> can still keep pushing, I think. We're not low enough, and we're not too low that we have to recall. I'm the one that's lowest, and I have Zhonya, so it's fine. We can play this. Nefarious recalling. Okay. So
+> can still keep pushing, I think. We're not low enough, and we're not too low that we have to recall. I'm the one that's lowest, and I have Zhonya, so it's fine. We can play this. Naafiri's recalling. Okay. So
 
 <a id="p-d495ec60804b9e3c4c951eae1609b94f4417952e8fd3d7c3efa9d5ee45c71e22"></a>
 
@@ -452,7 +452,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=1773s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=1801s
 
-> Don't take any poke on Bessa. Yo guys, the wave. We can't, we need the wave. Where are you going? Okay, fine. You guys are idiots. They're gonna go end now. Okay, they're
+> Don't take any poke Ambessa. Yo guys, the wave. We can't, we need the wave. Where are you going? Okay, fine. You guys are idiots. They're gonna go end now. Okay, they're
 
 <a id="p-1df2d08215e8bcec702ac66f883fb000b166e2c96ddd787ab3c85ff97f632b94"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=48QcnoGE1l8&t=1831s
 
 https://www.youtube.com/watch?v=48QcnoGE1l8&t=1861s
 
-> was a wave behind us. This time I Zhonya's before lock E'd on me. Like, I predicted it, right? Let's mock him. 16 to 5, 5, 5. GG.
+> was a wave behind us. This time I Zhonya's before Locke E'd on me. Like, I predicted it, right? Let's mock him. 16 to 5, 5, 5. GG.
 
 <a id="p-a1137144d00c771d2b73efdb20ed286875db2a3cb698e701aa41c6ada9383aa6"></a>
 

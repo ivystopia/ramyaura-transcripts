@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=RhWTYKmc9xU&t=1079s
 
 https://www.youtube.com/watch?v=RhWTYKmc9xU&t=1109s
 
-> Zilean, wake up, man. Just let us both die here. The only reason I went for Cassiopeia is because we had Zilean next to us, but he was too busy looking at the other guy, the Graves. Anyway, we killed them all in the end, so it's fine. Bloodletters last wouldn't be too great. Nah, they're not gonna build any MR. I'm not gonna go Bloodletters this game, or Void Staff.
+> Zilean, wake up, man. Just let us both die here. The only reason I went for Cassiopeia is because we had Zilean next to us, but he was too busy looking at the other guy, the Graves. Anyway, we killed them all in the end, so it's fine. Bloodletter's last wouldn't be too great. Nah, they're not gonna build any MR. I'm not gonna go Bloodletter's this game, or Void Staff.
 
 <a id="p-8b1caf76cfd1c3a7594337e71469320b991c305e5e5ac8dc1e6639a7b50f146c"></a>
 

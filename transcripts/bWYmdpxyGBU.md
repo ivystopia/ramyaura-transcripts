@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=bWYmdpxyGBU&t=1411s
 
 https://www.youtube.com/watch?v=bWYmdpxyGBU&t=1441s
 
-> Finally, man. You wanna fight? Yo, Charles, what's up? Why dusk without Nash's? I don't like Nash's. What do I buy? I mean, it's Zhonya's, isn't it? Play bot tower? I don't have Baron. I kinda wanna be mid. Uh, come bot, someone. All
+> Finally, man. You wanna fight? Yo, Charles, what's up? Why dusk without Nashor's? I don't like Nashor's. What do I buy? I mean, it's Zhonya's, isn't it? Play bot tower? I don't have Baron. I kinda wanna be mid. Uh, come bot, someone. All
 
 <a id="p-cd65023501ad34cd2682f3aee768744f309f8e90d51cf4858639eda7518728b2"></a>
 

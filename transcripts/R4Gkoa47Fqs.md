@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=870s
 
 https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=900s
 
-> Really? That doesn't hit the back line. It's kind of annoying that that hit him, because I wanted to hit the tower and not him. I can't if the poison's on him, because then I can't hit tower. Can take the Krugs quickly. I mean the raptors. Sad it looks good to power farm. Yeah, it's really nice to take in these camps, the Krugs and the raptors.
+> Really? That doesn't hit the back line. It's kind of annoying that that hit him, because I wanted to hit the tower and not him. I can't if the poison's on him, because then I can't hit tower. Can take the Krugs quickly. I mean the raptors. Statikk looks good to power farm. Yeah, it's really nice to take in these camps, the Krugs and the raptors.
 
 <a id="p-115ea3d8d85e1f72c2e06538e48acef8542165bac9d5a9076a17cb2952167227"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=990s
 
 https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=1020s
 
-> Maybe I have to help them though. Which way did she go? This way? She's dead. Now they can go Drake and I can push top, and I can take her camps again because they're respawning. My camps, sorry, not her camps. My camps. That's my jungle now. Hopefully no Nilah in this bush. I wanted to put on the Fae Light, but I don't want to walk all the way to Fae Light because then I'd die.
+> Maybe I have to help them though. Which way did she go? This way? She's dead. Now they can go Drake and I can push top, and I can take her camps again because they're respawning. My camps, sorry, not her camps. My camps. That's my jungle now. Hopefully no Nilah in this bush. I wanted to put on the Faelight, but I don't want to walk all the way to Faelight because then I'd die.
 
 <a id="p-4cc69a9daf180618457791d6f9dbec208742b8198dd28e725991be33293304ad"></a>
 
@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=1110s
 
 https://www.youtube.com/watch?v=R4Gkoa47Fqs&t=1140s
 
-> She hasn't taken it yet. Maybe she's not. Four K gold. Tab order is messed up. Do that, and then we'll do Liandry, I guess. It's quite good into them. Could go, um, what do you call it? Bloodletters as well. Oh, I should go bot, sorry. Now I can have a second jungle. I
+> She hasn't taken it yet. Maybe she's not. Four K gold. Tab order is messed up. Do that, and then we'll do Liandry, I guess. It's quite good into them. Could go, um, what do you call it? Bloodletter's as well. Oh, I should go bot, sorry. Now I can have a second jungle. I
 
 <a id="p-7f6bc34b6e5dc51d6ff288c775f39e050034e1d8fc7c2feaea0dde5753cf5530"></a>
 

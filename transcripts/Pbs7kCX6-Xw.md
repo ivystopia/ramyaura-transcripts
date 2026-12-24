@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=420s
 
 https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=450s
 
-> Hopefully jungle or action are not here right now. I think I'm getting ganked the way GP is playing. Yeah. We're invis. We're fine here. Keep going, come on. Nice.
+> Hopefully jungle or Akshan are not here right now. I think I'm getting ganked the way GP is playing. Yeah. We're invis. We're fine here. Keep going, come on. Nice.
 
 <a id="p-6ff923222ac076122174246d4b41005ad81e46364bf0e6db2494bdb8654d7390"></a>
 
@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=720s
 
 https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=750s
 
-> Made an item set just to not use it. Classic Rammy. Whenever you have a wave like this that you don't need to be at, always walk out through mid, because if something happens mid, you're there. It's a good little optimization you can do. He has no wards, by the way. He's playing sweeper, so he doesn't know I'm here. He's in the shroom.
+> Made an item set just to not use it. Classic Ramy. Whenever you have a wave like this that you don't need to be at, always walk out through mid, because if something happens mid, you're there. It's a good little optimization you can do. He has no wards, by the way. He's playing sweeper, so he doesn't know I'm here. He's in the shroom.
 
 <a id="p-ca674a34436643cf3871eee6325c9c3769895d8a20a1aab5349da09d7cbea052"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=810s
 
 https://www.youtube.com/watch?v=Pbs7kCX6-Xw&t=840s
 
-> because I, like, the only reason I see for them to nerf it is that they think Statikk Shiv shift Teemo is too oppressive, so they want to nerf something to do with Statikk Shiv, which would be the AD ratios. Hopefully, if they nerf something else, I'm going to be very annoyed, because Teemo does not need nerfs in other stuff. If you want to nerf Statikk Shiv, then I can agree with that. He's in a shroom. Nice.
+> because I, like, the only reason I see for them to nerf it is that they think Statikk Shiv Teemo is too oppressive, so they want to nerf something to do with Statikk Shiv, which would be the AD ratios. Hopefully, if they nerf something else, I'm going to be very annoyed, because Teemo does not need nerfs in other stuff. If you want to nerf Statikk Shiv, then I can agree with that. He's in a shroom. Nice.
 
 <a id="p-268c4e1e17de0f17405b158a96597b47b0bca4cca6080b6f83106345a53cd7d1"></a>
 

@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=AejAFJg8DgE&t=360s
 
 https://www.youtube.com/watch?v=AejAFJg8DgE&t=390s
 
-> right, let's recall somewhere weird so that Pantheon doesn't hit his ult if he tries to ult me. What do you think about Nash's on Teemo? I think Dusk and Dawn is just a better version of Nash's, and then building them both together is fine, but I prefer not doing it. I feel like it's a bit too auto-reliant. I like to be able to use my shrooms as well.
+> right, let's recall somewhere weird so that Pantheon doesn't hit his ult if he tries to ult me. What do you think about Nashor's on Teemo? I think Dusk and Dawn is just a better version of Nashor's, and then building them both together is fine, but I prefer not doing it. I feel like it's a bit too auto-reliant. I like to be able to use my shrooms as well.
 
 <a id="p-63d585e3f3d4a4894285d175467ae7b40fde8b9308930b077b9d2fb7b06cb980"></a>
 
@@ -438,7 +438,7 @@ https://www.youtube.com/watch?v=AejAFJg8DgE&t=1558s
 
 https://www.youtube.com/watch?v=AejAFJg8DgE&t=1588s
 
-> go in, dude? Why did they go in, man? We're gonna lose here. Okay, Kalista's kind of clutching up. You have to dodge the pant Q. Don't get hit by the pant Q. Please don't get hit by the pant Q. Ashe is up. Don't need that AFK.
+> go in, dude? Why did they go in, man? We're gonna lose here. Okay, Kalista's kind of clutching up. You have to dodge the Panth Q. Don't get hit by the Panth Q. Please don't get hit by the Panth Q. Ashe is up. Don't need that AFK.
 
 <a id="p-536a380ed0e15a7d8ae1b48f19762ccbc35fe453d5d3bd1c2af40bbf808e919c"></a>
 
@@ -510,7 +510,7 @@ https://www.youtube.com/watch?v=AejAFJg8DgE&t=1801s
 
 https://www.youtube.com/watch?v=AejAFJg8DgE&t=1831s
 
-> Hey, we won finally, man. We'll play to these two, report the other two. I think I already reported them, right?
+> Hey, we won finally, man. Well played to these two, report the other two. I think I already reported them, right?
 
 <a id="p-cec8bae706a8842500117cb12162be6feb5d990d03cc3c38bbab37de1050325a"></a>
 

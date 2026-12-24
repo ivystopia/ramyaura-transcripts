@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=510s
 
 https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=540s
 
-> gank me. Pantheon is gonna ult mid. Care, Pantheon now. He's gonna ult there. I can already see it. They're gonna lose this. Please just run. Just run, just run. Ah, he's top. Okay. No Dark Seal. I think I just want to get my Langes at this point. Maybe I should have, I don't know. I don't know if I'm even gonna kill him. Did he use ignite? I
+> gank me. Pantheon is gonna ult mid. Care, Pantheon now. He's gonna ult there. I can already see it. They're gonna lose this. Please just run. Just run, just run. Ah, he's top. Okay. No Dark Seal. I think I just want to get my Liandry's at this point. Maybe I should have, I don't know. I don't know if I'm even gonna kill him. Did he use ignite? I
 
 <a id="p-03df3165e2f4cb940e69b677cfe0114e987e7738ee14de9cd5ede2229927ef19"></a>
 
@@ -172,7 +172,7 @@ https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=540s
 
 https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=570s
 
-> think he used ignite, right? He didn't use flash. Maybe I should go Dark Seal. Maybe you're right. I probably should have. I'm just thinking at this point, I just want to rush my Langes because I already spent so much gold on tabbies that my Langes is delayed, right? Do I need to ward? I forget where Vi is. She should be topside actually.
+> think he used ignite, right? He didn't use flash. Maybe I should go Dark Seal. Maybe you're right. I probably should have. I'm just thinking at this point, I just want to rush my Liandry's because I already spent so much gold on tabbies that my Liandry's is delayed, right? Do I need to ward? I forget where Vi is. She should be topside actually.
 
 <a id="p-214c21711912fd4701eebebc6771b65a8028c7369dbc61efe4b83c9dc82a3ce1"></a>
 
@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1230s
 
 https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1260s
 
-> if I was in the bush or just outside of it. That's why I didn't stay in there. No, the crocs are gonna hit that, yeah. He's dead. I saw he was gonna flash. Yo, Anemo, what's up? To
+> if I was in the bush or just outside of it. That's why I didn't stay in there. No, the Krugs are gonna hit that, yeah. He's dead. I saw he was gonna flash. Yo, Anemo, what's up? To
 
 <a id="p-872c80bf81315bd6341b3dc988fac6528c42b2b102cecc8e813f3485bebafbf2"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1290s
 
 https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1320s
 
-> sorry, spear shot. I will flash for you, I don't care, he said. Should be dead to that, I think. Doesn't die to that? Wow. I'm surprised. Thought he'd be dead. That was Liandry's burn and my E on him. 30? It wasn't even close then. That's severely underestimated my damage.
+> sorry, Spear Shot. I will flash for you, I don't care, he said. Should be dead to that, I think. Doesn't die to that? Wow. I'm surprised. Thought he'd be dead. That was Liandry's burn and my E on him. 30? It wasn't even close then. That's severely underestimated my damage.
 
 <a id="p-30a6702367c872332694ae6241e88c56fe0092ca5cfe5e1a4e8c04f0b7352f66"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1320s
 
 https://www.youtube.com/watch?v=CyF6Y9Rtw0I&t=1350s
 
-> I can get my seekers now because I just wasted my flash, so I have no flash to run away. Yeah, just go push bot. Rakan, you good?
+> I can get my Seeker's now because I just wasted my flash, so I have no flash to run away. Yeah, just go push bot. Rakan, you good?
 
 <a id="p-d51de40004737710782528a6d4546af322cd9b2fd9e3fcee62c6bf8dace99ce2"></a>
 

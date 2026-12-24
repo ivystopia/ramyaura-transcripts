@@ -188,7 +188,7 @@ https://www.youtube.com/watch?v=w1i16ucTPh0&t=630s
 
 https://www.youtube.com/watch?v=w1i16ucTPh0&t=660s
 
-> tenacity is quite nice into this guy, but no. I'm a Wits End hater. He has no ult, so I want to look to kill him if I can, and no flash. Nice.
+> tenacity is quite nice into this guy, but no. I'm a Wit's End hater. He has no ult, so I want to look to kill him if I can, and no flash. Nice.
 
 <a id="p-553bcab45769d60d9419f196fd570d262b3965002a38b575850b45dcf84a51a9"></a>
 
@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=w1i16ucTPh0&t=900s
 
 https://www.youtube.com/watch?v=w1i16ucTPh0&t=930s
 
-> There's no point trying to go in this here. Yes, I should be on Drake, right? We go to Drake quickly. Tristana is dead. Just TP, okay. Yeah, we play this Drake.
+> There's no point trying to go invis here. Yes, I should be on Drake, right? We go to Drake quickly. Tristana is dead. Just TP, okay. Yeah, we play this Drake.
 
 <a id="p-bafb99e43a1383277f57b8c681e85b250d2fd22edd5b464c19727ed50393c970"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=w1i16ucTPh0&t=1230s
 
 https://www.youtube.com/watch?v=w1i16ucTPh0&t=1320s
 
-> Nice, good job. I got scared there for a second, that fight. Oh, so close. That shroom was placed better. You got the drake, right? I guess I should've stayed mid. I didn't think they were gonna fight. I'm in the shroom. Did I just buy MR? What's the item here? I have no good banshees. I guess it's good for Blitz hook as well, and they can't easily proc it, I don't think. I guess one Zilean Q or something, but unlikely. We have to wait for next Baron before we end, I think.
+> Nice, good job. I got scared there for a second, that fight. Oh, so close. That shroom was placed better. You got the drake, right? I guess I should've stayed mid. I didn't think they were gonna fight. I'm in the shroom. Did I just buy MR? What's the item here? I have no good Banshee's. I guess it's good for Blitz hook as well, and they can't easily proc it, I don't think. I guess one Zilean Q or something, but unlikely. We have to wait for next Baron before we end, I think.
 
 <a id="p-e41593cde8a3afb057e43e33ede849ac2bd8e2db4b706bcf5d68cde9d588c61e"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=w1i16ucTPh0&t=1410s
 
 https://www.youtube.com/watch?v=w1i16ucTPh0&t=1440s
 
-> One time Deathcap, I'm sorry. It is good though. I think I'm gonna go Void Staff. Maybe I go Bloodthirster. I don't know. I feel like they're all so squishy that Bloodthirster doesn't do too much. But maybe because I have Statikk Shiv, it makes sense. Especially when we have an army Zac. I'm just gonna stay with the team because the enemy team is just gonna engage on them. And there's no point me going side. I'd like to cast it in if Zilean's with him, or even maybe 1v1.
+> One time Deathcap, I'm sorry. It is good though. I think I'm gonna go Void Staff. Maybe I go Bloodthirster. I don't know. I feel like they're all so squishy that Bloodthirster doesn't do too much. But maybe because I have Statikk Shiv, it makes sense. Especially when we have Nami, Zac. I'm just gonna stay with the team because the enemy team is just gonna engage on them. And there's no point me going side. I'd like to cast it in if Zilean's with him, or even maybe 1v1.
 
 <a id="p-24e07e39347b8b9a22cefa1cf475d134d6ce074fc10c255710cab1ee5a4bffc6"></a>
 

@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=YAZEYclWYqc&t=0s
 
-> There against Raider. He has Exhaust, that's new. It's probably actually better than going Ignite into Teemo. Raider and MagicFelix on the same team. We'll establish push with that one auto. He's gonna be in the bush and he's gonna Q the minions. We'll see if we can get an auto on him when he Qs. There we go. And again we establish
+> There against Raider. He has Exhaust, that's new. It's probably actually better than going Ignite into Teemo. Raider and MagiFelix on the same team. We'll establish push with that one auto. He's gonna be in the bush and he's gonna Q the minions. We'll see if we can get an auto on him when he Qs. There we go. And again we establish
 
 <a id="p-8313fc603947f5e13201373f2430a1723592b53226c943f0befda3a7d16d3219"></a>
 
@@ -76,7 +76,7 @@ https://www.youtube.com/watch?v=YAZEYclWYqc&t=180s
 
 https://www.youtube.com/watch?v=YAZEYclWYqc&t=210s
 
-> Anyway, we get him here. Right? Why is he so much faster than me? There we go. Predicted his flash. Let's recall. Oh, Darius, pre-six decides to go all-in with the exhaust. Is this really right? Because Remy can... Yeah, this is wrong. Yeah, this is wrong play
+> Anyway, we get him here. Right? Why is he so much faster than me? There we go. Predicted his flash. Let's recall. Oh, Darius, pre-six decides to go all-in with the exhaust. Is this really right? Because Ramy can... Yeah, this is wrong. Yeah, this is wrong play
 
 <a id="p-9f49f6de41de9a3c354ffbcd868919d7824509188d82bfcd5c7929e9217166c7"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=YAZEYclWYqc&t=1290s
 
 https://www.youtube.com/watch?v=YAZEYclWYqc&t=1320s
 
-> All right, I think I'll just sell this and buy Malignance here. Do you usually try to follow the rule of one magic pen item and death cap in build? Death cap is not a requirement. Death cap is just a bonus. Teemo has low AP ratios, so having a bunch of AP isn't even that good on Teemo. It's more important to have item passives. Okay, well, goodbye, Karthus. Okay, right, this Galio does no damage. He's building tank. Just get Baron. It's safer, bro. Don't
+> All right, I think I'll just sell this and buy Malignance here. Do you usually try to follow the rule of one magic pen item and Deathcap in build? Deathcap is not a requirement. Deathcap is just a bonus. Teemo has low AP ratios, so having a bunch of AP isn't even that good on Teemo. It's more important to have item passives. Okay, well, goodbye, Karthus. Okay, right, this Galio does no damage. He's building tank. Just get Baron. It's safer, bro. Don't
 
 <a id="p-e3c3d4c23b1bbb5068658ee6576fa458747ce985d1ca91940f74c5c7666fadc6"></a>
 

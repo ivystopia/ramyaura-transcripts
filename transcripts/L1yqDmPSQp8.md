@@ -76,7 +76,7 @@ https://www.youtube.com/watch?v=L1yqDmPSQp8&t=180s
 
 https://www.youtube.com/watch?v=L1yqDmPSQp8&t=210s
 
-> So Jwani is here, I think, if he's doing this. I should just took Scuttle. No.
+> Sejuani is here, I think, if he's doing this. I should just took Scuttle. No.
 
 <a id="p-838ae1ddd1755a6006270b888b42ec63a782c90b4a89c6a0d77ab1107568e34a"></a>
 
@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=L1yqDmPSQp8&t=420s
 
 https://www.youtube.com/watch?v=L1yqDmPSQp8&t=450s
 
-> Nice. Sejuani did just do Grubs, but she has no ult. She's low on the Fury, so that should be fine here. Ah. All
+> Nice. Sejuani did just do Grubs, but she has no ult. She used ult on Naafiri, so that should be fine here. Ah. All
 
 <a id="p-0333971c977915259841032f215953d267eb681be98657c3b0f104a5e1681dbb"></a>
 

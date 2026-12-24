@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=KRvMggzmRGE&t=1202s
 
 https://www.youtube.com/watch?v=KRvMggzmRGE&t=1232s
 
-> They're looking for me in top. I need 150 gold for Malignance. They killed Sylas so fleet. Oh, but wait, he didn't die. I thought Wei was gonna die.
+> They're looking for me in top. I need 150 gold for Malignance. They killed Sylas so fleet. Oh, but wait, he didn't die. I thought Hwei was gonna die.
 
 <a id="p-4ef6b35ef669f9bb223398474b070cf41c6c58ba77af94cb086c61546d073275"></a>
 
@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=KRvMggzmRGE&t=1262s
 
 https://www.youtube.com/watch?v=KRvMggzmRGE&t=1292s
 
-> Nice. And Wei's pushing bot the whole time. Very good. Enemy team keeps throwing, kind of.
+> Nice. And Hwei's pushing bot the whole time. Very good. Enemy team keeps throwing, kind of.
 
 <a id="p-d690906b21aba8fb971daec5aba4d78b414aa16b030dd54c23e23323a710130a"></a>
 
@@ -444,7 +444,7 @@ https://www.youtube.com/watch?v=KRvMggzmRGE&t=1592s
 
 https://www.youtube.com/watch?v=KRvMggzmRGE&t=1652s
 
-> All right, I got Shadowflame now. I'm gonna start one-shotting everyone. They have no MR. Well, they do actually have Mercs on these two, but that's it, right? Should be able to kill them here with severe ult to chase them.
+> All right, I got Shadowflame now. I'm gonna start one-shotting everyone. They have no MR. Well, they do actually have Mercs on these two, but that's it, right? Should be able to kill them here with Sivir ult to chase them.
 
 <a id="p-d44649fc3ccb8596e3ce13004092d9b928879a47ac1488fb2fc0539d7947ce1e"></a>
 

@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=7PO0YSNkweg&t=420s
 
 https://www.youtube.com/watch?v=7PO0YSNkweg&t=450s
 
-> so. All right, let's recall. We can buy Blasting Wand and boots maybe. It's like Nash's Tooth, it feels less cool. All right. The only way to play versus Dr. Mundo is using AP bot technology. I mean, that's probably the best matchup for Vork. Okay, TyG, this is all your fault. My Vlad's gonna die because I looked at your messages, your silly Nash's
+> so. All right, let's recall. We can buy Blasting Wand and boots maybe. It's like Nashor's Tooth, it feels less cool. All right. The only way to play versus Dr. Mundo is using AP bot technology. I mean, that's probably the best matchup for Vork. Okay, TyG, this is all your fault. My Vlad's gonna die because I looked at your messages, your silly Nashor's
 
 <a id="p-eba649c8f6504a0f7875a676e2385999d80b9c3d8ee4b76eaf867f6a5e95340d"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=7PO0YSNkweg&t=809s
 
 https://www.youtube.com/watch?v=7PO0YSNkweg&t=839s
 
-> I don't know why Rell ulted the Jhin, by the way. That was such a waste, because now she could have had ult for this. All I wish I had to do is Q him. Dusk into Riftmaker. I'm actually going Bloodletters. There's a shroom. They're in the shroom, both of them. Oh,
+> I don't know why Rell ulted the Jhin, by the way. That was such a waste, because now she could have had ult for this. All I wish I had to do is Q him. Dusk into Riftmaker. I'm actually going Bloodletter's. There's a shroom. They're in the shroom, both of them. Oh,
 
 <a id="p-0dac8f83aa867374be1f1f720b7d58d9ea0163162b8b07edf9ff37cd2c9dc366"></a>
 
@@ -572,7 +572,7 @@ https://www.youtube.com/watch?v=7PO0YSNkweg&t=2126s
 
 https://www.youtube.com/watch?v=7PO0YSNkweg&t=2156s
 
-> I had enough for Rapidons, I'd sell this, but I didn't have enough. Our ult is gonna run out soon. We need to use it. I have TP if they fight. Should push two lanes though. Make sure I don't get ganked here.
+> I had enough for Rabadon's, I'd sell this, but I didn't have enough. Our ult is gonna run out soon. We need to use it. I have TP if they fight. Should push two lanes though. Make sure I don't get ganked here.
 
 <a id="p-85b776ca7073d40915029a9d0c85342a06754c3ccd1fd5afbff72212b8d5891e"></a>
 

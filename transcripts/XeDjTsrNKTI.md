@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=XeDjTsrNKTI&t=930s
 
 https://www.youtube.com/watch?v=XeDjTsrNKTI&t=960s
 
-> need to recall. Yo, Camp Scout, thank you, man. Liandry's. What do I go after? I think it's just gonna be Malignance. Can look for a fight here, because I can TP back to top. Problem is only Wei is here. Our jungler is not here.
+> need to recall. Yo, Camp Scout, thank you, man. Liandry's. What do I go after? I think it's just gonna be Malignance. Can look for a fight here, because I can TP back to top. Problem is only Hwei is here. Our jungler is not here.
 
 <a id="p-4d8408aaa01c1597b33c4e8eb08f3580742db1de97ca5ab0a96c5716a946505d"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=XeDjTsrNKTI&t=960s
 
 https://www.youtube.com/watch?v=XeDjTsrNKTI&t=990s
 
-> I'm gonna go back to top. They saw me bot, so they're gonna think I'm bot, and hopefully that means they don't dive Wei. I do have TP. They're all bot. Ambessa's probably there too. Oh, she's here actually.
+> I'm gonna go back to top. They saw me bot, so they're gonna think I'm bot, and hopefully that means they don't dive Hwei. I do have TP. They're all bot. Ambessa's probably there too. Oh, she's here actually.
 
 <a id="p-007058a3377b36b7b0b7ac1f7a993e3720ecdea9990988cf77564db5b076ffd8"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=XeDjTsrNKTI&t=1440s
 
 https://www.youtube.com/watch?v=XeDjTsrNKTI&t=1470s
 
-> Milio's ending. Come on, Milio. I TP as well, but I'm not up for a while. Okay, we can't end. Why is Lee Sin flaming Hwei as if Lee Sin didn't just int? And that's the reason we didn't end. Don't bother with Zhonya, I think I'll go Bloodletters.
+> Milio's ending. Come on, Milio. I TP as well, but I'm not up for a while. Okay, we can't end. Why is Lee Sin flaming Hwei as if Lee Sin didn't just int? And that's the reason we didn't end. Don't bother with Zhonya, I think I'll go Bloodletter's.
 
 <a id="p-d6d9dda2cf947be1402fe37d6e755e235f58c8b51ce5be0542354349787859b0"></a>
 

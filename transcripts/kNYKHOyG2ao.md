@@ -172,7 +172,7 @@ https://www.youtube.com/watch?v=kNYKHOyG2ao&t=540s
 
 https://www.youtube.com/watch?v=kNYKHOyG2ao&t=570s
 
-> She might. Okay, good. Good job. That's why I ignited early. I'll just recall. I won't let Rek'Sai kill me. I have a shutdown. I have enough for Dusk and Dawn as well. Thank you for canceling Hecarim, but not me. Well, I'm dead. Rek'Sai dies. Hmm. Unlucky. Do you ever go Nash's
+> She might. Okay, good. Good job. That's why I ignited early. I'll just recall. I won't let Rek'Sai kill me. I have a shutdown. I have enough for Dusk and Dawn as well. Thank you for canceling Hecarim, but not me. Well, I'm dead. Rek'Sai dies. Hmm. Unlucky. Do you ever go Nashor's
 
 <a id="p-5408bf28ebb0f6d696a4538211b3e51d014f46b395b0b3cab724ad4d3d99fc95"></a>
 
@@ -180,7 +180,7 @@ https://www.youtube.com/watch?v=kNYKHOyG2ao&t=570s
 
 https://www.youtube.com/watch?v=kNYKHOyG2ao&t=600s
 
-> first anymore? No. Dusk and Dawn is a way better version of Nash's. 680, minus that 1k, 1.1 almost. But they're back in their lanes. But I'm gonna one-shot this Vayne. Nash is going Triforce, it looks like. Dusk and Dawn does more damage than Nash's, and it also gives you health. It gives you 300 health, and then it also gives you healing on hit as well. Vayne is really overstaying here. She's gonna recall, right? But I'm gonna get her tower. I'm
+> first anymore? No. Dusk and Dawn is a way better version of Nashor's. 680, minus that 1k, 1.1 almost. But they're back in their lanes. But I'm gonna one-shot this Vayne. Nash is going Triforce, it looks like. Dusk and Dawn does more damage than Nashor's, and it also gives you health. It gives you 300 health, and then it also gives you healing on hit as well. Vayne is really overstaying here. She's gonna recall, right? But I'm gonna get her tower. I'm
 
 <a id="p-8b70ec489717d18a85c8268747b117d12eccbdfce29a2d2e1c5f49a4bcda1564"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=kNYKHOyG2ao&t=960s
 
 https://www.youtube.com/watch?v=kNYKHOyG2ao&t=990s
 
-> Rek'Sai's bot, right? Yeah. Oh, Vayne's here. Okay, well, I should just recall. That's not gonna work. So like two waves we had to take, and I can buy the amplies. Shaco bot, I mean Cassiopeia has TP by the time Baron spawns. Why are you laughing at Pyke? That was a good play by him. If he hit the Q, he would have killed, like maybe gotten my flash if Syndra might have E'd me after. I might have flashed it.
+> Rek'Sai's bot, right? Yeah. Oh, Vayne's here. Okay, well, I should just recall. That's not gonna work. So like two waves we had to take, and I can buy Liandry’s. Shaco bot, I mean Cassiopeia has TP by the time Baron spawns. Why are you laughing at Pyke? That was a good play by him. If he hit the Q, he would have killed, like maybe gotten my flash if Syndra might have E'd me after. I might have flashed it.
 
 <a id="p-813fd59f18cbdc788b49c094e30a99f33c1e0a88055175086815391ffc313f20"></a>
 

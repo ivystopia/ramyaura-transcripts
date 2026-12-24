@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=nHE41YPgfpQ&t=1140s
 
 https://www.youtube.com/watch?v=nHE41YPgfpQ&t=1170s
 
-> I was having too much fun hitting the tower. I should have just let the minions take the tower and hit him. Voice off bloodletters, yeah, I'll go that next. Yep, she's fine. Uh-oh. Okay.
+> I was having too much fun hitting the tower. I should have just let the minions take the tower and hit him. Voice off Bloodletter's, yeah, I'll go that next. Yep, she's fine. Uh-oh. Okay.
 
 <a id="p-79c214748df992e20b70709141ae144bcbd315d26a2462aef7de0046beadb2fb"></a>
 

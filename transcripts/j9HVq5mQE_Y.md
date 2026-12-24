@@ -212,7 +212,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=690s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=720s
 
-> Go in this. I thought Ivern would be here. That's why I went in this. Oh, I thought he wouldn't have W up. That's why I didn't blind him. My bad. I could have killed him. Oh, I did kill him. I could have killed him, but I thought Ivern was here. That's when he engaged on me. That's why I went in this. I would have taken the fight otherwise. I thought his W wouldn't be up. I would have blinded it. I was gonna blind like a second after he W'd.
+> Go invis. I thought Ivern would be here. That's why I went invis. Oh, I thought he wouldn't have W up. That's why I didn't blind him. My bad. I could have killed him. Oh, I did kill him. I could have killed him, but I thought Ivern was here. That's when he engaged on me. That's why I went invis. I would have taken the fight otherwise. I thought his W wouldn't be up. I would have blinded it. I was gonna blind like a second after he W'd.
 
 <a id="p-61fa7d1a4901c23d4e26ea0fa7e6ed2df28b5422d64a8ad948c11a0c4e3ba298"></a>
 
@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1080s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1110s
 
-> flash Viktor. Oh yeah, my shroom doesn't kill because I have Terminus. I'm gonna buy Liandry. Start building haunting guys here. It's going well, man. Terminus seems kind of broken on Teemo now, I'm not
+> flash Viktor. Oh yeah, my shroom doesn't kill because I have Terminus. I'm gonna buy Liandry. Start building Haunting Guise here. It's going well, man. Terminus seems kind of broken on Teemo now, I'm not
 
 <a id="p-b04f1c68f1c58edf30db595171cec33c6bc7d91232dbcde9e14f67d281981f64"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1170s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1199s
 
-> I know, I know, I know. Just getting a couple plates before they recall. In fact, I'll get the red buff as well. Ivern's coming. Maybe I can kill him. He's going this here. Uh, Rell was here though. That was a bad decision. They saw me now. Run! What got
+> I know, I know, I know. Just getting a couple plates before they recall. In fact, I'll get the red buff as well. Ivern's coming. Maybe I can kill him. Let's go invis here. Uh, Rell was here though. That was a bad decision. They saw me now. Run! What got
 
 <a id="p-8f61ceb8cb15ffae8b011f43a7bdd8b3b9ede1c1413fcce9f08e4aeee3ff20d6"></a>
 
@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1259s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1289s
 
-> When you have Statikk Shiv, it definitely does, because Statikk Shiv gives you AD and AP, so procs on both. But it also gives you a magic pen, right? It's another thing. It's like a mini Bloodletters. It's not as good as Bloodletters at giving magic pen, but— Still something.
+> When you have Statikk Shiv, it definitely does, because Statikk Shiv gives you AD and AP, so procs on both. But it also gives you a magic pen, right? It's another thing. It's like a mini Bloodletter's. It's not as good as Bloodletter's at giving magic pen, but— Still something.
 
 <a id="p-33fb5f1a22bbd7977ad713bb0cecb2ea0a1cf2c53f847eb5b10cd894cc7c1454"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1349s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1379s
 
-> I mean, there's a vision here, so this should be good. What do I buy then? That's the problem. I don't know what to buy after. I mean, Loki Serpent is kind of OP, but I'm not gonna go Serpents. I could go Statikk Shiv, by the way. Maybe I go Statikk Shiv. I know it's weird to buy it now. Zhonya into? Okay, sure. Makes sense, yeah. I was thinking about Zhonya as well. By the way, Alan, Statikk Shiv also procs every target that gets hit by Statikk Shiv gives you a stack of
+> I mean, there's a vision here, so this should be good. What do I buy then? That's the problem. I don't know what to buy after. I mean, low-key Serpent's is kind of OP, but I'm not gonna go Serpent's. I could go Statikk Shiv, by the way. Maybe I go Statikk Shiv. I know it's weird to buy it now. Zhonya into? Okay, sure. Makes sense, yeah. I was thinking about Zhonya as well. By the way, Alan, Statikk Shiv also procs every target that gets hit by Statikk Shiv gives you a stack of
 
 <a id="p-4ae10323196aef9e737b459ab5e56ed26a61b930a92dbb51cbad0f6338e1ac35"></a>
 
@@ -420,7 +420,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1469s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1499s
 
-> like, tanky as well. That's crazy. Winning every game today with Terminus. Um, we'll play it everyone. What would have been on-hit damage on Nashor's? Let me look at it. Actually, it might not show here. I might have to go in practice tool. Let me go in practice tool because I know the Terminus doesn't show here. But Terminus
+> like, tanky as well. That's crazy. Winning every game today with Terminus. Um, well played, everyone. What would have been on-hit damage on Nashor's? Let me look at it. Actually, it might not show here. I might have to go in practice tool. Let me go in practice tool because I know the Terminus doesn't show here. But Terminus
 
 <a id="p-d78cf37102b8dc9dd68b015f806596c8b47840f2c8e450a0b69a028bcbe4c6d9"></a>
 
@@ -452,7 +452,7 @@ https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1589s
 
 https://www.youtube.com/watch?v=j9HVq5mQE_Y&t=1619s
 
-> applies both parts of the Terminus. So it applies the on-hit to each target, so the first passive, the on-hit, the extra damage, and it also gives you a stack of the light or dark attacks. The pen stacks with pen items? No, you can't buy Bloodletters or Void Staff with Terminus. It's one or the other. So yeah, Statikk Shiv, like let's say your Statikk Shiv hits six. Okay, there's no six champions. Let's say it hits three champions, you get three stacks
+> applies both parts of the Terminus. So it applies the on-hit to each target, so the first passive, the on-hit, the extra damage, and it also gives you a stack of the light or dark attacks. The pen stacks with pen items? No, you can't buy Bloodletter's or Void Staff with Terminus. It's one or the other. So yeah, Statikk Shiv, like let's say your Statikk Shiv hits six. Okay, there's no six champions. Let's say it hits three champions, you get three stacks
 
 <a id="p-c8ec681098f41bbb9b2f8a3e04b2ea5552b28f698d1f2d63fbad53f7e27229a3"></a>
 

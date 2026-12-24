@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=9j8ZvwND_uQ&t=960s
 
 https://www.youtube.com/watch?v=9j8ZvwND_uQ&t=990s
 
-> Oh, I already have a shroom there. Why did I place that? I was gonna recall and go top, but Syndra did that, so it's fine. Nice. I don't know if I can beat this guy without Magi. 1v1, this is not a 1v1 because Lee Sin's
+> Oh, I already have a shroom there. Why did I place that? I was gonna recall and go top, but Syndra did that, so it's fine. Nice. I don't know if I can beat this guy without my Ignite. 1v1, this is not a 1v1 because Lee Sin's
 
 <a id="p-ef1b6af17b5ddd94727bc528e04aa99149bec0b88c12ab990b1e0fb65824866c"></a>
 
@@ -420,7 +420,7 @@ https://www.youtube.com/watch?v=9j8ZvwND_uQ&t=1470s
 
 https://www.youtube.com/watch?v=9j8ZvwND_uQ&t=1500s
 
-> Nice. Just don't die now. Nice, good job. All right, so three of my teammates have Baron, so I'm not gonna be able to side lane. One of them, if we're gonna do two lanes, one of them needs to side lane, because I won't have Baron, so I can't side lane. Otherwise I would. So I'm gonna have to just go mid with my team. I guess we'll go Void Staff last item or Bloodletters.
+> Nice. Just don't die now. Nice, good job. All right, so three of my teammates have Baron, so I'm not gonna be able to side lane. One of them, if we're gonna do two lanes, one of them needs to side lane, because I won't have Baron, so I can't side lane. Otherwise I would. So I'm gonna have to just go mid with my team. I guess we'll go Void Staff last item or Bloodletter's.
 
 <a id="p-b46d82c016b6de76957f75126cad9f2ef6366cb8bfe0907f71ab13ee68e58437"></a>
 

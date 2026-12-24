@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=JBxGmWGvZXM&t=1320s
 
 https://www.youtube.com/watch?v=JBxGmWGvZXM&t=1350s
 
-> Dragon in 40 seconds. Let's push this out. What up, bye. One more wave and then I'll recall. Do I go Banshee? Because they have a ASOL TF. I don't know if that even does anything though. Or do I just go like Bloodletters? Again, that doesn't really do anything. Do I
+> Dragon in 40 seconds. Let's push this out. What up, bye. One more wave and then I'll recall. Do I go Banshee? Because they have a ASOL TF. I don't know if that even does anything though. Or do I just go like Bloodletter's? Again, that doesn't really do anything. Do I
 
 <a id="p-560ff89e9defaf1092d2784e72a1b58c2030e1558b79a7a875222cb63f8a6a61"></a>
 
@@ -444,7 +444,7 @@ https://www.youtube.com/watch?v=JBxGmWGvZXM&t=1650s
 
 https://www.youtube.com/watch?v=JBxGmWGvZXM&t=1680s
 
-> for a better item. I guess I'll push mid. I'll mid and rotate. I won't die. I have flash, I have banshees, should be fine here. Just need to watch out for the global ults, right? And I have a Rek'Sai with me right now. Yo, kill that guy.
+> for a better item. I guess I'll push mid. I'll mid and rotate. I won't die. I have flash, I have Banshee's, should be fine here. Just need to watch out for the global ults, right? And I have a Rek'Sai with me right now. Yo, kill that guy.
 
 <a id="p-bf501e6ff6d94d67b98bcd4ff74e88b3a371334dfb209b325e846d685f019f54"></a>
 

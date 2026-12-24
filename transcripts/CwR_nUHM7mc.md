@@ -212,7 +212,7 @@ https://www.youtube.com/watch?v=CwR_nUHM7mc&t=750s
 
 https://www.youtube.com/watch?v=CwR_nUHM7mc&t=810s
 
-> I never do anything out in the field. Come on! Pick up the pace! Watch your step. Here I am. I don't know what I'm building. I'm gonna buy the Seekers now. I don't know why, but I just want to buy something quickly, and I'm gonna build it anyway. Cause Liandry just doesn't feel great, does it? Like, none of them are building health. This guy has health and that's it. The rest of them are not gonna build any health.
+> I never do anything out in the field. Come on! Pick up the pace! Watch your step. Here I am. I don't know what I'm building. I'm gonna buy the Seeker's now. I don't know why, but I just want to buy something quickly, and I'm gonna build it anyway. Cause Liandry just doesn't feel great, does it? Like, none of them are building health. This guy has health and that's it. The rest of them are not gonna build any health.
 
 <a id="p-d45bdf57942ea6578a302a0a4d6a0c96293b52782e48ae6fa511d1779e437027"></a>
 

@@ -84,7 +84,7 @@ https://www.youtube.com/watch?v=x9i6jBai9D8&t=210s
 
 https://www.youtube.com/watch?v=x9i6jBai9D8&t=240s
 
-> Let's do that. Maybe I could have gone Dusk and Dawn. I just got the Andries, I think. Make him look average. I mean, he probably doesn't play the matchup, I don't know. Maybe he's just having a bad day. Just because someone's playing badly, it doesn't make them bad, right? Like me last game, you know, I like to think, you know, I'm not that bad usually, but I just completely griefed it against Olaf. He has ignite. I have to be really careful because level six. We're just chill. Let the wave push into us. It's pushing into us, so we don't need to walk up. I do hit level seven in one minion, but I'm still scared. It's still Akali, right?
+> Let's do that. Maybe I could have gone Dusk and Dawn. I just got Liandry's, I think. Make him look average. I mean, he probably doesn't play the matchup, I don't know. Maybe he's just having a bad day. Just because someone's playing badly, it doesn't make them bad, right? Like me last game, you know, I like to think, you know, I'm not that bad usually, but I just completely griefed it against Olaf. He has ignite. I have to be really careful because level six. We're just chill. Let the wave push into us. It's pushing into us, so we don't need to walk up. I do hit level seven in one minion, but I'm still scared. It's still Akali, right?
 
 <a id="p-54ce7a37c5a4b9345397b1a3647c653d7f312d120b074cfbf38c443904b9e7ee"></a>
 
@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=x9i6jBai9D8&t=480s
 
 https://www.youtube.com/watch?v=x9i6jBai9D8&t=510s
 
-> Time to go back to top. I just saw, like, there's a Drake fight hasn't started yet. I can just TP and make it a 5v4, but they didn't need me. Like, Tristana was already there with Pryo, and she's stronger than them. That's really bad. He's gonna go in the shroom.
+> Time to go back to top. I just saw, like, there's a Drake fight hasn't started yet. I can just TP and make it a 5v4, but they didn't need me. Like, Tristana was already there with prio, and she's stronger than them. That's really bad. He's gonna go in the shroom.
 
 <a id="p-da12af7b6358d671703041c1f6a88e7a5cce4d5b010002dc2c86ea6cc3af48bc"></a>
 
@@ -332,4 +332,4 @@ https://www.youtube.com/watch?v=x9i6jBai9D8&t=1140s
 
 https://www.youtube.com/watch?v=x9i6jBai9D8&t=1170s
 
-> Keep it 5-0-7. Um, who do I honor? We'll play team. Hecarim didn't want to help me pushing out the wave, so I'm not honoring him. Check the damage. I mean, to be fair, it makes sense I didn't do much because I wasn't really in too many team fights. Kind of just killed Akali on side lane and just pushed waves.
+> Keep it 5-0-7. Um, who do I honor? Well played, team. Hecarim didn't want to help me pushing out the wave, so I'm not honoring him. Check the damage. I mean, to be fair, it makes sense I didn't do much because I wasn't really in too many team fights. Kind of just killed Akali on side lane and just pushed waves.

@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=MlpGo5JKR-o&t=300s
 
 https://www.youtube.com/watch?v=MlpGo5JKR-o&t=330s
 
-> When he Qs the minions, then I'll poke him. Or I'll make him Q me, and then he misses the minions. Okay, that was a nice Q by him, but we got a nice poke on him in return. If you go Dusk, you skip Liandry or no? No, I go Dusk and Dawn, and then I go Liandry's and Malignance after, usually. Unless it's something I really need, if I need Bloodletters or something.
+> When he Qs the minions, then I'll poke him. Or I'll make him Q me, and then he misses the minions. Okay, that was a nice Q by him, but we got a nice poke on him in return. If you go Dusk, you skip Liandry or no? No, I go Dusk and Dawn, and then I go Liandry's and Malignance after, usually. Unless it's something I really need, if I need Bloodletter's or something.
 
 <a id="p-09493fcd1d5dfb8159a9262e259cb9cffa5e7843c44b9bc3780b64a3fb53f626"></a>
 

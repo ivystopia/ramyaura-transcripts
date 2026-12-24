@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=cp61N5kqJfk&t=1261s
 
 https://www.youtube.com/watch?v=cp61N5kqJfk&t=1291s
 
-> Well, their items, like, they have a lot of MR. I need to go Bloodletters next then, I guess, because Anivia is like really strong as well, so we can increase that damage. Let's just get vision around Baron. Get some shrooms around and then get mid prio. I think we can force Baron, to be honest. I'll go bot, but, like, I have no TP, and Jarvan's here. No, Jarvan's
+> Well, their items, like, they have a lot of MR. I need to go Bloodletter's next then, I guess, because Anivia is like really strong as well, so we can increase that damage. Let's just get vision around Baron. Get some shrooms around and then get mid prio. I think we can force Baron, to be honest. I'll go bot, but, like, I have no TP, and Jarvan's here. No, Jarvan's
 
 <a id="p-a9f9c94ab9a755cdfab32a47e5ffd5205ad9dd987598bf2fd6f0400c35e03147"></a>
 
@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=cp61N5kqJfk&t=1441s
 
 https://www.youtube.com/watch?v=cp61N5kqJfk&t=1471s
 
-> Wow, that's really unlucky. I feel like I can't do much into them. They have so much MR, I can't kill them. And our Jinx is not very strong. Why not go Void and ask Anivia to get Bloodletter? Because I proc it better than she does. Teemo is the best procker of Bloodletters in the game. And also I will get my item
+> Wow, that's really unlucky. I feel like I can't do much into them. They have so much MR, I can't kill them. And our Jinx is not very strong. Why not go Void and ask Anivia to get Bloodletter? Because I proc it better than she does. Teemo is the best procker of Bloodletter's in the game. And also I will get my item
 
 <a id="p-3abde91fa0a357b06a4449eab31828afaa6f1df65ea1ae01a251d47fea1aee03"></a>
 
@@ -444,7 +444,7 @@ https://www.youtube.com/watch?v=cp61N5kqJfk&t=1561s
 
 https://www.youtube.com/watch?v=cp61N5kqJfk&t=1591s
 
-> dying though. Finish the Baron. Finish the Baron. Ivern, do you have smite? Nice. Can we fight this? I think we win. I just play with Jinx. Okay, very nice. I have Bloodletters now. Right, what's the play now? I think bot tower is the play.
+> dying though. Finish the Baron. Finish the Baron. Ivern, do you have smite? Nice. Can we fight this? I think we win. I just play with Jinx. Okay, very nice. I have Bloodletter's now. Right, what's the play now? I think bot tower is the play.
 
 <a id="p-82054e4eaaea1f39877a4c0b053154e28c27eccd9c9c9c96a27aafe15b5e6fa9"></a>
 
@@ -452,7 +452,7 @@ https://www.youtube.com/watch?v=cp61N5kqJfk&t=1591s
 
 https://www.youtube.com/watch?v=cp61N5kqJfk&t=1621s
 
-> I'm pinging my team. They push mid, I'll push bot. Oh, they're fighting. Really? There's only two of them. No way they lose that anyway. I guess Jinx was no mana and she still hasn't recalled. I should be okay to push this wave. Anivia is going Void Staff. She's smart, not going bloodletters. She sees that I have it. Let's see. Um, I have some good vision here. I might ward this with my Farsight,
+> I'm pinging my team. They push mid, I'll push bot. Oh, they're fighting. Really? There's only two of them. No way they lose that anyway. I guess Jinx was no mana and she still hasn't recalled. I should be okay to push this wave. Anivia is going Void Staff. She's smart, not going Bloodletter's. She sees that I have it. Let's see. Um, I have some good vision here. I might ward this with my Farsight,
 
 <a id="p-3215e00f1ceff637df206e67f554073e9835511eb39afde5ae865079774e23ed"></a>
 

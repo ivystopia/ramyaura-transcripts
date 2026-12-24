@@ -372,9 +372,7 @@ https://www.youtube.com/watch?v=tltE3iZsiDI&t=1290s
 
 https://www.youtube.com/watch?v=tltE3iZsiDI&t=1320s
 
-> Run. Got to go out of the tower as well. Nice.
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> Run. Got Galio out of the tower as well. Nice.
 
 <a id="p-8d49ea22678ccafbfca61f107e4a327276566fa6ccf9e1ce54aa5f8275e5e0e2"></a>
 
@@ -390,7 +388,7 @@ https://www.youtube.com/watch?v=tltE3iZsiDI&t=1350s
 
 https://www.youtube.com/watch?v=tltE3iZsiDI&t=1380s
 
-> Let's get our seekers, and let's actually push bot. You want to push the lane which has the— if there's no objective up, which there isn't right now, although there is Drake in two minutes, so it is better to push bot anyway if you have to make the choice. But you want to choose the one that has the tower up. The top tower is gone, so we want to push the bot, the tier two. Need to check for people being behind me here. Yeah, I knew it. Just don't know Shaco's here. That's the problem.
+> Let's get our Seeker's, and let's actually push bot. You want to push the lane which has the— if there's no objective up, which there isn't right now, although there is Drake in two minutes, so it is better to push bot anyway if you have to make the choice. But you want to choose the one that has the tower up. The top tower is gone, so we want to push the bot, the tier two. Need to check for people being behind me here. Yeah, I knew it. Just don't know Shaco's here. That's the problem.
 
 <a id="p-86dca784014c6d945b36ba7a8f2ec34229def4bf064da6f0cd1ed39bd3c21c5a"></a>
 

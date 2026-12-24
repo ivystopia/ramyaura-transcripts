@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=5iynGbck6NU&t=120s
 
 https://www.youtube.com/watch?v=5iynGbck6NU&t=150s
 
-> the cannon as well. Luckily the Q didn't hit me. He has no flash, by the way, so he's just dead here. Even if he E'd away, I would have just flashed after him. Level one was insane, yeah. Have you never seen that before? That's a RammyAura classic, man. The level one cheese. Always against these kind of matchups that are weak level one. There's not many matchups. Never seen that? Really?
+> the cannon as well. Luckily the Q didn't hit me. He has no flash, by the way, so he's just dead here. Even if he E'd away, I would have just flashed after him. Level one was insane, yeah. Have you never seen that before? That's a RamyAura classic, man. The level one cheese. Always against these kind of matchups that are weak level one. There's not many matchups. Never seen that? Really?
 
 <a id="p-04119b93f42c593ba03abf6c9ca62cb388541114be48f5624d5f5e3cc0af492a"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=5iynGbck6NU&t=1020s
 
 https://www.youtube.com/watch?v=5iynGbck6NU&t=1050s
 
-> Do I have enough for Seekers? I don't think I do, right? No, I don't. Close though. If I had gotten that cannon, I would... Hmm. Kind of wish I had Seekers because I have no flash. Rengar's dead anyway. You guys push top, I'll push mid. Should I have been there? I feel like I need
+> Do I have enough for Seeker's? I don't think I do, right? No, I don't. Close though. If I had gotten that cannon, I would... Hmm. Kind of wish I had Seeker's because I have no flash. Rengar's dead anyway. You guys push top, I'll push mid. Should I have been there? I feel like I need
 
 <a id="p-89b18e5eddac59999c77b1e673bda0016eb6a5ca4fa0dd6ab213f2dcaf17812a"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=5iynGbck6NU&t=1290s
 
 https://www.youtube.com/watch?v=5iynGbck6NU&t=1320s
 
-> like a meta champ. Like, I actually can't beat him 1v1. I would demonstrate, but I don't want to lose this game. I don't want to go against his Gnar. You guys can defend against him. I will just push mid and be with you guys. All right, Hybridge. All right. Oh
+> like a meta champ. Like, I actually can't beat him 1v1. I would demonstrate, but I don't want to lose this game. I don't want to go against his Gnar. You guys can defend against him. I will just push mid and be with you guys. All right, Hybradge. All right. Oh
 
 <a id="p-e81c6fe1d15126a9f0181ec1a4f31b5e7e73e80cdc40e38305c8ab5d6a6889a5"></a>
 

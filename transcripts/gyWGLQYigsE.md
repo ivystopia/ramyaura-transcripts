@@ -136,7 +136,7 @@ https://www.youtube.com/watch?v=gyWGLQYigsE&t=420s
 
 https://www.youtube.com/watch?v=gyWGLQYigsE&t=450s
 
-> Teemos do. Make sure we get the XP, nice. And now we, it doesn't matter if he Qs us. We just need to not aggro the wave here, so we have to go in this.
+> Teemos do. Make sure we get the XP, nice. And now we, it doesn't matter if he Qs us. We just need to not aggro the wave here, so we have to go invis.
 
 <a id="p-29d62c87615da0219d9d30d976225937cf6fbeb974a0aaf782cdf86f06207b74"></a>
 

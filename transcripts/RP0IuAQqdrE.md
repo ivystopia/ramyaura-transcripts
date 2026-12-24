@@ -37,7 +37,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=30s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=60s
 
-> think that might be good. Is Overgrowth good in jungle? Because they have like three people that are gonna go in on me: Naafiri, Fizz, and Renekton. So maybe a tanky build works, and I go Green Smite. Yeah, he goes Green Smite anyway. Enemy Fizz is probably filled as well, and that's why he's using stream mode. Maybe I should have put stream mode on so they don't know that I'm filled. Apparently Broxah doesn't go potion, so I won't take potion. All right, do we ward for an invade? I think we should ward.
+> think that might be good. Is Overgrowth good in jungle? Because they have like three people that are gonna go in on me: Naafiri, Fizz, and Renekton. So maybe a tanky build works, and I go Green Smite. Yeah, he goes Green Smite anyway. Enemy Fizz is probably filled as well, and that's why he's using streamer mode. Maybe I should have put streamer mode on so they don't know that I'm filled. Apparently Broxah doesn't go potion, so I won't take potion. All right, do we ward for an invade? I think we should ward.
 
 <a id="p-00cb192b59815383dae08577136ef0130d047dcbd1896e99c413e850f393df06"></a>
 
@@ -101,7 +101,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=270s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=300s
 
-> the same with this, just hit the big one. I think we play for drake. All right, we'll play top. We'll play top. We survived the 1v2. This Fizz tried to dive it with no items. Fizz has to be filled. Like, this guy doesn't know what he's doing. He's worse than me at jungle, and I'm terrible. I don't have smite for drake, but hopefully they don't contest. That's probably a mistake using my smite. The Scuttle up? No, Scuttle's spawning top
+> the same with this, just hit the big one. I think we play for drake. All right, well played, top. Well played, top. We survived the 1v2. This Fizz tried to dive it with no items. Fizz has to be filled. Like, this guy doesn't know what he's doing. He's worse than me at jungle, and I'm terrible. I don't have smite for drake, but hopefully they don't contest. That's probably a mistake using my smite. The Scuttle up? No, Scuttle's spawning top
 
 <a id="p-93ac4ad8a11d05f6bd7d18bb92efb632159ed162346c2dc666a905c2ad42909a"></a>
 
@@ -173,7 +173,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=540s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=570s
 
-> was planning to flash when Naafiri went on me, but I got stunned at the same time. Damn. To be fair, if I had gone in the bush, it might have been better for me. I don't know, because then Kai'Sa wouldn't be hitting me. Or if I didn't use blind on Bard, I thought we were gonna one-shot him. All right, well, back to full clearing until Drake spawns again. Or Herald. We could do Herald before Drake. Failed? Yeah, I got failed. So I think top must have not been a priority role because it was early in the morning. Oh, bro, I keep resetting my camps.
+> was planning to flash when Naafiri went on me, but I got stunned at the same time. Damn. To be fair, if I had gone in the bush, it might have been better for me. I don't know, because then Kai'Sa wouldn't be hitting me. Or if I didn't use blind on Bard, I thought we were gonna one-shot him. All right, well, back to full clearing until Drake spawns again. Or Herald. We could do Herald before Drake. Filled? Yeah, I got filled. So I think top must have not been a priority role because it was early in the morning. Oh, bro, I keep resetting my camps.
 
 <a id="p-cda48c342dc2e48e56d65e563e251ae9dc2f7da13393c407a2c56112f563de71"></a>
 
@@ -237,7 +237,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=779s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=809s
 
-> nice. Well played, Rammy. I don't know if that's worth though. I used my flash before. Oh, I'm 1 HP, man. Come on. Hello, I have smite, by the way, as well. No smite, no smite, no smite. Okay, just do it, whatever. I don't even need to recall. What am I recalling for? Can I take my bot camp so Kai'Sa and Bard in there? I
+> nice. Well played, Ramy. I don't know if that's worth though. I used my flash before. Oh, I'm 1 HP, man. Come on. Hello, I have smite, by the way, as well. No smite, no smite, no smite. Okay, just do it, whatever. I don't even need to recall. What am I recalling for? Can I take my bot camp so Kai'Sa and Bard in there? I
 
 <a id="p-769a7d9603d0bf1cdc94bccf3c6e642a8722539ecc0071b56587cfa57e0a0fae"></a>
 
@@ -325,7 +325,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1109s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1139s
 
-> Honestly, he could have killed me there. He had flash. I don't know why he didn't use it. I thought I would be able to kill him a lot quicker than I did. But anyway, we coin flipped flashing into him and he didn't flash away, so. Yo, Hybridge, what's up? You like my YouTube? Thank you, man. I've been actually putting some effort into it recently.
+> Honestly, he could have killed me there. He had flash. I don't know why he didn't use it. I thought I would be able to kill him a lot quicker than I did. But anyway, we coin flipped flashing into him and he didn't flash away, so. Yo, Hybradge, what's up? You like my YouTube? Thank you, man. I've been actually putting some effort into it recently.
 
 <a id="p-1fa8e1be733ca29bb5ce9c42931e8ffb97ae1e220c264ac817cb5f7478922a4e"></a>
 
@@ -357,7 +357,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1229s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1259s
 
-> Get Sorc Shoes. Hey, he rushed No Magic. I didn't even notice. We're gonna be heavy AP this game. Maybe I shouldn't go Dusk and Dawn, because I need to get Bloodletters with three AP. I kind of forgot about that when I bought the Stagger. All right, let's see if we can help you. I'm coming, but quite far away. Jayce has
+> Get Sorc Shoes. Hey, he rushed No Magic. I didn't even notice. We're gonna be heavy AP this game. Maybe I shouldn't go Dusk and Dawn, because I need to get Bloodletter's with three AP. I kind of forgot about that when I bought the Stagger. All right, let's see if we can help you. I'm coming, but quite far away. Jayce has
 
 <a id="p-2d3432b5837a2acca5a6890f263a2a57ea761248e29f9881806e57a6198dc713"></a>
 
@@ -373,7 +373,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1289s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1319s
 
-> Massive. All right, let's go. The entry is, I think, not Dusk and Dawn. Too fair, I might as well build this component, then I can change my mind if I want to later, because Amumu doesn't build into Dusk and Dawn, and I have enough damage, I think, to kill Jayce anyway. I don't know why he didn't flash. He forgot I had ignite, I guess. I purposely didn't ignite him early. I only wanted to ignite him when I knew it would kill him, because I knew he had flash, and he did. He did flash. Oh,
+> Massive. All right, let's go. Liandry’s, I think, not Dusk and Dawn. Too fair, I might as well build this component, then I can change my mind if I want to later, because Amumu doesn't build into Dusk and Dawn, and I have enough damage, I think, to kill Jayce anyway. I don't know why he didn't flash. He forgot I had ignite, I guess. I purposely didn't ignite him early. I only wanted to ignite him when I knew it would kill him, because I knew he had flash, and he did. He did flash. Oh,
 
 <a id="p-654f787b4e6ac0dc3587440d9a55ad3a1b4bc15ed5a9cc0ebcf01bfb4d3610b8"></a>
 
@@ -437,7 +437,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1529s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1559s
 
-> he gave me two plates just now, so I'll take that. We have the Andries soon. Oh, he actually stayed. I thought he would recall. I think Jarvan doesn't have ult yet. He's gonna EQ here or in the bush. Let's see. He has Bone Plating up. No, he doesn't. Oh
+> he gave me two plates just now, so I'll take that. We have Liandry's soon. Oh, he actually stayed. I thought he would recall. I think Jarvan doesn't have ult yet. He's gonna EQ here or in the bush. Let's see. He has Bone Plating up. No, he doesn't. Oh
 
 <a id="p-e9209c34d7b02472dc41fc450193f044f7011c3e13af40cd225a2fd52c2331a0"></a>
 
@@ -517,7 +517,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1827s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1857s
 
-> right? Whereas Jayce can do everything. So, and Jayce also, like, against Jayce, you can't win the early game either. Against Yorick, you win before level six. Let's get Bloodletters. Yeah, AP Annie, Cassio, Ryze, Heimer, Aurora, Anivia, everything. Orianna, Syndra, all the AP champs. Rumble, there's nothing against Rumble. That's my perma ban. Are we doing Drake? Nice. Kennen
+> right? Whereas Jayce can do everything. So, and Jayce also, like, against Jayce, you can't win the early game either. Against Yorick, you win before level six. Let's get Bloodletter's. Yeah, AP Annie, Cassio, Ryze, Heimer, Aurora, Anivia, everything. Orianna, Syndra, all the AP champs. Rumble, there's nothing against Rumble. That's my perma ban. Are we doing Drake? Nice. Kennen
 
 <a id="p-d902118755c7c11aa66a7913fdade080b472c4e118cf780d2381627bdebc0eaa"></a>
 
@@ -541,7 +541,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1917s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1947s
 
-> Could've bought a... Okay, he died anyway. I was gonna— Oh, this guy has Bloodthirst. Oh, whoops. I didn't see. Oh well, that's fine. I apply it way quicker and easier than he does. He shouldn't have bought it. I should've told him. Akali is a proper pain. I mean, look at my latest YouTube video. That's against a Akali. Not the latest one, the one before. That was against a 1,800 LP Akali, rank 37 or something he was, or even higher.
+> Could've bought a... Okay, he died anyway. I was gonna— Oh, this guy has Bloodletter's. Oh, whoops. I didn't see. Oh well, that's fine. I apply it way quicker and easier than he does. He shouldn't have bought it. I should've told him. Akali is a proper pain. I mean, look at my latest YouTube video. That's against a Akali. Not the latest one, the one before. That was against a 1,800 LP Akali, rank 37 or something he was, or even higher.
 
 <a id="p-6905058402f021c2833fb37f236ef822decbe4ead2c2393d64e268317f9f9f1b"></a>
 
@@ -549,7 +549,7 @@ https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1947s
 
 https://www.youtube.com/watch?v=RP0IuAQqdrE&t=1977s
 
-> Hmm, that's not good. I'm really surprised that Vlad was able to catch up to me, by the way. I know he ghosted, but, like, he's so quick. Double shroom the wave just to make sure I can get the wave and they don't dive me. Yeah, I got Bloodthirst. Should I just recall? I don't want to risk dying here. I pinged them not to
+> Hmm, that's not good. I'm really surprised that Vlad was able to catch up to me, by the way. I know he ghosted, but, like, he's so quick. Double shroom the wave just to make sure I can get the wave and they don't dive me. Yeah, I got Bloodletter's. Should I just recall? I don't want to risk dying here. I pinged them not to
 
 <a id="p-4689a99b57b8ad74818b7d2ce77937fc909ba0495abc72e0b6ac0e3bca6415fd"></a>
 

@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=750s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=780s
 
-> I'm go bot and they can go mid. I guess lock is gonna
+> I'm go bot and they can go mid. I guess Locke is gonna
 
 <a id="p-c2b3585867de223e8098cce9bb9d9ebe1084eff4c01cd88497ba9be2eecc9d04"></a>
 
@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=780s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=810s
 
-> come bot or Ryze. No, lock is mid. No flash Skarner. Ah, looks bad. Probably dive him, to be honest, with ignite here, while he has no wind wall.
+> come bot or Ryze. No, Locke is mid. No flash Skarner. Ah, looks bad. Probably dive him, to be honest, with ignite here, while he has no wind wall.
 
 <a id="p-596d5193d7b0a8375fe672a852065d0a8d6313259ac8869831d5954464edce3a"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1140s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1170s
 
-> I buy Bloodletters or do I buy Liandry? This guy's MR and this guy's MR. I get level 16 on the next wave here.
+> I buy Bloodletter's or do I buy Liandry? This guy's MR and this guy's MR. I get level 16 on the next wave here.
 
 <a id="p-b3298f046f09e56948aed58ee08d26b35e9eba347eb6440f4d322fbf18765f6a"></a>
 
@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1229s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1259s
 
-> I wanted my two plates, okay? I didn't even get my second one. Look at that health. All right. I think I'm gonna go Liandry's. I think it will do more than Bloodletters here.
+> I wanted my two plates, okay? I didn't even get my second one. Look at that health. All right. I think I'm gonna go Liandry's. I think it will do more than Bloodletter's here.
 
 <a id="p-993934bd55e80010ba0024728882372fe4162bc63b6cb3de57721ebb6af0d167"></a>
 
@@ -388,9 +388,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1529s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1559s
 
-> If I was quicker on shrooming him on the Zhonya's Hourglass, we would have killed him a lot. Yo, Flicky, what's up? It was good,
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> If I was quicker on shrooming him on the Zhonya's Hourglass, we would have killed him, the Locke. Yo, Flicky, what's up? It was good,
 
 <a id="p-b4c5a283800b0e4f5c8aafc4f3a693395fe5e19c3937c4000bdc67382ca1cf43"></a>
 
@@ -446,7 +444,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1739s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1769s
 
-> I think I might sell my Mejai's now for Bloodletters, because I think the anti-heal is really good, look, it's a 9k anti-healing. Oh, he's in a shroom. I have TP, by the way. TP to mid wave. There's no wards in the fight to TP to, so I might as well
+> I think I might sell my Mejai's now for Bloodletter's, because I think the anti-heal is really good, look, it's a 9k anti-healing. Oh, he's in a shroom. I have TP, by the way. TP to mid wave. There's no wards in the fight to TP to, so I might as well
 
 <a id="p-c96aaac288c65662dcced9b4739ad0f884b88b00dd266e98be08f6878d3dc886"></a>
 
@@ -502,7 +500,7 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1921s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1951s
 
-> I only have one honor. Do I give it to Udyr or Thresh? They both played well. I'll give it to Udyr. I'm sorry, Thresh. I only had one. No lose, win only. You should have seen how today started. Look, these three. I mean, I was so depressed after these first four games. Anyone that was here will know. I literally turned off the music and started playing no music from this game onward, and we're five in a row now. Oh, the Ryze was Genax, by the way. That's an LEC pro, guys.
+> I only have one honor. Do I give it to Udyr or Thresh? They both played well. I'll give it to Udyr. I'm sorry, Thresh. I only had one. No lose, win only. You should have seen how today started. Look, these three. I mean, I was so depressed after these first four games. Anyone that was here will know. I literally turned off the music and started playing no music from this game onward, and we're five in a row now. Oh, the Ryze was Jenax, by the way. That's an LEC pro, guys.
 
 <a id="p-04aba4c644d245bcb717ffc4e626b56a4a9810ed22b7b69829291ae16ac87342"></a>
 
@@ -510,4 +508,4 @@ https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1951s
 
 https://www.youtube.com/watch?v=WVEviT8Mbl0&t=1981s
 
-> The Ryze was Genax. Oh, the enemy, Senna honored me.
+> The Ryze was Jenax. Oh, the enemy, Senna honored me.

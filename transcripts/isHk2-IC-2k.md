@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=isHk2-IC-2k&t=0s
 
-> Yeah, I mean, I saw on Coachless, actually, is apparently really good on Teemo. But I think it's situational. I don't think it's good every game. I don't think it's good most games. I think it's good in some games, but not most of them. I think D and D is way better most of the time. Like, the thing with Statikk Shiv is, like, if you can beat your lane opponent, you want to fight them. If you have Statikk Shiv, you're just going to push every wave and you're never going to be able to fight them and you're not going to do anything. All right, up against an Urgot here. Coffee enjoyer.
+> Yeah, I mean, I saw on Coachless, Statikk Shiv is apparently really good on Teemo. But I think it's situational. I don't think it's good every game. I don't think it's good most games. I think it's good in some games, but not most of them. I think D and D is way better most of the time. Like, the thing with Statikk Shiv is, like, if you can beat your lane opponent, you want to fight them. If you have Statikk Shiv, you're just going to push every wave and you're never going to be able to fight them and you're not going to do anything. All right, up against an Urgot here. Coffee enjoyer.
 
 <a id="p-5236a722257f82837a78cc3c342a6ad091437acf716c230ed689523f2c37e326"></a>
 

@@ -44,7 +44,7 @@ https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=60s
 
 https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=90s
 
-> We're invading Grumpus. Don't know how that's going. Don't hit me. Paying Grumpa skin, very good skin. Yes, I like the
+> We're invading Rammus. Don't know how that's going. Don't hit me. Paying Grumpa skin, very good skin. Yes, I like the
 
 <a id="p-d5ab0f260dd38c40ff49ca12af587d311a2faf6fdedd1422ad876723b3c1859b"></a>
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=450s
 
 https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=480s
 
-> Go. So I think I could go Bloodletters now, or I could just go Malignance now. I think I'll go Malignance. Oh, he's low. Yasuo is here though.
+> Go. So I think I could go Bloodletter's now, or I could just go Malignance now. I think I'll go Malignance. Oh, he's low. Yasuo is here though.
 
 <a id="p-02a6328622a0a10eaaff3ff3174794445cb8c5d951629a8365e4c20c7c21de1a"></a>
 
@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=960s
 
 https://www.youtube.com/watch?v=1Nq3wWmeqjc&t=990s
 
-> But Bloodletters must be doing so much work this game. Not dead. Not bad. No point me TPing,
+> But Bloodletter's must be doing so much work this game. Not dead. Not bad. No point me TPing,
 
 <a id="p-f41d7b3ab585050e619b0f7e450d0f413676b8f4df7bf5c68cf571d416e1ecf4"></a>
 

@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=0rQMv9nw3kk&t=480s
 
 https://www.youtube.com/watch?v=0rQMv9nw3kk&t=510s
 
-> he just loses to me, regardless of matchup. Even if he has a good matchup, he always loses. But I think he just limit tests too much, or he just really hates Teemo and just doesn't, can't focus. I don't know. Because, like, whenever I play against BrokenBlade, for example, I never beat BrokenBlade. Like, I've beaten him once, and that's like one out of like seven. Oscarinin as well is like Adam. I always beat Oscarinin as well. But I always lose to, like, other, like, Nack Nako. I always lose
+> he just loses to me, regardless of matchup. Even if he has a good matchup, he always loses. But I think he just limit tests too much, or he just really hates Teemo and just doesn't, can't focus. I don't know. Because, like, whenever I play against BrokenBlade, for example, I never beat BrokenBlade. Like, I've beaten him once, and that's like one out of like seven. Oscarinin as well is like Adam. I always beat Oscarinin as well. But I always lose to, like, other, like, Naak Nako. I always lose
 
 <a id="p-3c40b4c0e80933cd7bdd0c7836953a8f854cda651d1298a5bcd7d84ab70e28ee"></a>
 
@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=0rQMv9nw3kk&t=510s
 
 https://www.youtube.com/watch?v=0rQMv9nw3kk&t=540s
 
-> to Nack Nako. Who else is there? I can't even name LEC tops anymore. I don't watch LEC enough. I lost to Karlsson yesterday. I don't know if he's still in LEC or not. He was in LEC at one point, though. Nice, made his W. He lost the cannon. Knock knocko best top EUS? Yeah, it's him or BrokenBlade. They're the best two. I don't think I've ever beaten Knock Knocko, though. But he always plays
+> to Naak Nako. Who else is there? I can't even name LEC tops anymore. I don't watch LEC enough. I lost to Karlsson yesterday. I don't know if he's still in LEC or not. He was in LEC at one point, though. Nice, made his W. He lost the cannon. Naak Nako best top EU West? Yeah, it's him or BrokenBlade. They're the best two. I don't think I've ever beaten Naak Nako, though. But he always plays
 
 <a id="p-eb57949a9cd6667df1c338d3585a90f6bb60a4bdda78fae44327f160b9b186ed"></a>
 
@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=0rQMv9nw3kk&t=750s
 
 https://www.youtube.com/watch?v=0rQMv9nw3kk&t=780s
 
-> That's gone. I actually don't do much damage to him because there's so much MR. And Riven, Riven, you just have to stay, like, outside of her range. You have to stay really far back. You have to stay at max auto range and make sure she can't engage on you. And you just have to poke her enough that she can't all-in you. I'm just gonna hold the wave. I don't care. Come walk up and fight me, Shyvana. You will not win. I have ignite, I have flash, I have everything
+> Dusk and Dawn. I actually don't do much damage to him because there's so much MR. And Riven, Riven, you just have to stay, like, outside of her range. You have to stay really far back. You have to stay at max auto range and make sure she can't engage on you. And you just have to poke her enough that she can't all-in you. I'm just gonna hold the wave. I don't care. Come walk up and fight me, Shyvana. You will not win. I have ignite, I have flash, I have everything
 
 <a id="p-35527721216d51ad73db292c2c3708520245a84cddf2f00345cf43855a6b39b1"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=0rQMv9nw3kk&t=960s
 
 https://www.youtube.com/watch?v=0rQMv9nw3kk&t=990s
 
-> it yesterday? I don't remember. I'm losing track. It was, yeah. Watch out for Jinx rocket, Rammy. Pretend to go that way, but run this way. Shiv tramp so bad on top, I agree, bro. I mean, it's really bad against Teemo. I don't know how it does into other matchups. I'm assuming it's bad though, because it feels really weak. Like, I don't even need to play it well and I win.
+> it yesterday? I don't remember. I'm losing track. It was, yeah. Watch out for Jinx rocket, Ramy. Pretend to go that way, but run this way. Shiv tramp so bad on top, I agree, bro. I mean, it's really bad against Teemo. I don't know how it does into other matchups. I'm assuming it's bad though, because it feels really weak. Like, I don't even need to play it well and I win.
 
 <a id="p-fb9f972006c41715568f9b98ea6b63ac0c45a476812cadb65b69fd21bab1a81c"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=0rQMv9nw3kk&t=1020s
 
 https://www.youtube.com/watch?v=0rQMv9nw3kk&t=1050s
 
-> You going ult for me, Seraphine? I can extend it for you. I'm gonna run in front, hit the Galio, I think. Yeah, I have red buff to slow him. Nice. Okay, no flash. We're played. Bro, that Dusk and Dawn damage is insane on Jinx, no? That Dusk and Dawn damage. And if I didn't have Ignite, I wouldn't have one-shot her. Very, very nice.
+> You going ult for me, Seraphine? I can extend it for you. I'm gonna run in front, hit the Galio, I think. Yeah, I have red buff to slow him. Nice. Okay, no flash. Well played. Bro, that Dusk and Dawn damage is insane on Jinx, no? That Dusk and Dawn damage. And if I didn't have Ignite, I wouldn't have one-shot her. Very, very nice.
 
 <a id="p-f5f45c89be2ec13b4cddbdd32236e25b065574c5b64c0aa3e467f8bcd22f6777"></a>
 

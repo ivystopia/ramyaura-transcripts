@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=W7FhdaAw8c4&t=390s
 
 https://www.youtube.com/watch?v=W7FhdaAw8c4&t=420s
 
-> I see Pyke. It makes sense for Pyke to come top here. Okay, he's mid. Very nice. He has TP though, so we should crash this and Fiddle just grabs a sleeve quickly.
+> I see Pyke. It makes sense for Pyke to come top here. Okay, he's mid. Very nice. He has TP though, so we should crash this and Fiddle just did Grubs. Let's leave quickly.
 
 <a id="p-f832076bf101894035b4889da4ba14643faf68621044567a83b75a28b1063c4f"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=W7FhdaAw8c4&t=1200s
 
 https://www.youtube.com/watch?v=W7FhdaAw8c4&t=1230s
 
-> I think Mordekaiser should kill that Pant, hopefully. Wait, he just one-shot him, and he lives. Nice. Master, what's with the child Pant? Yeah, he is. And he was getting camped by Pyke the whole game as well. I guess the matchup must be good.
+> I think Mordekaiser should kill that Panth, hopefully. Wait, he just one-shot him, and he lives. Nice. Master, what's with the child Panth? Yeah, he is. And he was getting camped by Pyke the whole game as well. I guess the matchup must be good.
 
 <a id="p-abe32506b906cb6fbba5106b13464540b19cca03fe4a74304bb5a9b3370d81a4"></a>
 
@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=W7FhdaAw8c4&t=1260s
 
 https://www.youtube.com/watch?v=W7FhdaAw8c4&t=1290s
 
-> Thank you, Karma, for saving me. Best bait, and it'll just be the bait. I don't mind dying. We're gonna win anyway. I'll just farm. Statikk. Objective damage. Nice. GGs. That was a good game.
+> Thank you, Karma, for saving me. Best bait, and it'll just be the bait. I don't mind dying. We're gonna win anyway. I'll just farm. Stat pad. Objective damage. Nice. GGs. That was a good game.
 
 <a id="p-4fd07336993d1900235f2c156459b0e17eb3299c02f1998769eea41bdb539346"></a>
 

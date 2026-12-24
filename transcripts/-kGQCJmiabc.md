@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=-kGQCJmiabc&t=360s
 
 https://www.youtube.com/watch?v=-kGQCJmiabc&t=390s
 
-> You're gonna thank a Tau shot, buddy, because you're bramble. I mean, Viego might be here, but get some damage on him.
+> You're gonna tank a tower shot, buddy, because you have Bramble. I mean, Viego might be here, but get some damage on him.
 
 <a id="p-3063aae0b5d88f96be1bb0f3e110e9ee8698132951b8c5adc668b2c97005f529"></a>
 
@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=-kGQCJmiabc&t=1464s
 
 https://www.youtube.com/watch?v=-kGQCJmiabc&t=1494s
 
-> something, or Bloodletters,
+> something, or Bloodletter's,
 
 <a id="p-6c0b930cd4c6a796360ca34267bec81b9b7fe5b31d2a70d089dd375bb2bc1e0b"></a>
 

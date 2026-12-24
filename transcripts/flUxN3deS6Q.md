@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=flUxN3deS6Q&t=390s
 
 https://www.youtube.com/watch?v=flUxN3deS6Q&t=420s
 
-> Is there any time you, like, Eri? I go Eri into Aurora. It's the only one. Eri and TP. He might try proxy here, by the way. He's looking for it.
+> Is there any time you, like, Aery? I go Aery into Aurora. It's the only one. Aery and TP. He might try proxy here, by the way. He's looking for it.
 
 <a id="p-9bddafffc92a41e7e44dec033f5ed1c784b51d98a54a77430f735a79c69f2523"></a>
 

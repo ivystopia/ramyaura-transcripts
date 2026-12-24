@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=h1vlNhOBIjs&t=0s
 
-> I'm banning Teemo every game from now on. I refuse to play against this shit. Okay, Shy plus Rammy plus Verified DC equals win. Should I go support? I might just give him top anyway, just because it might be hard for him mid lane as Sett to do anything. Actually, I'm going top. I can go into Ambessa or Illaoi mid. It's no Tran, and they have a Nemesis. Yeah, I can't bully Illaoi too much in mid lane because the lane's short, but I do win.
+> I'm banning Teemo every game from now on. I refuse to play against this shit. Okay, Geishuu plus Ramy plus Verified DC equals win. Should I go support? I might just give him top anyway, just because it might be hard for him mid lane as Sett to do anything. Actually, I'm going top. I can go into Ambessa or Illaoi mid. It's no Tran, and they have a Nemesis. Yeah, I can't bully Illaoi too much in mid lane because the lane's short, but I do win.
 
 <a id="p-965f7a643934351d58d6d7d5735db8f7b739e19eac4af259fe0685701ab724c8"></a>
 
@@ -84,7 +84,7 @@ https://www.youtube.com/watch?v=h1vlNhOBIjs&t=210s
 
 https://www.youtube.com/watch?v=h1vlNhOBIjs&t=240s
 
-> I'm all night. I should stop. This is high elo in 2025. Teemo versus Illaoi mid lane, season 15. I'm so glad they have an army and not an engage support that's just ganking me constantly. I feel like Elise is here, by the way. By the way, Illaoi is playing.
+> I'm all night. I should stop. This is high elo in 2025. Teemo versus Illaoi mid lane, season 15. I'm so glad they have a Nami and not an engage support that's just ganking me constantly. I feel like Elise is here, by the way. By the way, Illaoi is playing.
 
 <a id="p-6f777c2aa774a0edbc6957454a6bff2bc1ae18100447347a376549e5419e9721"></a>
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=h1vlNhOBIjs&t=450s
 
 https://www.youtube.com/watch?v=h1vlNhOBIjs&t=480s
 
-> Really, this guy is sweet but just for me, by the way.
+> Really, this guy has sweeper just for me, by the way.
 
 <a id="p-666d30afb665b072508f0942eede756649ba2e62b537974c5317e0d9e0ace3c4"></a>
 
@@ -172,9 +172,7 @@ https://www.youtube.com/watch?v=h1vlNhOBIjs&t=540s
 
 https://www.youtube.com/watch?v=h1vlNhOBIjs&t=600s
 
-> I don't want to be in time Bessa. Two beats me. And he was gonna flash. Wow, really? I need to
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> I don't want to be into Ambessa. She beats me. And he was gonna flash. Wow, really? I need to
 
 <a id="p-4651db993b1909aefedf8d048dd8d18717c56f294aa634bf7ba5a54dfc6aaf47"></a>
 

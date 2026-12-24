@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=Bny_MWyfu3M&t=0s
 
 https://www.youtube.com/watch?v=Bny_MWyfu3M&t=30s
 
-> He won't let me go in this. All right, anyway, we'll try and fight him level one here. He hasn't a stun, but Annie does have a lot more range than me. We'll wait for the wave to hit first, and then let's go. So he's gonna play with his range here, but if we can deny him the bit of XP here, it would be good.
+> He won't let me go invis. All right, anyway, we'll try and fight him level one here. He hasn't a stun, but Annie does have a lot more range than me. We'll wait for the wave to hit first, and then let's go. So he's gonna play with his range here, but if we can deny him the bit of XP here, it would be good.
 
 <a id="p-677b3ebb0bef2d994911401c7ae2b5c7aeab30254361a86e289b2be2875de90b"></a>
 
@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=Bny_MWyfu3M&t=1290s
 
 https://www.youtube.com/watch?v=Bny_MWyfu3M&t=1320s
 
-> The top three Teemos in chat. Don't forget Arthur Lanches. You know, on my TikToks, I get that comment all the time. Like, because I put, sometimes I put like rank one Teemo or whatever, all the Brazilians come on my thing and they're like, Arthur Lanches is rank one, Arthur Lanches is rank one. I'm like, I know, I know, but I'm not gonna put rank two. I'll go Seekers, why not? It's not even that amazing this game. I probably didn't need it,
+> The top three Teemos in chat. Don't forget Arthur Lanches. You know, on my TikToks, I get that comment all the time. Like, because I put, sometimes I put like rank one Teemo or whatever, all the Brazilians come on my thing and they're like, Arthur Lanches is rank one, Arthur Lanches is rank one. I'm like, I know, I know, but I'm not gonna put rank two. I'll go Seeker's, why not? It's not even that amazing this game. I probably didn't need it,
 
 <a id="p-0f285d8deada8918a9f8f6ec9aaeba23954413814b9f266c0a9f0ae625184764"></a>
 

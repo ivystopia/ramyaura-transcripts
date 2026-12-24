@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=KhFQgJwrCsA&t=630s
 
 https://www.youtube.com/watch?v=KhFQgJwrCsA&t=660s
 
-> We just need to wait. Buy these ones. Perfect. And now we're super strong. Kind of wasted my flash. Rammy extra education of today is great. Good, good. I'm always educational when I'm winning. So the last couple of days I've been playing a bit badly, so I haven't been as educational because it's hard to be educational when you're losing. Is he actually trying to 1v1 me, or is this not a 1v1? I think he's actually trying to 1v1 me.
+> We just need to wait. Buy these ones. Perfect. And now we're super strong. Kind of wasted my flash. Ramy extra education of today is great. Good, good. I'm always educational when I'm winning. So the last couple of days I've been playing a bit badly, so I haven't been as educational because it's hard to be educational when you're losing. Is he actually trying to 1v1 me, or is this not a 1v1? I think he's actually trying to 1v1 me.
 
 <a id="p-033ee72a3886d9dcdc7b8c333624761ec8213677169a62cc97d49f9593426a79"></a>
 

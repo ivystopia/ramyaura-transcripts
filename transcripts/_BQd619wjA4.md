@@ -372,7 +372,7 @@ https://www.youtube.com/watch?v=_BQd619wjA4&t=1292s
 
 https://www.youtube.com/watch?v=_BQd619wjA4&t=1322s
 
-> he use ult? I didn't see if he used ult on Ahri. I think he did, right? Just in case. RammyAura kill me. Did I push bot or top? I think
+> he use ult? I didn't see if he used ult on Ahri. I think he did, right? Just in case. Aurora will kill me. Did I push bot or top? I think
 
 <a id="p-64389eb2e929393e4d3354886bd1ad7bc7170e529ff78875c9035a0dd1ea41db"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=_BQd619wjA4&t=1322s
 
 https://www.youtube.com/watch?v=_BQd619wjA4&t=1352s
 
-> bot is fine. I have Baron still. Left the game. Actually TP top, I guess. Bloodletters, because they're gonna stack MR,
+> bot is fine. I have Baron still. Left the game. Actually TP top, I guess. Bloodletter's, because they're gonna stack MR,
 
 <a id="p-3b91402a466b79157e35f7b508ba11a4932f3054fecc09596d4da8184edc24ff"></a>
 

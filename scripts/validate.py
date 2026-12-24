@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import hashlib
+import html
 import json
 from pathlib import Path
 import re
@@ -48,6 +49,34 @@ def private_fields(value, location):
             private_fields(item, location + f"[{i}]")
 
 
+def check_transcript(document, passages):
+    """The GitHub reader and Pages search must show the same corrected words."""
+    sections = document.split('<a id="p-')[1:]
+    require(len(sections) == len(passages), "Transcript passage count differs from data")
+    for section, row in zip(sections, passages):
+        key, _, body = section.partition('"></a>')
+        require(key == row['chunk_key'], f"Missing or misplaced transcript anchor for {row['chunk_key']}")
+        lines = body.splitlines()
+        quoted = [line[2:] for line in lines if line.startswith('> ')]
+        escaped = [re.sub(r"([\\`*\[\]_])", r"\\\1", html.escape(part, quote=False))
+                   for part in row['text'].strip().splitlines()]
+        require(quoted == escaped, f"Transcript wording differs from corpus at {key}")
+        flagged = sum(line.startswith('**Unresolved wording:**') for line in lines)
+        require(flagged == bool(row['terminology_uncertainties']), f"Transcript review flag mismatch at {key}")
+
+
+def check_uncertainties(row):
+    text = row["text_original"]
+    previous = 0
+    for flag in sorted(row["terminology_uncertainties"], key=lambda f: f["start"]):
+        start, end = flag["start"], flag["end"]
+        require(previous <= start < end <= len(text) and text[start:end] == flag["api"],
+                f"Invalid review span at {row['chunk_key']}")
+        require(all(start >= e["end"] or end <= e["start"] for e in row["terminology_corrections"]),
+                f"Resolved and unresolved spans overlap at {row['chunk_key']}")
+        previous = end
+
+
 def main(update_manifest=False):
     manifest = json.loads((ROOT / "manifest.json").read_text())
     sources = records("sources.jsonl")
@@ -59,6 +88,11 @@ def main(update_manifest=False):
     require(len(by_id) == len(sources), "Duplicate video IDs")
     require(len(by_key) == len(rows), "Duplicate passage IDs")
     counts = Counter(row["video_id"] for row in rows)
+    spoken = {video_id: [] for video_id in by_id}
+    for row in rows:
+        require(row["video_id"] in by_id, "Orphan passage")
+        if row["text"].strip():
+            spoken[row["video_id"]].append(row)
     observed = dict(
         videos=len(sources), passage_records=len(rows),
         nonempty_spoken_passages=sum(bool(row["text"].strip()) for row in rows),
@@ -79,7 +113,9 @@ def main(update_manifest=False):
         require(source["channel_id"] == CHANNEL_ID, "Publication sources must belong to RamyAura")
         require(counts[video_id] == source["passage_count"], f"Missing passages for {video_id}")
         require(source["recording_patch"] is None and source["current_patch_applicability"] == "unvalidated", "Unreviewed patch promotion")
-        require((ROOT / source["transcript_path"]).is_file(), "Missing readable transcript")
+        path = ROOT / source["transcript_path"]
+        require(path == ROOT / "transcripts" / (video_id + ".md") and path.is_file(), "Missing readable transcript")
+        check_transcript(path.read_text(), spoken[video_id])
         for encounter in source["encounters"]:
             require(0 <= encounter["start"] < encounter["end"] <= source["decoded_duration_seconds"] + 0.01, f"Invalid encounter interval: {video_id}")
             for key in encounter["evidence_keys"]:
@@ -90,7 +126,6 @@ def main(update_manifest=False):
         require(set(row) <= set(['annotations', 'chunk_key', 'current_patch_applicability', 'end_seconds', 'model', 'provenance', 'quality_flags', 'recording_patch', 'review_notes', 'review_status', 'schema_version', 'source_audio_sha256', 'source_chunk_key', 'source_url', 'start_seconds', 'terminology_corrections', 'terminology_uncertainties', 'text', 'text_char_range', 'text_original', 'text_original_sha256', 'text_sha256', 'text_status', 'timing_method', 'video_id', 'visual_reference']), "Unexpected public passage field")
         require(set(row["provenance"]) <= {"api", "visual"}, "Unexpected transcription provenance")
         key = row["chunk_key"]
-        require(row["video_id"] in by_id, "Orphan passage")
         require(row["recording_patch"] is None and row["current_patch_applicability"] == "unvalidated", "Unreviewed patch promotion")
         require(bool(row["review_status"]) and bool(row["quality_flags"]), "Missing review metadata")
         require(0 <= row["start_seconds"] < row["end_seconds"] <= by_id[row["video_id"]]["decoded_duration_seconds"] + 0.02, f"Invalid passage bounds: {key}")
@@ -98,10 +133,17 @@ def main(update_manifest=False):
         require(sha(row["text"].encode()) == row["text_sha256"], "Reading text hash mismatch")
         require(sha(row["text_original"].encode()) == row["text_original_sha256"], "Original text hash mismatch")
         value = row["text_original"]
+        check_uncertainties(row)
         previous = 0
         for edit in sorted(row["terminology_corrections"], key=lambda edit: edit["start"]):
-            require(previous <= edit["start"] <= edit["end"] <= len(value), "Overlapping or invalid correction offsets")
+            require(previous <= edit["start"] < edit["end"] <= len(value), "Overlapping or invalid correction offsets")
             require(value[edit["start"]:edit["end"]] == edit["original"], "Correction source mismatch")
+            start, end = edit["start"], edit["end"]
+            replacement = edit["replacement"]
+            require(replacement and not (
+                (value[start - 1:start].isalnum() and not value[start].isalnum() and replacement[0].isalnum()) or
+                (value[end:end + 1].isalnum() and not value[end - 1].isalnum() and replacement[-1].isalnum())
+            ), f"Correction joins separate words at {key}")
             previous = edit["end"]
         for edit in sorted(row["terminology_corrections"], key=lambda edit: edit["start"], reverse=True):
             value = value[:edit["start"]] + edit["replacement"] + value[edit["end"]:]

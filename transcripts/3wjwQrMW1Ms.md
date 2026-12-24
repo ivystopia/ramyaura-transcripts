@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=3wjwQrMW1Ms&t=1142s
 
 https://www.youtube.com/watch?v=3wjwQrMW1Ms&t=1172s
 
-> I don't know if Gragas TP'd, but Akali did. Oh, he did TP. He has the shield. They're both TP'd. Perfect. I'm gonna go Banshees, try and stop them from one-shotting me. They're the two threats, right? Gragas and Akali. I'm not gonna go Mejai's because it's too easy to die into their team comp. I don't have flash either. Need to make sure I don't die. I have a 1k shutdown. Akali is in a swish, so I'll just chill.
+> I don't know if Gragas TP'd, but Akali did. Oh, he did TP. He has the shield. They're both TP'd. Perfect. I'm gonna go Banshee's, try and stop them from one-shotting me. They're the two threats, right? Gragas and Akali. I'm not gonna go Mejai's because it's too easy to die into their team comp. I don't have flash either. Need to make sure I don't die. I have a 1k shutdown. Akali is in a swish, so I'll just chill.
 
 <a id="p-80b0c987590fd1deeaed1e7664a60b610b81e7d351d725e10969010d052cf626"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=3wjwQrMW1Ms&t=1323s
 
 https://www.youtube.com/watch?v=3wjwQrMW1Ms&t=1353s
 
-> because I'll be tanking. Maybe I get mid Jays now. I don't know if it's a mistake though, because I might die. But I have flash in 30 seconds and I have Banshees, so hopefully I'm gonna be okay. I can catch up, no?
+> because I'll be tanking. Maybe I get Mejai's now. I don't know if it's a mistake though, because I might die. But I have flash in 30 seconds and I have Banshee's, so hopefully I'm gonna be okay. I can catch up, no?
 
 <a id="p-bdca9fb6c027fa661b4d41833e1a1ef7a31ba0371d596db440b95dc834ff2fe4"></a>
 

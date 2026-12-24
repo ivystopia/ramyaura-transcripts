@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=330s
 
 https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=360s
 
-> I don't have a shroom for the wave, so I won't bother getting the wave. Although if I did get the wave, I would have 1.3k gold, which would be perfect for haunting guys, but it doesn't matter. 1.2k, you can buy two amplifying tomes and a Ruby Crystal. Actually, I could even go this Dark Seal. You know cannons give gold? I did. But did you also know that the gold is way less than it was last season, so it doesn't matter as much if you keep missing them. It's only 50 gold. Maiden gives the same. Alright, get off me,
+> I don't have a shroom for the wave, so I won't bother getting the wave. Although if I did get the wave, I would have 1.3k gold, which would be perfect for Haunting Guise, but it doesn't matter. 1.2k, you can buy two amplifying tomes and a Ruby Crystal. Actually, I could even go this Dark Seal. You know cannons give gold? I did. But did you also know that the gold is way less than it was last season, so it doesn't matter as much if you keep missing them. It's only 50 gold. Maiden gives the same. Alright, get off me,
 
 <a id="p-eb57697cf6308f600e9fbcd0011ae82baaafba8b96398e789a5430ab120be931"></a>
 
@@ -188,7 +188,7 @@ https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=630s
 
 https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=660s
 
-> Get the 50. Oh, and we get the 50 on the Maiden. Come on. Yeah, it's a good tip against Yorick. If you just go in this under tower, and then you fight him under tower, he'll start tanking because of his Maiden or his ghouls. One of them will hit you. He has TP. No, he doesn't. He used TP. Should be able to get tower then, as long as Pantheon doesn't ult me. Pantheon's coming out base, so he could ult me. I think I just have to recall.
+> Get the 50. Oh, and we get the 50 on the Maiden. Come on. Yeah, it's a good tip against Yorick. If you just go invis under tower, and then you fight him under tower, he'll start tanking because of his Maiden or his ghouls. One of them will hit you. He has TP. No, he doesn't. He used TP. Should be able to get tower then, as long as Pantheon doesn't ult me. Pantheon's coming out base, so he could ult me. I think I just have to recall.
 
 <a id="p-c0b3f1542b28a883faa315797bf43c2c6fbff4fd67ea09054a5a8c4846e028b4"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=840s
 
 https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=870s
 
-> sweeper, so I don't know if I can even kill him here. Got him and no flash. What do I buy? Do I go Banshees? Because I feel like full AP enemy. They're only AD is Yorick and Panth.
+> sweeper, so I don't know if I can even kill him here. Got him and no flash. What do I buy? Do I go Banshee's? Because I feel like full AP enemy. They're only AD is Yorick and Panth.
 
 <a id="p-eb7e3df3eabf09b520824b522852d34ed466499023170be0e65dc4049fc4275c"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=1020s
 
 https://www.youtube.com/watch?v=X_Pu2X7WT3s&t=1050s
 
-> Need to go Void Staff, I think. Or Bloodletters, actually, because we're like heavy AP.
+> Need to go Void Staff, I think. Or Bloodletter's, actually, because we're like heavy AP.
 
 <a id="p-79738ac8928a24e3a598f6841383e6e33de745d13ef223a5a9b0e8ce14c3e8a7"></a>
 

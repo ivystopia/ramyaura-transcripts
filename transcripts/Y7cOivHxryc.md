@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=Y7cOivHxryc&t=1290s
 
 https://www.youtube.com/watch?v=Y7cOivHxryc&t=1320s
 
-> Oh. My bad, I guess. It's actually really bad. You know what I should have done? I don't know why I bought the full Zhonya's. That was a dumb idea. I should have gone Liandry plus Seekers. Hopefully they're not
+> Oh. My bad, I guess. It's actually really bad. You know what I should have done? I don't know why I bought the full Zhonya's. That was a dumb idea. I should have gone Liandry plus Seeker's. Hopefully they're not
 
 <a id="p-27f071e219fec1118e6e615bbc170327f4a09c3c9c6f969309b7ace4ab0eb18e"></a>
 

@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=840s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=870s
 
-> Well, that's the thing. Messi is my favorite player, so it's kind of like, yeah. I wouldn't mind too much if Egypt lose. I'm not expecting them to win, but it would be very nice if they win. So the red card on Balogun, yeah, it got overturned. That was kind of crazy. I think I'll go Mejai's. We'll do this. Oh, mid lane is struggling a lot, man. We have winning bot lane, winning top. Mid is a problem. At least I can just blind the Trin.
+> Well, that's the thing. Messi is my favorite player, so it's kind of like, yeah. I wouldn't mind too much if Egypt lose. I'm not expecting them to win, but it would be very nice if they win. So the red card on Balogun, yeah, it got overturned. That was kind of crazy. I think I'll go Mejai's. We'll do this. Oh, mid lane is struggling a lot, man. We have winning bot lane, winning top. Mid is a problem. At least I can just blind the Trynd.
 
 <a id="p-3280d94073e3fcbf9c39e9284d1974826c36e7c5051cf97a2606c8a421a406d1"></a>
 
@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1140s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1170s
 
-> They're all kind of off tempo. No Bard ult. But we're too slow on this, and Naafiri’s not here. But literally Trind was bot with no TP, we could have done it. This game is actually really hard for me because I'm only really good into
+> They're all kind of off tempo. No Bard ult. But we're too slow on this, and Naafiri’s not here. But literally Trynd was bot with no TP, we could have done it. This game is actually really hard for me because I'm only really good into
 
 <a id="p-79df4f79042e516aebab819c0da0c11a83eb4854d47dab2a8f1384ff617b38ac"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1170s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1200s
 
-> Trind, like in team fights.
+> Trynd, like in team fights.
 
 <a id="p-3eed15a6479aa8995aae0b4748f685fe8671a48bc1586893b5f9ddcae874cb6d"></a>
 
@@ -356,7 +356,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1202s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1232s
 
-> I'm scared if I go bot they'll go Baron though. Trind has QSS for my blind, so I can't 1v1 him. I don't have restrictions.
+> I'm scared if I go bot they'll go Baron though. Trynd has QSS for my blind, so I can't 1v1 him. I don't have restrictions.
 
 <a id="p-18b5ad6d289dba9a993ecf27d4923d19531193932e12e5dae38229b120390850"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1622s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1652s
 
-> Man, they have so much MR and I'm the only AP, so I guess I'll just go Void Staff rather than Bloodletters, because they have this guy with MR, this guy's MR, and this guy's MR, and even this guy's a bit. On the Telemundo broadcast, they make a huge deal about how they don't play ads during the hydration breaks. I think here in the UK they don't play them either. Like BBC doesn't play the ads during the hydration break either.
+> Man, they have so much MR and I'm the only AP, so I guess I'll just go Void Staff rather than Bloodletter's, because they have this guy with MR, this guy's MR, and this guy's MR, and even this guy's a bit. On the Telemundo broadcast, they make a huge deal about how they don't play ads during the hydration breaks. I think here in the UK they don't play them either. Like BBC doesn't play the ads during the hydration break either.
 
 <a id="p-33dc5fa4e705f6ce47d687ad004fda51b7ba9bd19a3119f164ef2044e26dc6d6"></a>
 
@@ -524,7 +524,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1832s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1862s
 
-> he doesn't have it. The other three have it though. I mean, Pyke doesn't need it anyway. He has his ult. Trind is pushing bot, so let's just start it. Start it, start it, and pray they don't steal. Can you get that control? I don't want to walk there. Just Bard ult. Yeah. Lillia, I beg, don't steal this. Can you— Nice.
+> he doesn't have it. The other three have it though. I mean, Pyke doesn't need it anyway. He has his ult. Trynd is pushing bot, so let's just start it. Start it, start it, and pray they don't steal. Can you get that control? I don't want to walk there. Just Bard ult. Yeah. Lillia, I beg, don't steal this. Can you— Nice.
 
 <a id="p-a6e4ab905a1ef9f914634e4f8de68e666e618669374f9e008dcbb6eaa4de1cf7"></a>
 
@@ -532,7 +532,7 @@ https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1862s
 
 https://www.youtube.com/watch?v=YCnaS3x2xGM&t=1892s
 
-> Trind is kind of ending. I'm gonna try kill Hwei first, come on. Make sure I help here, because no one can 1v1 Trind. Let's push mid and end. Do not die to Trind. He's over here somewhere. I need to be with my team. Trind has flash, because
+> Trynd is kind of ending. I'm gonna try kill Hwei first, come on. Make sure I help here, because no one can 1v1 Trynd. Let's push mid and end. Do not die to Trynd. He's over here somewhere. I need to be with my team. Trynd has flash, because
 
 <a id="p-2cc02ac7e18b80345c9b3705bb6f83d6cae827061bb8476cad87fb4f3adb8b91"></a>
 

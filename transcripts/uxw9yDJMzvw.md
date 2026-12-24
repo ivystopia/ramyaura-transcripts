@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=uxw9yDJMzvw&t=1320s
 
 https://www.youtube.com/watch?v=uxw9yDJMzvw&t=1350s
 
-> objective up, and we won the fight anyway. So definitely worth. I'm thinking probably go Bloodletters, right? They have a lot of MR instead of Malignance. Yeah, Milio actually did die to random shrooms twice. Well, that one was not really random. That's like there for the fight. Why is shroom flashing?
+> objective up, and we won the fight anyway. So definitely worth. I'm thinking probably go Bloodletter's, right? They have a lot of MR instead of Malignance. Yeah, Milio actually did die to random shrooms twice. Well, that one was not really random. That's like there for the fight. Why is shroom flashing?
 
 <a id="p-93f5403c6b1c1503e58b8af60f0b711084a72f8dfa12f894cb1f0705efcb9f6e"></a>
 

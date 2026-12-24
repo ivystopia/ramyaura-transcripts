@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=j4sSxOFuHGs&t=1623s
 
 https://www.youtube.com/watch?v=j4sSxOFuHGs&t=1653s
 
-> not even done that much. I could have got, like, Bloodletters maybe because I have a lot of MR. Yo, Psychotic, thanks so much for the sub, man. Six months? Nice, man.
+> not even done that much. I could have got, like, Bloodletter's maybe because I have a lot of MR. Yo, Psychotic, thanks so much for the sub, man. Six months? Nice, man.
 
 <a id="p-347da22d0aa09a3040621641c6043b7793d5f2cbfb6f13935189920291880eb0"></a>
 

@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=nR8s34QANqQ&t=390s
 
 https://www.youtube.com/watch?v=nR8s34QANqQ&t=420s
 
-> Like, I know he wants to go for grabs, but, like, you're fine to do them. Darius is in base. You don't need me. Should I type XD in all chat like Darius did to me? The Q bug still work? Yeah, it's not a bug though.
+> Like, I know he wants to go for Grubs, but, like, you're fine to do them. Darius is in base. You don't need me. Should I type XD in all chat like Darius did to me? The Q bug still work? Yeah, it's not a bug though.
 
 <a id="p-ae317ee9deb5138142181544907947c079b47f759dd36aa1052677317633ad85"></a>
 
@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=nR8s34QANqQ&t=720s
 
 https://www.youtube.com/watch?v=nR8s34QANqQ&t=750s
 
-> Bro, stop pinging me, Hecarim. You're so annoying. Like, what do you want me to do there? He's just gonna go over the wall if I go over. Like, why are you pinging me? I'm in this, guy. I'm sorry. I can't. He's pinging me the entire game, stuff I can't do anything about.
+> Bro, stop pinging me, Hecarim. You're so annoying. Like, what do you want me to do there? He's just gonna go over the wall if I go over. Like, why are you pinging me? I'm muting this guy. I'm sorry. I can't. He's pinging me the entire game, stuff I can't do anything about.
 
 <a id="p-da59511af886f9c68f2ebb816ecaa4f12461489d5713d8f6983cfae5129cc2e9"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=nR8s34QANqQ&t=810s
 
 https://www.youtube.com/watch?v=nR8s34QANqQ&t=840s
 
-> We have Lengies now.
+> We have Liandry's now.
 
 <a id="p-4b17a3bac7d0edbcdc1779db26e2eb9ae47de7c0b83fad89ba8ee3717be008e1"></a>
 
@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=nR8s34QANqQ&t=1050s
 
 https://www.youtube.com/watch?v=nR8s34QANqQ&t=1080s
 
-> Here we go, Drake. Don't go for camps, bro. Come to Drake. It's the Drake. He's gonna be late. He's greeting for a gromp. And he is getting harassed now. Did he even get the gromp? He smited it. Now he has no smite for Drake though.
+> Here we go, Drake. Don't go for camps, bro. Come to Drake. It's the Drake. He's gonna be late. He's greeding for a gromp. And he is getting harassed now. Did he even get the gromp? He smited it. Now he has no smite for Drake though.
 
 <a id="p-6717d5cf7d2c4002f793ca3aceabb6cf0a4eb03a3e37687c7109512d44da2315"></a>
 

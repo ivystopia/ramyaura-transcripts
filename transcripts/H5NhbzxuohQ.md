@@ -310,8 +310,6 @@ https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1080s
 
 > time. I mean, the auto didn't kill it. Tryndamere might be in that bush. Oh, we're against Azir. To be honest, he has ult now. He could beat me. Also, I don't know if Bard is coming. No, Bard is bot. I guess I'll just play it safe and, I don't know. Jeez him, die.
 
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
-
 <a id="p-31b405dc243f95636bdd60ff048d10282d97e2d5fc16d273caeb5be15b129585"></a>
 
 ### 18:30–19:00
@@ -344,8 +342,6 @@ https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1200s
 
 > If our team is gonna recall then let's back off. Zeri might get cancelled here, so I'll stay next to her. Yeah, she does. I should
 
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
-
 <a id="p-9f5d7276dcc51497c2378f6e68941acd5d4d66af54707a23191b8f6d3ad9ea92"></a>
 
 ### 20:30–21:00
@@ -360,7 +356,7 @@ https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1230s
 
 https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1260s
 
-> on the Fae Light over there. Can force Baron, yeah. Maybe I'll
+> on the Faelight over there. Can force Baron, yeah. Maybe I'll
 
 <a id="p-b1fa7190d5db8e3ddb996500e4689ed74280ed6b5f18cebcc9988675376b1505"></a>
 
@@ -376,7 +372,7 @@ https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1290s
 
 https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1320s
 
-> Azir, I think. Do we 1-3-1 or do we 1-4? Loki, I'm just gonna 1-3-1. I can kill the Trynd quickly, and yeah, Trynd should be dead. Wait, he ulted. Oh, okay, because I FF'd. I was like, why'd he ult? GGs. Nice. Pretty clean game, except that I almost died to a gank at level 3 or level 2, whatever I was. Well
+> Azir, I think. Do we 1-3-1 or do we 1-4? Low-key, I'm just gonna 1-3-1. I can kill the Trynd quickly, and yeah, Trynd should be dead. Wait, he ulted. Oh, okay, because I FF'd. I was like, why'd he ult? GGs. Nice. Pretty clean game, except that I almost died to a gank at level 3 or level 2, whatever I was. Well
 
 <a id="p-b8a9edce7f8799a92a1534b4b4450c78c3cc91db5410bb13b3ab1e4beb71f501"></a>
 
@@ -384,7 +380,7 @@ https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1320s
 
 https://www.youtube.com/watch?v=H5NhbzxuohQ&t=1350s
 
-> played, team. Um, when do you go Terminus when they're melee? Yeah. Terminus is weird, never seen it. It got buffed last patch, so I only started building it last patch. Same, you can't get Bloodletters with the build. You can't, but I don't really need it anyway. Why is Terminus good into melee? It does a lot more damage than, like, Nashor's with the on-hit now, because they gave it AP and AD scaling. And
+> played, team. Um, when do you go Terminus when they're melee? Yeah. Terminus is weird, never seen it. It got buffed last patch, so I only started building it last patch. Same, you can't get Bloodletter's with the build. You can't, but I don't really need it anyway. Why is Terminus good into melee? It does a lot more damage than, like, Nashor's with the on-hit now, because they gave it AP and AD scaling. And
 
 <a id="p-32b7fa20576fe4c0cac2790b1ce8ae013f776eb97be0848e119388d25837e208"></a>
 

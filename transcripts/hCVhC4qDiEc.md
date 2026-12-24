@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=hCVhC4qDiEc&t=930s
 
 https://www.youtube.com/watch?v=hCVhC4qDiEc&t=960s
 
-> No, I'm getting baited by this lock, man. I need to TP out here. Hopefully Bard doesn't have ult. But I can't TP. I'm dead. Wait, how did I walk away? Rule number 154: never fear the unknown. Why is she recalling? Is Yasuo coming bot or what? In a 1v1, I'm not scared of this guy, right? Yasuo has flash. This Yasuo is so bad. What is he doing? Mejai's Soulstealer curse. Nice.
+> No, I'm getting baited by this Locke, man. I need to TP out here. Hopefully Bard doesn't have ult. But I can't TP. I'm dead. Wait, how did I walk away? Rule number 154: never fear the unknown. Why is she recalling? Is Yasuo coming bot or what? In a 1v1, I'm not scared of this guy, right? Yasuo has flash. This Yasuo is so bad. What is he doing? Mejai's Soulstealer curse. Nice.
 
 <a id="p-cbf89f1a47a944b7b8e9f91f8f32787b759511681a84ad8f00087c898e6d438e"></a>
 

@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=P8o3NuQj208&t=870s
 
 https://www.youtube.com/watch?v=P8o3NuQj208&t=900s
 
-> That way Viego can farm because it is driven has to be scared of me. Just gives him some pressure. You always want to do that if you can, like whenever you have nothing else to do. Even just walk mid, even if nothing happens, like you're at least letting your mid laner play, and their mid laner has to be scared. Not mid laner, but whoever's mid. I'm gonna chill a bit here. I'm not gonna push because they're gonna play on top side, the enemy
+> That way Viego can farm because it is Draven has to be scared of me. Just gives him some pressure. You always want to do that if you can, like whenever you have nothing else to do. Even just walk mid, even if nothing happens, like you're at least letting your mid laner play, and their mid laner has to be scared. Not mid laner, but whoever's mid. I'm gonna chill a bit here. I'm not gonna push because they're gonna play on top side, the enemy
 
 <a id="p-f6847466d924adfd899d754f4cddc01fc7e7c01d28eb863236aa18ff7b6a4424"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=P8o3NuQj208&t=1170s
 
 https://www.youtube.com/watch?v=P8o3NuQj208&t=1200s
 
-> All right, where do we go? Do we go Zhonya, or do we just go Malignance, or do we go Bloodletters? Those are the options. I think I'll go Malignance. More shrooms. We'll have shrooms everywhere on the map. I guess I'll go top if Viego's going bot. Maybe I stay mid with Vel'Koz. Yeah, I stay mid. We should do two lanes when we have Baron. Three lanes is a bit unnecessary.
+> All right, where do we go? Do we go Zhonya, or do we just go Malignance, or do we go Bloodletter's? Those are the options. I think I'll go Malignance. More shrooms. We'll have shrooms everywhere on the map. I guess I'll go top if Viego's going bot. Maybe I stay mid with Vel'Koz. Yeah, I stay mid. We should do two lanes when we have Baron. Three lanes is a bit unnecessary.
 
 <a id="p-2f1341aa78755eee22e73ee59c309b9075a83b752214ad09784143823ce7e460"></a>
 

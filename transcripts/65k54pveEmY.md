@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=65k54pveEmY&t=360s
 
 https://www.youtube.com/watch?v=65k54pveEmY&t=390s
 
-> All right, nice. Actually, should I get a Dark Seal? I'll get a Dark Seal. The jungler should be top side, so I need to be a bit careful. Let me ward here. Might be on grubs. Going for grubs, yeah. Oh no, it's Saint Blitzcrank's going for grubs.
+> All right, nice. Actually, should I get a Dark Seal? I'll get a Dark Seal. The jungler should be top side, so I need to be a bit careful. Let me ward here. Might be on grubs. Going for grubs, yeah. Oh no, it's saying Blitzcrank's going for grubs.
 
 <a id="p-2e5d4119204d130fd02cb0caf165e66849164215e3f64283f1c276dc7f49aaaa"></a>
 
@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=65k54pveEmY&t=1050s
 
 https://www.youtube.com/watch?v=65k54pveEmY&t=1080s
 
-> could just push top, or we could just fight here. Statikk Shiv kicking everyone. I can't move. Oh, the Blitzcrank, bro, this Blitzcrank's crazy. Skifting? Nah, it's not skifting. He's just good.
+> could just push top, or we could just fight here. Statikk Shiv kicking everyone. I can't move. Oh, the Blitzcrank, bro, this Blitzcrank's crazy. Scripting? Nah, he's not scripting. He's just good.
 
 <a id="p-92732e80050b2e238767e92b974aada3ab5ad1b3367fa2a02fcdef773a6bf02a"></a>
 

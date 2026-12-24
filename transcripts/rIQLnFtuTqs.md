@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=rIQLnFtuTqs&t=120s
 
 https://www.youtube.com/watch?v=rIQLnFtuTqs&t=150s
 
-> TPing to the tower. Rammy, stop missing minions. You say as you miss a minion, don't miss the cannon. Very nice. What is he doing? You're not stopping this push, bro. In fact, I don't even need to recall. Good luck with that invade. This
+> TPing to the tower. Ramy, stop missing minions. You say as you miss a minion, don't miss the cannon. Very nice. What is he doing? You're not stopping this push, bro. In fact, I don't even need to recall. Good luck with that invade. This
 
 <a id="p-8e1ee94ef526fd63dfe410d8e232fc1d10450fa866b586da571759023de21e9f"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=rIQLnFtuTqs&t=810s
 
 https://www.youtube.com/watch?v=rIQLnFtuTqs&t=840s
 
-> Ahri outvalue PTA in lane with Shiv? Um, I don't know. My PTA has done a lot this game. 1.1k? Bro, cut that to 1.6. But I
+> Aery outvalue PTA in lane with Shiv? Um, I don't know. My PTA has done a lot this game. 1.1k? Bro, cut that to 1.6. But I
 
 <a id="p-a5b5a2fb49a320d6720746839898a329c60dd013cb2d093db49202a36771f527"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=rIQLnFtuTqs&t=840s
 
 https://www.youtube.com/watch?v=rIQLnFtuTqs&t=870s
 
-> didn't expect him to Q there, my bad. Never mind, I cleared the wave at the same time as fighting him. Check for fiddle. Kind of missed. I mean, I'm gonna push the wave with the stack anyway, but I might as well wait a second. Wait, my auto on Sion hit the wave. I
+> didn't expect him to Q there, my bad. Never mind, I cleared the wave at the same time as fighting him. Check for fiddle. Kind of missed. I mean, I'm gonna push the wave with Statikk anyway, but I might as well wait a second. Wait, my auto on Sion hit the wave. I
 
 <a id="p-a0ad8d3decfb11504541f97154eed2fb2d6570ace76e83f5508bd98eb59cfd50"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=rIQLnFtuTqs&t=1200s
 
 https://www.youtube.com/watch?v=rIQLnFtuTqs&t=1230s
 
-> says 1300 LP. She's in my chat. So you ghosting or what? But it might just be someone lying. Oh, I'll win anyway. Wait, you were the Kate, I mean the Sivir. I thought you were just someone watching. He swept it and walked into it. Kill him.
+> says 1300 LP. She's in my chat. So you ghosting or what? But it might just be someone lying. Oh, I'll win anyway. Wait, you were the Caitlyn, I mean the Sivir. I thought you were just someone watching. He swept it and walked into it. Kill him.
 
 <a id="p-351fa8d52cae60de4ad2ceb80a0cff222323e8091b62aa4926391ee64b290303"></a>
 
@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=rIQLnFtuTqs&t=1440s
 
 https://www.youtube.com/watch?v=rIQLnFtuTqs&t=1470s
 
-> What is this Sion ult? He's ulting for the wave. I'm dead, by the way. I don't know why he's on Yas. So I can throw one more shroom? No. Yeah, he is ult though.
+> What is this Sion ult? He's ulting for the wave. I'm dead, by the way. I don't know why I Zhonya's. So I can throw one more shroom? No. Yeah, he is ult though.
 
 <a id="p-8e2fb17dcbe3d3b956cd3671332b4fb8b9c9304d24141b05f21330a4ba4f82b9"></a>
 

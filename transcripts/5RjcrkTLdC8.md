@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=5RjcrkTLdC8&t=300s
 
 https://www.youtube.com/watch?v=5RjcrkTLdC8&t=330s
 
-> to be full health, so you want to also be full health. Anyway, here, currently stopping the cannon. I mean, I could block it, but I think the minions weren't really focusing it, so even if I blocked it, he'd still maybe be able to get it on the next Q, and then I'd just be taking damage for no reason. And then again, the same concept here. We want to let the wave push back into us after we crash the wave. You need to try and abuse Mundo as much as you can in the early game because he outscales you, right? And it'll be a lot harder to kill once he gets his Warmogs and stuff.
+> to be full health, so you want to also be full health. Anyway, here, currently stopping the cannon. I mean, I could block it, but I think the minions weren't really focusing it, so even if I blocked it, he'd still maybe be able to get it on the next Q, and then I'd just be taking damage for no reason. And then again, the same concept here. We want to let the wave push back into us after we crash the wave. You need to try and abuse Mundo as much as you can in the early game because he outscales you, right? And it'll be a lot harder to kill once he gets his Warmog's and stuff.
 
 <a id="p-c3c5839c5239972db8b3f17e9743fa1d908066f135660b2123e7d5300de057c0"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=5RjcrkTLdC8&t=1200s
 
 https://www.youtube.com/watch?v=5RjcrkTLdC8&t=1230s
 
-> Hopefully Pantheon doesn't steal this. It's here though. Rek'Sai, can you not leave for Baron? Okay, that was close. Do I go Mejai's? I feel like no flash now, I might die. Do I go anti-heal? I'll go anti-heal. What do I build though, like after? Is it Shadowflame angle? Might be a Shadowflame angle. Maybe it's the Bloodletters though.
+> Hopefully Pantheon doesn't steal this. It's here though. Rek'Sai, can you not leave for Baron? Okay, that was close. Do I go Mejai's? I feel like no flash now, I might die. Do I go anti-heal? I'll go anti-heal. What do I build though, like after? Is it Shadowflame angle? Might be a Shadowflame angle. Maybe it's the Bloodletter's though.
 
 <a id="p-353dc07b6b7e1f120c89417fecf194d421539c7a6bb4c7a5b912a3ec75d43d07"></a>
 

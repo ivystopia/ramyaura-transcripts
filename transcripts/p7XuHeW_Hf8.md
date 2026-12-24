@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1144s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1174s
 
-> Yeah, I don't know. Just report me. What am I building? Do I just go Liandry's? Yeah, I guess. I don't see an argument to build anything else. I thought of Bloodletters, but only this guy has MR, and I only have one AP. Well, I have Bard as well.
+> Yeah, I don't know. Just report me. What am I building? Do I just go Liandry's? Yeah, I guess. I don't see an argument to build anything else. I thought of Bloodletter's, but only this guy has MR, and I only have one AP. Well, I have Bard as well.
 
 <a id="p-70ab7000a1b149fd54c6cb4bc6e178cab097ff48c9fe7df8b7796eba7b90acf0"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1294s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1324s
 
-> Not that he's gonna do anything in his passive. Okay, you know what? I'll go Bloodletters. Fizz is like our strongest guy, and they have two tanks, which are quite annoying. And it's still like fine into those. But Liandry's is really strong here as well. And if they get
+> Not that he's gonna do anything in his passive. Okay, you know what? I'll go Bloodletter's. Fizz is like our strongest guy, and they have two tanks, which are quite annoying. And it's still like fine into those. But Liandry's is really strong here as well. And if they get
 
 <a id="p-a92ec85c817397926e623eb878635e6edc4a01351d829cb598772df6451770c9"></a>
 
@@ -404,7 +404,7 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1414s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1444s
 
-> should get bot. I'm just gonna push top, and then we can go bot. We recall and go bot. Why do they have two people with Bloodletters? I guess they have three AP, but still.
+> should get bot. I'm just gonna push top, and then we can go bot. We recall and go bot. Why do they have two people with Bloodletter's? I guess they have three AP, but still.
 
 <a id="p-aa9c910fff4dcc1e6884a0e682337b6eb4b4aed289c23aaafaaea8bca9447873"></a>
 
@@ -436,7 +436,7 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1534s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1564s
 
-> Bro, the wave. Got Bloodletters applied on him. Gonna hit everyone here with it. Statikk Shiv.
+> Bro, the wave. Got Bloodletter's applied on him. Gonna hit everyone here with it. Statikk Shiv.
 
 <a id="p-a6b8e98752d633e65273eb0cc62e872e74ea025e19c80134d75efbb979cb6f0f"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1654s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1684s
 
-> Bloodletters. I don't have any shrooms. I think I hit two though. Nice. Man, I had a couple bad, really bad deaths, like three in a row. I just inted,
+> Bloodletter's. I don't have any shrooms. I think I hit two though. Nice. Man, I had a couple bad, really bad deaths, like three in a row. I just inted,
 
 <a id="p-d89dbc88f17629808d74c8875514efe45bc7c606485c56d4575123d966c55bc5"></a>
 
@@ -476,4 +476,4 @@ https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1684s
 
 https://www.youtube.com/watch?v=p7XuHeW_Hf8&t=1714s
 
-> but we popped off in the last couple of team fights. Yeah, I mean, I didn't do as much damage as Jinx because they're stacking MR. But she, I mean, she also just does more DPS in fights. But that's not including all the extra damage I gave Fizz by having Bloodletters.
+> but we popped off in the last couple of team fights. Yeah, I mean, I didn't do as much damage as Jinx because they're stacking MR. But she, I mean, she also just does more DPS in fights. But that's not including all the extra damage I gave Fizz by having Bloodletter's.

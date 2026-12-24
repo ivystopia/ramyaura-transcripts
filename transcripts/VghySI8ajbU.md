@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=VghySI8ajbU&t=1050s
 
 https://www.youtube.com/watch?v=VghySI8ajbU&t=1080s
 
-> You're getting Mejai here because you're ahead, or because MS is really OP into Mord? I mean, I never build Mejais for the MS. The MS is just a bonus. I'm just doing it because I'm ahead and feel unkillable. Go on, go for him. Nice. And the Mejai's is getting stacked up. Let me get the kill, let me get the kill.
+> You're getting Mejai here because you're ahead, or because MS is really OP into Mord? I mean, I never build Mejai's for the MS. The MS is just a bonus. I'm just doing it because I'm ahead and feel unkillable. Go on, go for him. Nice. And the Mejai's is getting stacked up. Let me get the kill, let me get the kill.
 
 <a id="p-5cb1de6d9893acde9bf766c9af9a8954f72f219d3b38d015069916539870cfa0"></a>
 

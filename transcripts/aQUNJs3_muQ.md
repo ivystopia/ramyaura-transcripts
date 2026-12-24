@@ -132,7 +132,7 @@ https://www.youtube.com/watch?v=aQUNJs3_muQ&t=390s
 
 https://www.youtube.com/watch?v=aQUNJs3_muQ&t=420s
 
-> Going this. He has no ghost, no ult. He doesn't have enough mana to kill me with Qs here. He's hitting me though.
+> Go invis. He has no ghost, no ult. He doesn't have enough mana to kill me with Qs here. He's hitting me though.
 
 <a id="p-614ae54ef684f25b79788ed8bd644e4d52efd2c6540046e6aad5ab033312ecf6"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1021s
 
 https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1051s
 
-> nice. One action. Nice, he revived Rell. I'm on my way. If we can kill Taliyah, she has a one K shutdown. She just flashed in. If I can clean up here with my flash—wait, it's a big shutdown if I can get her. Need to walk away from the Nautilus. Ah, I just inted. My bad.
+> nice. Go on, Akshan. Nice, he revived Rell. I'm on my way. If we can kill Taliyah, she has a one K shutdown. She just flashed in. If I can clean up here with my flash—wait, it's a big shutdown if I can get her. Need to walk away from the Nautilus. Ah, I just inted. My bad.
 
 <a id="p-69497dd9bcab1d579490756e25feddc98c53e426bed35b7346e27c8509f4b37c"></a>
 
@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1141s
 
 https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1171s
 
-> and then come back and get mid prio. Drake. All right, what's the best item I can buy here? I think it's just Liandry's. Get a Farsight. I don't know, do I ignore top? I think I'm gonna ignore top. I'm just gonna go mid and try set up the action deal with that. Hopefully Zeri goes in on Yunara here and ints. Yeah, let's go, let's go. Fight this, fight this, fight this. We should fight this. If only Rell was here, man, what would she do?
+> and then come back and get mid prio. Drake. All right, what's the best item I can buy here? I think it's just Liandry's. Get a Farsight. I don't know, do I ignore top? I think I'm gonna ignore top. I'm just gonna go mid and try set up Let Akshan deal with that. Hopefully Zeri goes in on Yunara here and ints. Yeah, let's go, let's go. Fight this, fight this, fight this. We should fight this. If only Rell was here, man, what would she do?
 
 <a id="p-d2be378699dde432af879e05bacb54618ed458cf5d64b61302b8600c4d4e065d"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1501s
 
 https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1531s
 
-> Why don't you auto her? Oh my goodness, this action, bro. We have Elder in one minute. Let's set up shrooms, right. I'm coming to help mid. I'm coming. Oh, but she might be dead. Olaf might flash. Rell, watch out. He's gonna walk into the shroom to get rid of it, I think.
+> Why don't you auto her? Oh my goodness, this Akshan, bro. We have Elder in one minute. Let's set up shrooms, right. I'm coming to help mid. I'm coming. Oh, but she might be dead. Olaf might flash. Rell, watch out. He's gonna walk into the shroom to get rid of it, I think.
 
 <a id="p-2787cd0f7fa1ed830ef42d47131723b40c788dd0d6da9071248abcb038f0a518"></a>
 
@@ -436,7 +436,7 @@ https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1531s
 
 https://www.youtube.com/watch?v=aQUNJs3_muQ&t=1561s
 
-> Now we lost Pryo for Elder because Yone is dead. Man, we could have killed that Cassio if Akshan stopped her recall. He just had to auto her. Or even E earlier. All right, can we somehow play this drake? Why is Akshan top? Rell, you knew he was there. Be careful.
+> Now we lost prio for Elder because Yone is dead. Man, we could have killed that Cassio if Akshan stopped her recall. He just had to auto her. Or even E earlier. All right, can we somehow play this drake? Why is Akshan top? Rell, you knew he was there. Be careful.
 
 <a id="p-b796006e617b02e8b08b7a98d3fa0d1b26d6589dcaf2ca61799e8ce163159809"></a>
 

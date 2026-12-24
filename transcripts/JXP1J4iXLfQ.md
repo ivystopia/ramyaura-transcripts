@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=JXP1J4iXLfQ&t=660s
 
 https://www.youtube.com/watch?v=JXP1J4iXLfQ&t=690s
 
-> Or should we not opt the Statikk Shiv? Depends. Depends what you need. That's the thing with builds, right? That's why I'm not, like, giving you a build, because it's just all dependent on the enemy team. Like, if their easiest all-in stacking go Dusk and Dawn, if not, you can go shroom build. I think Ekko will have recalled by then, but maybe Ambessa doesn't. No way, I lost my ignite.
+> Or should we not opt the Statikk Shiv? Depends. Depends what you need. That's the thing with builds, right? That's why I'm not, like, giving you a build, because it's just all dependent on the enemy team. Like, if they're easy to auto attack, you can go Dusk and Dawn, if not, you can go shroom build. I think Ekko will have recalled by then, but maybe Ambessa doesn't. No way, I lost my ignite.
 
 <a id="p-1413f965e05818da47d49c45a4f42dbdffeab85c2a796706de79da581dc0593d"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=JXP1J4iXLfQ&t=930s
 
 https://www.youtube.com/watch?v=JXP1J4iXLfQ&t=960s
 
-> your top jungle's gone, I think. That guy is kinda low. I have ignite for a Zolt as well. He's a shutdown, not a big one, but he is a shutdown.
+> your top jungle's gone, I think. That guy is kinda low. I have ignite for his ult as well. He's a shutdown, not a big one, but he is a shutdown.
 
 <a id="p-fa8085161822dea54c22022b5a3419b2ab721e97a11f520b64bbcd925935836c"></a>
 

@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=wgN2Xri1dVM&t=90s
 
 https://www.youtube.com/watch?v=wgN2Xri1dVM&t=120s
 
-> have to go invade in the bush instead if he had W, but I knew he had Q. Is he gonna be level 3? If he's level 2 still— oh, he's level 3. The thing, if he's level 2, I could all-in him, but level 3 is a bit hard. Might be able to get some damage on him at least. Really? I was hoping for auto Q auto, but I only got auto Q. Changed my mind. I'm not winning that.
+> have to go invis in the bush instead if he had W, but I knew he had Q. Is he gonna be level 3? If he's level 2 still— oh, he's level 3. The thing, if he's level 2, I could all-in him, but level 3 is a bit hard. Might be able to get some damage on him at least. Really? I was hoping for auto Q auto, but I only got auto Q. Changed my mind. I'm not winning that.
 
 <a id="p-b177bc65aa7c8030cf2abb86c5f33c85c1dfaad98e5301ae1ebff938e05ce04a"></a>
 
@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=wgN2Xri1dVM&t=480s
 
 https://www.youtube.com/watch?v=wgN2Xri1dVM&t=510s
 
-> the kill. Oh, does he want me to take it? Okay. I feel like it's good on Rengar. I don't really do anything to their team comp. I mean, my shrooms will hurt more if I have more kills. Okay, I missed my— Speaking of shrooms, missed my shroom. And then I missed my auto Q. Let's get the plate. In fact, maybe we can get two plates, and then I was gonna say shroom the next wave. Go in this
+> the kill. Oh, does he want me to take it? Okay. I feel like it's good on Rengar. I don't really do anything to their team comp. I mean, my shrooms will hurt more if I have more kills. Okay, I missed my— Speaking of shrooms, missed my shroom. And then I missed my auto Q. Let's get the plate. In fact, maybe we can get two plates, and then I was gonna say shroom the next wave. Go invis
 
 <a id="p-e58dcdff6378ad46b99f9c7c956350a13784b3ba00261cf03297867faa4854c0"></a>
 

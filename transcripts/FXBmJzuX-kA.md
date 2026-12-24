@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=FXBmJzuX-kA&t=0s
 
-> Well, Naafiri top is pretty bad too, but it's more playable than Aurora, I think. So I'm actually more happy, like I'm happier that it's Naafiri top and not Aurora top. Why do people always do this against me, by the way? Because they see the level one cheese and they think I can do it against them. Like, bro, I'm not gonna level one cheese in a Fury. He started Oracle. Free ganks, free gank. No wards. Let's
+> Well, Naafiri top is pretty bad too, but it's more playable than Aurora, I think. So I'm actually more happy, like I'm happier that it's Naafiri top and not Aurora top. Why do people always do this against me, by the way? Because they see the level one cheese and they think I can do it against them. Like, bro, I'm not gonna level one cheese Naafiri. He started Oracle. Free ganks, free gank. No wards. Let's
 
 <a id="p-25fa0fda385160d2977b5a5ebefdfb71d3a7f108bd5e2dd04d79b62d72aa1d21"></a>
 
@@ -132,9 +132,7 @@ https://www.youtube.com/watch?v=FXBmJzuX-kA&t=390s
 
 https://www.youtube.com/watch?v=FXBmJzuX-kA&t=420s
 
-> Do I hit this once? I think I need to hit it more than once to get the plate, though. I don't know if I'll get that plate. I need to recall quickly. Would have been nice to get the plate. Then I could buy boots instead of a Kindlegem here. If I, if I went a little bit earlier against Anivia, I could have got an extra auto before recalling. Wonder what Naafiri is up to. I was thinking about this.
-
-**Unresolved wording:** this passage has flagged terminology. Check the source recording and the notes in the JSONL before relying on the affected phrase.
+> Do I hit this once? I think I need to hit it more than once to get the plate, though. I don't know if I'll get that plate. I need to recall quickly. Would have been nice to get the plate. Then I could buy boots instead of a Kindlegem here. If I, if I went a little bit earlier, like instantly, I could have got an extra auto before recalling. Wonder what Naafiri is up to. I was thinking about this.
 
 <a id="p-cab25ffaf35e72180868ed71e49e1b8f71a7acf119ac3458ea8a5d14603879c1"></a>
 
@@ -470,7 +468,7 @@ https://www.youtube.com/watch?v=FXBmJzuX-kA&t=1682s
 
 https://www.youtube.com/watch?v=FXBmJzuX-kA&t=1712s
 
-> sell it for seekers? I think actually I should, shouldn't I? Feels bad to sell this, but I
+> sell it for Seeker's? I think actually I should, shouldn't I? Feels bad to sell this, but I
 
 <a id="p-17a5e4bcbdbc73cdff57a290f9724ba5eb381b887d8fac250736d7e95771c9a7"></a>
 
@@ -566,7 +564,7 @@ https://www.youtube.com/watch?v=FXBmJzuX-kA&t=2043s
 
 https://www.youtube.com/watch?v=FXBmJzuX-kA&t=2073s
 
-> sleeping in the bush. Rakan kind of just inted. Lee Sin's also dead though. Do we end or do we go Baron? Why did I stun Yas early? Whatever. Well played. Hopefully we can end
+> sleeping in the bush. Rakan kind of just inted. Lee Sin's also dead though. Do we end or do we go Baron? Why did I Zhonya's early? Whatever. Well played. Hopefully we can end
 
 <a id="p-6771db41516fb884b4d687045eee915a4c8ee270608ae9bfe33694f87025e1f7"></a>
 

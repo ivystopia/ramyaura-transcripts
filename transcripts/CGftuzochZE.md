@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=CGftuzochZE&t=750s
 
 https://www.youtube.com/watch?v=CGftuzochZE&t=780s
 
-> I would leave before I die to Katarina or something. I have no idea where she is. Oh, she went bot. I could have been hitting the whole time, but I didn't know. I literally could have taken this tower. Because of three gups. But I have to respect, because I have Mejai's Soulstealer, so I can't die. And I have a 500 gold shutdown for some reason, even though my team's losing. To be fair, I could have TP'd to this. I can't now
+> I would leave before I die to Katarina or something. I have no idea where she is. Oh, she went bot. I could have been hitting the whole time, but I didn't know. I literally could have taken this tower. Because of three Grubs. But I have to respect, because I have Mejai's Soulstealer, so I can't die. And I have a 500 gold shutdown for some reason, even though my team's losing. To be fair, I could have TP'd to this. I can't now
 
 <a id="p-b753a37440b71bfd8f9fe918a85f668367f5eda133a9f015b73a0fb5d6acaf69"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=CGftuzochZE&t=900s
 
 https://www.youtube.com/watch?v=CGftuzochZE&t=930s
 
-> I might not finish it now, but I might just sit on the Seekers, and then Herald. Yep.
+> I might not finish it now, but I might just sit on the Seeker's, and then Herald. Yep.
 
 <a id="p-f8e2b1fe00515813c49bf457a9748f903d8755836739023dcc14f9f9c9e6ea53"></a>
 

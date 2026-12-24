@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=g2SSwQrSJgM&t=0s
 
-> I think the Garen is gonna be, what's his name, Fandanio, because he's usually the one that plays streamer mode. He's playing Ignite Conqueror, so maybe it's not him actually, because I think he usually goes TP. All right, we need to watch out for him proxying level one, if he tries to proxy. Someone needs to stand here. Someone needs to watch for him. It might be a bit too late, but hopefully he didn't go that way. I'm watching for him here. Just don't want him
+> I think the Garen is gonna be, what's his name, Fandaniel, because he's usually the one that plays streamer mode. He's playing Ignite Conqueror, so maybe it's not him actually, because I think he usually goes TP. All right, we need to watch out for him proxying level one, if he tries to proxy. Someone needs to stand here. Someone needs to watch for him. It might be a bit too late, but hopefully he didn't go that way. I'm watching for him here. Just don't want him
 
 <a id="p-242342fb073c69c507a17e9f3fa0d3726ea0768f908cb5bcd4a97a44397657ae"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=g2SSwQrSJgM&t=840s
 
 https://www.youtube.com/watch?v=g2SSwQrSJgM&t=870s
 
-> let Syndra take over top. Really, second Drake hasn't been taken yet. I was like, where's the Fae light? Oh, nice. Gragas is dead, so we'll be able to push a bot here pretty easily. No one will be here to stop us, unless they give up mid and come
+> let Syndra take over top. Really, second Drake hasn't been taken yet. I was like, where's the Faelight? Oh, nice. Gragas is dead, so we'll be able to push a bot here pretty easily. No one will be here to stop us, unless they give up mid and come
 
 <a id="p-f107070f24ca316c17129ac1bdaf9ee82234f6de648a7146c7b45e85b6154c90"></a>
 
@@ -308,4 +308,4 @@ https://www.youtube.com/watch?v=g2SSwQrSJgM&t=1050s
 
 https://www.youtube.com/watch?v=g2SSwQrSJgM&t=1080s
 
-> this game, I don't think, so I'm not honoring jungle. I didn't really see mid either. I guess I have to honor our bot lane. Isn't every Garen main French? I think the other two— actually, you're right. The other Garen is also French, Fandanio. I think he's French as well. But Pauko, Pauko is Slovakian, I want to say. Maybe Slovenian. And he's like the best Garen in EU West at least.
+> this game, I don't think, so I'm not honoring jungle. I didn't really see mid either. I guess I have to honor our bot lane. Isn't every Garen main French? I think the other two— actually, you're right. The other Garen is also French, Fandaniel. I think he's French as well. But Pauko, Pauko is Slovakian, I want to say. Maybe Slovenian. And he's like the best Garen in EU West at least.

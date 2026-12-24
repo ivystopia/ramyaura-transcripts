@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=QOWT48xPQRA&t=1170s
 
 https://www.youtube.com/watch?v=QOWT48xPQRA&t=1200s
 
-> we are dead to lock. They're gonna think we're on it. Hit that, Swain.
+> we are dead to Locke. They're gonna think we're on it. Hit that, Swain.
 
 <a id="p-4a03269143249dce4e16b10aea918f99deb127706c2d9440bd51f60b61549542"></a>
 

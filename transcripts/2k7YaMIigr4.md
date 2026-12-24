@@ -236,7 +236,7 @@ https://www.youtube.com/watch?v=2k7YaMIigr4&t=780s
 
 https://www.youtube.com/watch?v=2k7YaMIigr4&t=810s
 
-> All right, we are very fed now. Mundo's building MR, so we'll go Bloodletters here, and then we'll go Malignance fourth. Worst character to play versus as Teemo? Olaf. I wouldn't say Olaf's the worst. I'd say one of the mages is the worst. Anivia, Annie, Cassio.
+> All right, we are very fed now. Mundo's building MR, so we'll go Bloodletter's here, and then we'll go Malignance fourth. Worst character to play versus as Teemo? Olaf. I wouldn't say Olaf's the worst. I'd say one of the mages is the worst. Anivia, Annie, Cassio.
 
 <a id="p-8527e4f321c023f374a974f5fbcde2033a6a9a326cdc6f542fad99de680dbfe3"></a>
 

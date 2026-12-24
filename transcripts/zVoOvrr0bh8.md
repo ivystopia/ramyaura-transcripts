@@ -301,7 +301,7 @@ https://www.youtube.com/watch?v=zVoOvrr0bh8&t=992s
 
 https://www.youtube.com/watch?v=zVoOvrr0bh8&t=1022s
 
-> Yeah, Garen's bot. He put his ward here. Need action to push. I have TP if they go in. Eh, I'm gonna scare them off at least from killing Trist. They're not great TP. It's really annoying that they got one drake, because it's gonna take us quite a
+> Yeah, Garen's bot. He put his ward here. Need Akshan to push. I have TP if they go in. Eh, I'm gonna scare them off at least from killing Trist. They're not great TP. It's really annoying that they got one drake, because it's gonna take us quite a
 
 <a id="p-892e8cb2671f20fb93b8ccc495ae6f6f25d0e12a39e449f6070c30857b4f10bf"></a>
 
@@ -325,7 +325,7 @@ https://www.youtube.com/watch?v=zVoOvrr0bh8&t=1082s
 
 https://www.youtube.com/watch?v=zVoOvrr0bh8&t=1112s
 
-> was the Garen? It was Palco. Guys, that's the best Garen in the world. We'll play team. Four honors. Everyone honored me, nice. I honored all of them. If you get filled jungle, who do you play? I usually just ask for top, and they usually give me top. But if they don't, I just lock in Teemo.
+> was the Garen? It was Palco. Guys, that's the best Garen in the world. Well played, team. Four honors. Everyone honored me, nice. I honored all of them. If you get filled jungle, who do you play? I usually just ask for top, and they usually give me top. But if they don't, I just lock in Teemo.
 
 <a id="p-e3f1414b5513d64e688c3d6ec6749ba0a366944e13c86ae383ee5f81b019b70a"></a>
 
@@ -543,7 +543,7 @@ https://www.youtube.com/watch?v=zVoOvrr0bh8&t=1891s
 
 https://www.youtube.com/watch?v=zVoOvrr0bh8&t=1921s
 
-> What happened? I can’t see my thing right now. If that was a sub, thank you, whoever that was. I will look in a sec. We’re not killing this guy, by the way. Okay, maybe we are. I didn’t think he’d be able to get hit by a Chogath Q because he can just… he can just
+> What happened? I can’t see my thing right now. If that was a sub, thank you, whoever that was. I will look in a sec. We’re not killing this guy, by the way. Okay, maybe we are. I didn’t think he’d be able to get hit by a Cho'Gath Q because he can just… he can just
 
 <a id="p-315dadf74fdced42e827733b00ab21644d2a1554d6d2da488dc44b3da9ed54e7"></a>
 
@@ -655,7 +655,7 @@ https://www.youtube.com/watch?v=zVoOvrr0bh8&t=2311s
 
 https://www.youtube.com/watch?v=zVoOvrr0bh8&t=2341s
 
-> next Drake. Any camps? No camps. There's the jungle camp. Thing is, it's kind of hard for me to kill Jax at this point. I'm just trying to get the plate. Okay, actually, he might kill me here. Going this. Wait. The tower's still spotting me all the way up there? I was standing here.
+> next Drake. Any camps? No camps. There's the jungle camp. Thing is, it's kind of hard for me to kill Jax at this point. I'm just trying to get the plate. Okay, actually, he might kill me here. Go invis. Wait. The tower's still spotting me all the way up there? I was standing here.
 
 <a id="p-11c6666f5900930782fa7a6ec2e7e54594b08bf1a008325bee059a512147c2e0"></a>
 

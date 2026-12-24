@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=2EEbZ-RHmic&t=510s
 
 https://www.youtube.com/watch?v=2EEbZ-RHmic&t=540s
 
-> Let's recall. I don't know why I'm recalling here, but sure. I would proxy the wave if I had a shroom, but I don't have one, so we will not be proxying the wave this time. Oh, well played. It's enemy Ezreal. Okay, so there's no control ward in that bush anymore, so it might
+> Let's recall. I don't know why I'm recalling here, but sure. I would proxy the wave if I had a shroom, but I don't have one, so we will not be proxying the wave this time. Oh, well played. It's enemy Ezreal ult. Okay, so there's no control ward in that bush anymore, so it might
 
 <a id="p-7d1ead130d4d726e36ce5ff3e8849a327a90750ccd2fc3d9c16e35a6e19397c0"></a>
 

@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=FFjfusfvyqs&t=810s
 
 https://www.youtube.com/watch?v=FFjfusfvyqs&t=840s
 
-> She has no Mercs. Assuming with the TFO, I think she went mid. Pray that Eve doesn't come bot here, although she most likely will because she's going towards drake anyway, so I need to get this wave and get out. She's actually still mid. Thresh needs to get out anyway. Kind of wish I had another TP, man. Got a TP behind them. I think we should fight this though. TF is in base.
+> She has no Mercs. They see me with the TF ult, I think she went mid. Pray that Eve doesn't come bot here, although she most likely will because she's going towards drake anyway, so I need to get this wave and get out. She's actually still mid. Thresh needs to get out anyway. Kind of wish I had another TP, man. Got a TP behind them. I think we should fight this though. TF is in base.
 
 <a id="p-583693715f1ed1cfc75a08ddfb6a1dfa15c7c18efc8adf47a14bc8546b729954"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=FFjfusfvyqs&t=840s
 
 https://www.youtube.com/watch?v=FFjfusfvyqs&t=870s
 
-> Can you E me? Nami? Oh, dead. Oh, I'm alive. That Nami heal saved me. Do they kill her now? Eh. Let me get the fast side now. Keep forgetting. Eve is behind us. Kill her. She's here, on this side.
+> Can you E me? Nami? Oh, dead. Oh, I'm alive. That Nami heal saved me. Do they kill her now? Eh. Let me get the Farsight now. Keep forgetting. Eve is behind us. Kill her. She's here, on this side.
 
 <a id="p-91b892f434c281ef23a7756fe80b312e436fcb94bbde322e0e8a6e252c4a6dd6"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=FFjfusfvyqs&t=1320s
 
 https://www.youtube.com/watch?v=FFjfusfvyqs&t=1350s
 
-> my banshees. Should one-shot the towers. I have an Elixir. Keep pushing bot. Shroom behind us for Eve. They have Sivir. Just keep going. No, like we have to play this. We have Baron. How else are we gonna end the game if we can't siege this? Don't dive though.
+> my Banshee's. Should one-shot the towers. I have an Elixir. Keep pushing bot. Shroom behind us for Eve. They have Sivir. Just keep going. No, like we have to play this. We have Baron. How else are we gonna end the game if we can't siege this? Don't dive though.
 
 <a id="p-7e9a8ef482214578d8b7fc728aa3592364023a01948b63a6c5d7c6fe9f44b776"></a>
 

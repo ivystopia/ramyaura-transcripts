@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=x00QafAT-Ko&t=510s
 
 https://www.youtube.com/watch?v=x00QafAT-Ko&t=540s
 
-> kill him. I couldn't remember if he used W or not, but he had it up, so he blocked it. If Fury just did Grubs, I'm gonna risk this and stay for the plate. Hopefully she doesn't go for me. Although maybe I overstayed a bit, because even Olaf will be back soon. I need one more wave for Statikk Shiv, please. Nah, I'm never getting this. I shouldn't have done this. Maybe get away with shrooming it, and then I can sell my potion and have half Statikk Shiv. No!
+> kill him. I couldn't remember if he used W or not, but he had it up, so he blocked it. Naafiri just did Grubs, I'm gonna risk this and stay for the plate. Hopefully she doesn't go for me. Although maybe I overstayed a bit, because even Olaf will be back soon. I need one more wave for Statikk Shiv, please. Nah, I'm never getting this. I shouldn't have done this. Maybe get away with shrooming it, and then I can sell my potion and have half Statikk Shiv. No!
 
 <a id="p-3297b7a5bd958e7c9665718b3f49819512e5024b57efc85923271fbe880f5730"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=x00QafAT-Ko&t=630s
 
 https://www.youtube.com/watch?v=x00QafAT-Ko&t=660s
 
-> I ulted the minion. Okay, nice. Rengar can kill this guy. Why are you going for Naafiri, man? Bro, look at this. Oh, Camille's here. Okay. She
+> I autoed the minion. Okay, nice. Rengar can kill this guy. Why are you going for Naafiri, man? Bro, look at this. Oh, Camille's here. Okay. She
 
 <a id="p-90dea3b99eab9636089eee418ff4ab766063fc13ab3ac8f66303a124ab660745"></a>
 
@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=x00QafAT-Ko&t=750s
 
 https://www.youtube.com/watch?v=x00QafAT-Ko&t=780s
 
-> don't always have to TP to the fight. You can do it the other way around, where you walk to the fight and then TP back. I think I don't beat this guy, by the way, without Magi. Camille is coming from base. There she is. Is there Herald? Maybe
+> don't always have to TP to the fight. You can do it the other way around, where you walk to the fight and then TP back. I think I don't beat this guy, by the way, without my Ignite. Camille is coming from base. There she is. Is there Herald? Maybe
 
 <a id="p-dc67b58229a6236d91809557d4421d0e78c9eca871cf194a98b5557609bced87"></a>
 
@@ -388,7 +388,7 @@ https://www.youtube.com/watch?v=x00QafAT-Ko&t=1350s
 
 https://www.youtube.com/watch?v=x00QafAT-Ko&t=1380s
 
-> for Olaf. I don't really want to go Mejai's. For Olaf and the Fury if they go on me, or anyone that goes on me, Camille, whatever. Okay, take the wave, take the wave. Dead if she has no barrier. Yeah.
+> for Olaf. I don't really want to go Mejai's. For Olaf and Naafiri if they go on me, or anyone that goes on me, Camille, whatever. Okay, take the wave, take the wave. Dead if she has no barrier. Yeah.
 
 <a id="p-5414987c3dd7eccba9d8725a2bf5db7c8f0a10034ecd8975f804f7e71038037b"></a>
 

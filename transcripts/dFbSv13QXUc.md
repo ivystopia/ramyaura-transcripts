@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=0s
 
-> Drututt top, okay. Drututt top. Vayne, no flash top. Level one against Vayne is hard, by the way. Q pick and TF blade, yeah. Q pick Yozu and TF Blade all on the team. Three rank one players, three rank one NA on my team. I didn't see if he went in this bush. Could be trolling by face checking, but I mean, I would have seen him if he walked this way. Could be in the middle one though, have to be a bit careful. Okay, I see him. Just have to respect level one,
+> Drututt top, okay. Drututt top. Vayne, no flash top. Level one against Vayne is hard, by the way. Cupic and TF Blade, yeah. Cupic Yozu and TF Blade all on the team. Three rank one players, three rank one NA on my team. I didn't see if he went in this bush. Could be trolling by face checking, but I mean, I would have seen him if he walked this way. Could be in the middle one though, have to be a bit careful. Okay, I see him. Just have to respect level one,
 
 <a id="p-7e20632631071f75617d773598868f8619c56447f66b61efc63efdf7259717b3"></a>
 
@@ -76,7 +76,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=180s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=210s
 
-> and they get Kassadin versus Tryndamere, unplayable by the way. And then they get Teemo versus Vayne, also unplayable. So I get to play Pedo action Irelia lane into instantly Vayne Teemo, bro. I wanna just go off and go play Genshin Impact right now. I don't wanna play League anymore. He has to recall here. Kind of messed up the wave, actually. Killed one too many minions, but it's still fine. What's Ignite and Cleanse timers? But why is Cleanse
+> and they get Kassadin versus Tryndamere, unplayable by the way. And then they get Teemo versus Vayne, also unplayable. So I get to play Pedo Akshan Irelia lane into instantly Vayne Teemo, bro. I wanna just go off and go play Genshin Impact right now. I don't wanna play League anymore. He has to recall here. Kind of messed up the wave, actually. Killed one too many minions, but it's still fine. What's Ignite and Cleanse timers? But why is Cleanse
 
 <a id="p-4c3a5b8e34479348cbef5aedf6cbc3eb714bd4c05f128ab2f6e90d77b69cd06e"></a>
 
@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=300s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=330s
 
-> Nice, no sums. As I said, I can just face tank him, right? Just next! I love solo queue, I love flex picks, bro. Last game Fiora AD carry with Akshan Irelia, now Trinda mid, I'm playing versus Teemo top as Vayne. So fun, bro. Teemo top also works versus Varus top? No, Teemo is terrible into Varus. So they could have swapped
+> Nice, no sums. As I said, I can just face tank him, right? Just next! I love solo queue, I love flex picks, bro. Last game Fiora AD carry with Akshan Irelia, now Trynda mid, I'm playing versus Teemo top as Vayne. So fun, bro. Teemo top also works versus Varus top? No, Teemo is terrible into Varus. So they could have swapped
 
 <a id="p-9f6f49081fe36adb7e0ccf1137d4853685c249826ee9e93561702ac5a16a3335"></a>
 
@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=330s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=360s
 
-> Varus and Vayne here this game. Teemo gets hard countered by Varus. I missed my shroom. It will hit eventually, when the minions die here. Right? Nope. Okay, there we go. I'm not gonna go boots, I don't think. Have mercy, bro. I gotta impress the NA people. Come on, we got TF Blade, the Ozo, and Qwik. This is the first time I've ever played with them. Gotta impress
+> Varus and Vayne here this game. Teemo gets hard countered by Varus. I missed my shroom. It will hit eventually, when the minions die here. Right? Nope. Okay, there we go. I'm not gonna go boots, I don't think. Have mercy, bro. I gotta impress the NA people. Come on, we got TF Blade, Yozu, and Cupic. This is the first time I've ever played with them. Gotta impress
 
 <a id="p-9949c576fb08a60c5a5a8e8a6d53a5e91ce1a218f44309b669401d4913fdf80b"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=810s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=840s
 
-> Did I get mid Jays? I feel like I'm unkillable. No, I'm not gonna do it. I have no flash, and I am killable if I get hooked or if I get Varus ulted or if Kassadin kills me. Kassadin beats me 1v1, by the way. Even though I'm so fed, I'm pretty sure he beats me 1v1. The bad habit shroom, bro. I know, man. It's so bad. I really need to fix this habit, this shroom. It's so bad. 100 CS lead.
+> Did I get Mejai's? I feel like I'm unkillable. No, I'm not gonna do it. I have no flash, and I am killable if I get hooked or if I get Varus ulted or if Kassadin kills me. Kassadin beats me 1v1, by the way. Even though I'm so fed, I'm pretty sure he beats me 1v1. The bad habit shroom, bro. I know, man. It's so bad. I really need to fix this habit, this shroom. It's so bad. 100 CS lead.
 
 <a id="p-b9bad85427f9685a5931be91513a4b96ad302a231f2454d1fd94651e5222b48b"></a>
 
@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=840s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=870s
 
-> Oh, we actually almost have a 100 CS lead, almost flame horizon. Yo, treat, what's up, bro? I mean, he picked Vayne because he thought it was Trin top, right? But luckily, we had Trin mid lane.
+> Oh, we actually almost have a 100 CS lead, almost flame horizon. Yo, treat, what's up, bro? I mean, he picked Vayne because he thought it was Trynd top, right? But luckily, we had Trynd mid lane.
 
 <a id="p-8bce344c5ed76287a4055e7d07632e78d7c8184e74b2826221d24dcefd874b00"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=dFbSv13QXUc&t=1020s
 
 https://www.youtube.com/watch?v=dFbSv13QXUc&t=1050s
 
-> Trin just TF played, I know. TF played Yozu and Q pick, the three rank one NA players. And then future rank one EU West Twitch TV RammyAura on the team. No, I'm joking, but this is a good performance. There's an inhibitor maxing Q into Vayne, she has cleanse. There's no point maxing Q. Just cleansing my blind anyway. And honestly, I don't need it, right? Because I win anyway, so I might as well have W max and then I'm faster on the map. W max is super good on Teemo. I'm faster
+> Trynd is TF Blade, I know. TF Blade Yozu and Cupic, the three rank one NA players. And then future rank one EU West Twitch TV RamyAura on the team. No, I'm joking, but this is a good performance. There's an inhibitor maxing Q into Vayne, she has cleanse. There's no point maxing Q. Just cleansing my blind anyway. And honestly, I don't need it, right? Because I win anyway, so I might as well have W max and then I'm faster on the map. W max is super good on Teemo. I'm faster
 
 <a id="p-0036cbf27c31ec9c3bd3eb99ddca4ba66dc710d3b605ad1c0ac05739f3def764"></a>
 

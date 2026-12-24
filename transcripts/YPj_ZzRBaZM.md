@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=YPj_ZzRBaZM&t=1470s
 
 https://www.youtube.com/watch?v=YPj_ZzRBaZM&t=1500s
 
-> could be good, but Zhonya doesn't seem good into their team comp. Like, it doesn't really do too much. But maybe I'll still go it anyway. I'm not buying that. I would have liked to get Mejai's as well as the Sunfire, as well as the seekers, but I can't afford it. Garen has ghost now.
+> could be good, but Zhonya doesn't seem good into their team comp. Like, it doesn't really do too much. But maybe I'll still go it anyway. I'm not buying that. I would have liked to get Mejai's as well as the Sunfire, as well as the Seeker's, but I can't afford it. Garen has ghost now.
 
 <a id="p-1758a3f9c13a644fb2bab3bdb9b6e552d5a863d778dcff0d481ef1a818d4bc02"></a>
 

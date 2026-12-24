@@ -124,7 +124,7 @@ https://www.youtube.com/watch?v=qPXrKfzo78w&t=360s
 
 https://www.youtube.com/watch?v=qPXrKfzo78w&t=390s
 
-> We can push this out before Ryze gets back, I think. And then we can get bouncing back into us. We have ignite soon, and then we can maybe look for something. But even with ignite, it's gonna be hard now. I mean, I am still a level up on him. Get a plate here, maybe. Nice, get the plate. Very good. Let's go in this somewhere he won't expect. Usually he'll check with Q here or here. Did he see me? He might have seen me on the edge there, I'm not sure. Looks like he didn't. We'll straight into the shroom.
+> We can push this out before Ryze gets back, I think. And then we can get bouncing back into us. We have ignite soon, and then we can maybe look for something. But even with ignite, it's gonna be hard now. I mean, I am still a level up on him. Get a plate here, maybe. Nice, get the plate. Very good. Let's go invis somewhere he won't expect. Usually he'll check with Q here or here. Did he see me? He might have seen me on the edge there, I'm not sure. Looks like he didn't. We'll straight into the shroom.
 
 <a id="p-9b0cdf27604b632e0fd759c6663101c9ee9116374fdf4b4a638c157e7e90cd7a"></a>
 
@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=qPXrKfzo78w&t=510s
 
 https://www.youtube.com/watch?v=qPXrKfzo78w&t=540s
 
-> I already cheesed them once. Actually, I cheesed them twice this game. He's not gonna fall for another one. He's always gonna check. But we can use that to our advantage. A lot of the time, people will think, like, I'll be in this somewhere, but I'll actually have just been in base, and they just don't push. I can't trade with him. I just don't win.
+> I already cheesed them once. Actually, I cheesed them twice this game. He's not gonna fall for another one. He's always gonna check. But we can use that to our advantage. A lot of the time, people will think, like, I'll be invis somewhere, but I'll actually have just been in base, and they just don't push. I can't trade with him. I just don't win.
 
 <a id="p-25e42cefb2ffaa360056c633b4ff711252efe9883152a39dae839f4eca3b9ffd"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=qPXrKfzo78w&t=1170s
 
 https://www.youtube.com/watch?v=qPXrKfzo78w&t=1200s
 
-> don't know if that was the highest, probably not, but I don't really keep track. We'll play to everyone. I only have three honors though, so who did I see the most? Honestly, I didn't see anyone this game, so I guess I'll just... Nidalee did well counter-jungling. You did well for picking an AD champ, and you did well. Sorry, Rakan. You also did well, but I don't have enough honors. All right, well we're GM if the cutoff
+> don't know if that was the highest, probably not, but I don't really keep track. Well played to everyone. I only have three honors though, so who did I see the most? Honestly, I didn't see anyone this game, so I guess I'll just... Nidalee did well counter-jungling. You did well for picking an AD champ, and you did well. Sorry, Rakan. You also did well, but I don't have enough honors. All right, well we're GM if the cutoff
 
 <a id="p-fd2cef6b3ce2a594063ab869d60986e30c8336187b29e0ebf369592e1553fd4c"></a>
 

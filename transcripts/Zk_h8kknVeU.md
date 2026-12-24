@@ -188,7 +188,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=600s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=630s
 
-> bad though, I canceled my auto and I would have killed him with that auto when I ignited him. Yo, Beagle, what's up? Playing with Eri? Yeah, I thought I'd try it out against Malphite. I knew that the Malphite would not be good because he blinded Malphite, and nobody blind picks Malphite, right? They only do that if they're filled or something. So I'm assuming he's filled, which is why I thought it would be a good game to try out Eri, see how it
+> bad though, I canceled my auto and I would have killed him with that auto when I ignited him. Yo, Beagle, what's up? Playing with Aery? Yeah, I thought I'd try it out against Malphite. I knew that the Malphite would not be good because he blinded Malphite, and nobody blind picks Malphite, right? They only do that if they're filled or something. So I'm assuming he's filled, which is why I thought it would be a good game to try out Aery, see how it
 
 <a id="p-41b7c369f8d5c801ba6c29ba26100fcee85aca8054e804db356d3622c62bac93"></a>
 
@@ -196,7 +196,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=630s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=660s
 
-> feels. It feels alright, but I feel like, I don't know, I feel like Fleet is a bit safer. But Eri has better scaling, like for shrooms and stuff. I'm just worried I'm about to get ganked here by Nunu, because he just ganked mid. I didn't see which way he went after though. I mean, Malphite has no ult, so it should be okay, but I'm just a bit cautious while Nunu is missing. Oh, I
+> feels. It feels alright, but I feel like, I don't know, I feel like Fleet is a bit safer. But Aery has better scaling, like for shrooms and stuff. I'm just worried I'm about to get ganked here by Nunu, because he just ganked mid. I didn't see which way he went after though. I mean, Malphite has no ult, so it should be okay, but I'm just a bit cautious while Nunu is missing. Oh, I
 
 <a id="p-473a89e9b195244e23d682dc0dd508a87827134ef084bddf046abbf913156572"></a>
 
@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=750s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=780s
 
-> him? I did. Nice. I have not seen Nunu. I wasn't looking at my map because I was fighting, so I don't know if he stopped, but quickly drop a ward and hopefully if he ganks us, we can run away from him. But I think I'm dead here.
+> him? I did. Nice. I have not seen Nunu. I wasn't looking at my map because I was fighting, so I don't know if he's top, but quickly drop a ward and hopefully if he ganks us, we can run away from him. But I think I'm dead here.
 
 <a id="p-8131b8e93d6ce2aa4ddc08559d645dc72f80532ad2179e726997428fbbdbc3c2"></a>
 
@@ -236,7 +236,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=780s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=810s
 
-> I had no idea where he was. And yeah, that's why, like, Nunu is so strong against Teemo, because Teemo has no way of avoiding the gank, even with Flash. Like, I mean, with Flash I'd be able to go over the wall. I'm thinking if I ran the wrong way, but I don't think running this way would have done anything either. Am I buying Banshees with 4 AP? Probably will, yeah. Probably will,
+> I had no idea where he was. And yeah, that's why, like, Nunu is so strong against Teemo, because Teemo has no way of avoiding the gank, even with Flash. Like, I mean, with Flash I'd be able to go over the wall. I'm thinking if I ran the wrong way, but I don't think running this way would have done anything either. Am I buying Banshee's with 4 AP? Probably will, yeah. Probably will,
 
 <a id="p-36f398f1cfd94a332ecc3d1a0654c6cb7f99cdb35a6a712a6ce9d87dd5030eb4"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1319s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1349s
 
-> gets, like, later, but I'm not defending the tier twos because we can't defend them anyway. I'll just be there, like, just to watch. And now that my team's dead, I can't defend at all, I don't think. There's no point me recalling when I can't defend this. Nozaya, don't die, please. Oh, you're dead. No, no, you
+> gets, like, later, but I'm not defending the tier twos because we can't defend them anyway. I'll just be there, like, just to watch. And now that my team's dead, I can't defend at all, I don't think. There's no point me recalling when I can't defend this. No, Xayah, don't die, please. Oh, you're dead. No, no, you
 
 <a id="p-ccf6c6dafcf098158203b8dce55b8ea18e42543bbf3c660c0aea15f97e72f50b"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1499s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1529s
 
-> This guy still has ult though, no? Actually, no he doesn't. Keep going. He's in the shroom. Get him. No flash. I just ignite him just in case, somehow got away. Not risking that. Here's the shutdown. What do we buy? I guess we go Bloodletters. What do we go Void Staff? I think Bloodletter
+> This guy still has ult though, no? Actually, no he doesn't. Keep going. He's in the shroom. Get him. No flash. I just ignite him just in case, somehow got away. Not risking that. Here's the shutdown. What do we buy? I guess we go Bloodletter's. What do we go Void Staff? I think Bloodletter
 
 <a id="p-04358f3b63fc473416406cf6f9241ec14690354da05a92ad347385483d85df0b"></a>
 
@@ -492,7 +492,7 @@ https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1739s
 
 https://www.youtube.com/watch?v=Zk_h8kknVeU&t=1769s
 
-> doesn't have TP for another minute. Bring it out, bring it out, bring it out, bring it out. You have to bring it out, guys. I have an echo and a Nunu. Bro, my Rakan got it. Can
+> doesn't have TP for another minute. Bring it out, bring it out, bring it out, bring it out. You have to bring it out, guys. I have an Ekko and a Nunu. Bro, my Rakan got it. Can
 
 <a id="p-cd8373ca5682a956396dcbe0890eedbfde2a6d408f88ca7088a268e6368e1448"></a>
 

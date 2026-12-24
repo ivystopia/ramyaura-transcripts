@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=480s
 
 https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=510s
 
-> the vision. So I have to face check him, and then he can get his E on me easily and use the stormraiders to get away. The plate's 1 HP. I don't want to miss it here. Thank you. Okay, that scared me. That's Zilean. I'm only staying because he's staying, because I'm stronger than him. So him staying, if we both stay, is better for me because I'm stronger, right? If it's like
+> the vision. So I have to face check him, and then he can get his E on me easily and use the Stormraider's to get away. The plate's 1 HP. I don't want to miss it here. Thank you. Okay, that scared me. That's Zilean. I'm only staying because he's staying, because I'm stronger than him. So him staying, if we both stay, is better for me because I'm stronger, right? If it's like
 
 <a id="p-728f358f512ddb6e3b48e1e0d9fa96fb5394f9a312d1e37db01851465cc6135b"></a>
 
@@ -524,7 +524,7 @@ https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=1860s
 
 https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=1890s
 
-> Oh, Ashen walked this way. Let's recall. Need Bloodletters. I'm gonna get a pot because we're gonna probably hopefully push and end on this Baron.
+> Oh, Ashen walked this way. Let's recall. Need Bloodletter's. I'm gonna get a pot because we're gonna probably hopefully push and end on this Baron.
 
 <a id="p-b9b991b6a5b92568414d34db1d94d02304e4a5544de7b9e329ef553ae6b5ad0f"></a>
 
@@ -556,7 +556,7 @@ https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=1980s
 
 https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=2010s
 
-> we tower dive? I don't get it. Oh, thank goodness I didn't get hit. I have TP. Let me TP. If I didn't buy the pot, I'd have Bloodletters right now. 100 gold away. Maybe I should have got 100 gold before recalling.
+> we tower dive? I don't get it. Oh, thank goodness I didn't get hit. I have TP. Let me TP. If I didn't buy the pot, I'd have Bloodletter's right now. 100 gold away. Maybe I should have got 100 gold before recalling.
 
 <a id="p-82d3ba3be0bc92a9311144c735b0ff9953c65503e898248f3a58dd1ca2811780"></a>
 
@@ -588,7 +588,7 @@ https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=2100s
 
 https://www.youtube.com/watch?v=ACfHOTFX0ZA&t=2130s
 
-> Huge blitz crank. Well played, bro. Great hooks. Nice, clean game, man. Didn't even die. GGs. Woo! Good game. That's against the best Darius in the world, guys, the best top laner in EU West, RaiderGO.
+> Huge Blitzcrank. Well played, bro. Great hooks. Nice, clean game, man. Didn't even die. GGs. Woo! Good game. That's against the best Darius in the world, guys, the best top laner in EU West, RaiderGO.
 
 <a id="p-68dd5744392ed7b3ac792fc3c38ce408b0d83b2f17801596b097ce534d526fee"></a>
 

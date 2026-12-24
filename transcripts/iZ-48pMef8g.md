@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=719s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=749s
 
-> Nasus will just get rid of my attack speed. I mean, sorry, Terminus, not Statikk Shiv. Nasus will get rid of my attack speed, so I won't be able to actually stack Terminus too well. So I might just go B. Nice, huge. He's dead.
+> Nasus will just get rid of my attack speed. I mean, sorry, Terminus, not Statikk Shiv. Nasus will get rid of my attack speed, so I won't be able to actually stack Terminus too well. So I might just go Liandry here. Nice, huge. He's dead.
 
 <a id="p-40131abdb1ab4d7d85d43262c8bb848f025bb02dfedc938b4b3f2414ad34d71a"></a>
 
@@ -300,7 +300,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=1019s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=1049s
 
-> I missed the cannon. This game is looking tough because Jaxana isn't. I might need to go Bloodletters
+> I missed the cannon. This game is looking tough because Tristana's inting. I might need to go Bloodletter's
 
 <a id="p-e366be562ad86c7cd4f9126b26600f63fad24085de08985d9520d49f6fc7be8f"></a>
 
@@ -364,7 +364,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=1234s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=1264s
 
-> to not be Baron because Lee Sin's dead. I'm gonna go Bloodletters first. Yeah, really need it. Stacking up like crazy.
+> to not be Baron because Lee Sin's dead. I'm gonna go Bloodletter's first. Yeah, really need it. Stacking up like crazy.
 
 <a id="p-0628c9525ab80bc2de91514e3953f39ffdd44e36277a5109ac1b1200755fa65d"></a>
 
@@ -396,7 +396,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=1354s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=1384s
 
-> Wait, Annie is building Bloodletters, I told her I'm building it. I guess it's fine for us both to have it. Stack it quicker. I wanted to cheese, but I have Baron, so the cheese just won't work until my Baron runs out, because they'll see the Baron and they know it's me, because I'm the only one that has
+> Wait, Annie is building Bloodletter's, I told her I'm building it. I guess it's fine for us both to have it. Stack it quicker. I wanted to cheese, but I have Baron, so the cheese just won't work until my Baron runs out, because they'll see the Baron and they know it's me, because I'm the only one that has
 
 <a id="p-e312c5c933b700551c8f675ccfb0233f97ce92d84ec78c3af1e69e71ac087e00"></a>
 
@@ -436,7 +436,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=1504s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=1534s
 
-> All my inputs are delayed. Malignance? Yeah, I will buy it, but I couldn't because I had to go Bloodletters first because I was stacking MR. Otherwise I do no damage.
+> All my inputs are delayed. Malignance? Yeah, I will buy it, but I couldn't because I had to go Bloodletter's first because I was stacking MR. Otherwise I do no damage.
 
 <a id="p-2f8438a857083384e40dbba10f4976be74e158b4b70fc85fe4819b443bd04f28"></a>
 
@@ -572,7 +572,7 @@ https://www.youtube.com/watch?v=iZ-48pMef8g&t=2014s
 
 https://www.youtube.com/watch?v=iZ-48pMef8g&t=2044s
 
-> Thana's up soon. It's fine. Just do the Baron and then. D1 end. The DnD is very strong though for echo and stuff, like when he dashes in. I just auto Q him, it does like half his health. Because I'm not really able to constantly hit them the whole time, so DnD is quite nice for the burst. But
+> Thana's up soon. It's fine. Just do the Baron and then. D1 end. The DnD is very strong though for Ekko and stuff, like when he dashes in. I just auto Q him, it does like half his health. Because I'm not really able to constantly hit them the whole time, so DnD is quite nice for the burst. But
 
 <a id="p-52aeeb0e9f67ad7e6d21713d3ab543e3e077504fca269385d25cf86546f5acd2"></a>
 

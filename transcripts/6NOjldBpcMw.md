@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=6NOjldBpcMw&t=720s
 
 https://www.youtube.com/watch?v=6NOjldBpcMw&t=750s
 
-> You got your Swifties, you got your Hexdrinker. You're gonna run into that shroom, please? No. Oh, I missed too many for that, so not worth. I could TP bot. Wait, wait, wait. Why did I not look? I could have TP'd ages ago. It's too late now. They're already—like, they would just already be out. If they see me TP, they'll just run, and then I just give away. But I should have looked earlier. I didn't realize I already had my quest.
+> You got your Swifties, you got your Hexdrinker. You're gonna run into that shroom, please? No. Oh, I missed too many for that, so not worth. I could TP bot. Wait, wait, wait. Why did I not look? I could have TP'd ages ago. It's too late now. They're already—like, they would just already be out. If they see me TP, they'll just run, and then I just give Warwick plates. But I should have looked earlier. I didn't realize I already had my quest.
 
 <a id="p-870ea0720a3a18af5aa2430f64c5e26c883403fc78aa69c5e1494e38cf7d4200"></a>
 
@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=6NOjldBpcMw&t=870s
 
 https://www.youtube.com/watch?v=6NOjldBpcMw&t=900s
 
-> Ah, I shouldn't have tried fighting Jarvan. Should just have recalled and spent my gold. I mean, this guy probably will press W and find me. He has no O, I think. I'm not gonna fight him 2v1. I have no mana. Skarner is there, but the thing is the Akshan is gonna be here as well. That's what I'm worried about.
+> Ah, I shouldn't have tried fighting Jarvan. Should just have recalled and spent my gold. I mean, this guy probably will press W and find me. He has no ult, I think. I'm not gonna fight him 2v1. I have no mana. Skarner is there, but the thing is the Akshan is gonna be here as well. That's what I'm worried about.
 
 <a id="p-0d77352335c5cc8d126cfaf0f12da4f04a6ce7ad3c9da0e61084dbc61a43c1fe"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=6NOjldBpcMw&t=900s
 
 https://www.youtube.com/watch?v=6NOjldBpcMw&t=930s
 
-> Yeah, Skarner's pinging me, but, like, Akshan is gonna be here and Jarvan as well is here. We don't see Akshan anywhere. He's probably just sitting in this here. All right, let's— I'm actually gonna go Nashor's. I feel like I can stomp these guys on side lane, and they're all quite easy to auto attack. Let's do it. He's probably in one of these bushes, maybe the last one.
+> Yeah, Skarner's pinging me, but, like, Akshan is gonna be here and Jarvan as well is here. We don't see Akshan anywhere. He's probably just sitting invis here. All right, let's— I'm actually gonna go Nashor's. I feel like I can stomp these guys on side lane, and they're all quite easy to auto attack. Let's do it. He's probably in one of these bushes, maybe the last one.
 
 <a id="p-d88b9b6c5d7eff75209266c236d59ce1c5f2dbef410a257a1e12788efebbfa53"></a>
 
@@ -316,7 +316,7 @@ https://www.youtube.com/watch?v=6NOjldBpcMw&t=1080s
 
 https://www.youtube.com/watch?v=6NOjldBpcMw&t=1110s
 
-> Coming, guys. Coming, action. Wait,
+> Coming, guys. Coming, Akshan. Wait,
 
 <a id="p-b181a6dc72b45dac6537511bb913d9e7e4f8b8dbee57a9f89c098ed9f3233594"></a>
 

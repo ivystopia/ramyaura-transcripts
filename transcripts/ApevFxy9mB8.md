@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=ApevFxy9mB8&t=750s
 
 https://www.youtube.com/watch?v=ApevFxy9mB8&t=780s
 
-> autoing him. Accident. Instead of, yeah, autoing him, autoing him. My bad. I should be able to kill Nautilus here. Yeah, nice. My bad though.
+> autoing him. Accident. Instead of, yeah, autoing him, R-ing him. My bad. I should be able to kill Nautilus here. Yeah, nice. My bad though.
 
 <a id="p-5556710c000b53f9b15fea6f75c49ccf293df776cb625e4c14d3d91f7d375eea"></a>
 
@@ -412,7 +412,7 @@ https://www.youtube.com/watch?v=ApevFxy9mB8&t=1440s
 
 https://www.youtube.com/watch?v=ApevFxy9mB8&t=1470s
 
-> she Q'd my team, not me. I would've killed her. Yo, hello? That is illegal that she lived there. Yeah, wasted my Zhonya's now. I have nothing to buy. Go soul. Any tips for Seryk? You gotta try and beat him before level six, because after level six it's really hard. So try and
+> she Q'd my team, not me. I would've killed her. Yo, hello? That is illegal that she lived there. Yeah, wasted my Zhonya's now. I have nothing to buy. Go soul. Any tips vs Yorick? You gotta try and beat him before level six, because after level six it's really hard. So try and
 
 <a id="p-e80df918c61804621d15430e72cf8dc75496005f620a3cd5b01c7c134f94b687"></a>
 

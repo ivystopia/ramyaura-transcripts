@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=3icGbxZnbiM&t=0s
 
-> CS Conqueror, by the way. Same as the last guy I played against. Last guy had Ghost, though. All right, Rammy, don't flash under tower like you did against the last Ryze. I mean, you still stomped the last Ryze, but you flashed under tower for no reason, like an idiot. Was it the Ryze game that I did that, or was it? I don't even remember. I've cheesed so many champs today. Is this not like the third Ryze of the day or something? Good luck, have
+> CS Conqueror, by the way. Same as the last guy I played against. Last guy had Ghost, though. All right, Ramy, don't flash under tower like you did against the last Ryze. I mean, you still stomped the last Ryze, but you flashed under tower for no reason, like an idiot. Was it the Ryze game that I did that, or was it? I don't even remember. I've cheesed so many champs today. Is this not like the third Ryze of the day or something? Good luck, have
 
 <a id="p-354de445bc11b962d047a8a2518806cfb87e35fa9eb781d6f5c7a81180a99fa7"></a>
 
@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=3icGbxZnbiM&t=30s
 
 https://www.youtube.com/watch?v=3icGbxZnbiM&t=60s
 
-> Don't flash on him, Rammy. You need two more autos. Don't flash on him. Don't flash on him. I did not mean to hit that. I swear, if that doesn't kill, I'm gonna be so mad. It doesn't kill. Okay, it does. Thank goodness. All right, base, because he's gonna TP and the wave is pushing into us. I should have taken W. I should have taken W
+> Don't flash on him, Ramy. You need two more autos. Don't flash on him. Don't flash on him. I did not mean to hit that. I swear, if that doesn't kill, I'm gonna be so mad. It doesn't kill. Okay, it does. Thank goodness. All right, base, because he's gonna TP and the wave is pushing into us. I should have taken W. I should have taken W
 
 <a id="p-df9bc4ae2e402248d899b9373605d951625625ac6e0aa5403328203a501d0360"></a>
 
@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=3icGbxZnbiM&t=300s
 
 https://www.youtube.com/watch?v=3icGbxZnbiM&t=330s
 
-> go get the honey fruit because he walked into a shroom? Wait, you saw him, right? He was fighting. I should have pinged him earlier, my bad. Delusional Yasuo. Oh, he lives. Nice, and rises one HP. And he's not laning here anymore. He's forcing echo. I don't mind pushing because even if he comes back top, he was like half health. And I can get the plate. Oh, now he has TPing, okay.
+> go get the honey fruit because he walked into a shroom? Wait, you saw him, right? He was fighting. I should have pinged him earlier, my bad. Delusional Yasuo. Oh, he lives. Nice, and Ryze is one HP. And he's not laning here anymore. He's forcing Ekko. I don't mind pushing because even if he comes back top, he was like half health. And I can get the plate. Oh, now he has TPing, okay.
 
 <a id="p-ab1400b6f960bbe1161224b4097617fd0266e869ff9060082d73f80b7cc0e708"></a>
 
@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=3icGbxZnbiM&t=420s
 
 https://www.youtube.com/watch?v=3icGbxZnbiM&t=450s
 
-> Oh, into the shroom you go. No. Okay. I mean, he knows I'm in this, right? I've done this like 50 times now. Really aggroed the wave from here. No W though.
+> Oh, into the shroom you go. No. Okay. I mean, he knows I'm invis, right? I've done this like 50 times now. Really aggroed the wave from here. No W though.
 
 <a id="p-c9fb0bb66346eb8549f9c9c7127f11867d4b3caac30bf2a9e9ca44bc6626bdb2"></a>
 
@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=3icGbxZnbiM&t=1140s
 
 https://www.youtube.com/watch?v=3icGbxZnbiM&t=1170s
 
-> Keep the Baron aggroed. Mejai's cursed. Maybe I should've just gone, like, Banshees. Yeah, I shouldn't. Go top, actually. Push mid bot. The Renekton top tier two's already gone. I think I took it earlier, right? In a shroom.
+> Keep the Baron aggroed. Mejai's cursed. Maybe I should've just gone, like, Banshee's. Yeah, I shouldn't. Go top, actually. Push mid bot. The Renekton top tier two's already gone. I think I took it earlier, right? In a shroom.
 
 <a id="p-1b7efd8c0b4488abd70bcce49e102e0dbdb330f6747a5da7ef807ebda824c907"></a>
 

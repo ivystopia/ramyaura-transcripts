@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=IGC1-b-TVLE&t=30s
 
 https://www.youtube.com/watch?v=IGC1-b-TVLE&t=60s
 
-> Go on auto on the Mel. I think I'm just gonna let it push into me and farm under tower. Nice, well played, Dallas. Doing well at keeping Elise out of the bush for me so I can farm. Yeah, by the way, guys, we have TF Blade top lane and
+> Go on auto on the Mel. I think I'm just gonna let it push into me and farm under tower. Nice, well played, Alistar. Doing well at keeping Elise out of the bush for me so I can farm. Yeah, by the way, guys, we have TF Blade top lane and
 
 <a id="p-caa86b6148a8ca964e5a663c02bec7fd61a286e1cac4d5a7fd5370a3c82355ef"></a>
 
@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=IGC1-b-TVLE&t=270s
 
 https://www.youtube.com/watch?v=IGC1-b-TVLE&t=300s
 
-> We gonna dove? Nice, meltank tower shot. Bro, she took aggro and that's kind of annoying.
+> We getting dove? Nice, Mel tanked the tower shot. Bro, she took aggro and that's kind of annoying.
 
 <a id="p-59dc84a8c3011460e6d4772351fcbe890ce75f34b985d9944c1bf0172db0f988"></a>
 

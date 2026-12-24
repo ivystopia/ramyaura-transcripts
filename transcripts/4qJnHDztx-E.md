@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=4qJnHDztx-E&t=720s
 
 https://www.youtube.com/watch?v=4qJnHDztx-E&t=750s
 
-> Nice. Do I TP bot? I might get one-shot, I'm not gonna lie. Zyra, Zera. Vi was around. Could. It's gone anyway.
+> Nice. Do I TP bot? I might get one-shot, I'm not gonna lie. Zyra, Xerath. Vi was around. Could. It's gone anyway.
 
 <a id="p-968fdde0c86fda4fde261e50f0b0b98b4a293f58f5dcf832ffc9297a3e75d58d"></a>
 
@@ -284,7 +284,7 @@ https://www.youtube.com/watch?v=4qJnHDztx-E&t=990s
 
 https://www.youtube.com/watch?v=4qJnHDztx-E&t=1020s
 
-> Wait, is it actually that one? No, right? She went back. I was gonna say. Oh, it's just— I thought she was in the shroom. Yeah, that second one is balanced. I can't move, man. This guy is about to get one shot. Okay,
+> Wait, is it actually that one? No, right? She went back. I was gonna say. Oh, it's just— I thought she was in the shroom. Yeah, Dusk and Dawn is balanced. I can't move, man. This guy is about to get one shot. Okay,
 
 <a id="p-ae33f006b58511f72be82798d4dd4c269b7b375cd0dbb43d8f6dd68ab1ca4183"></a>
 

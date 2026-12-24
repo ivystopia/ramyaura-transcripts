@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=jS5UIdQKDU8&t=330s
 
 https://www.youtube.com/watch?v=jS5UIdQKDU8&t=360s
 
-> I walked into that one. I was literally behind the minion, then I walked out. The wave is pushing into him. I can't really do anything to him. We'll just slow push, and then once it crashes, we'll recall again. Yo, BlueSNS, thank you so much for the sub, man. Appreciate it. Wishing Rammy was a fish. I don't get it. No
+> I walked into that one. I was literally behind the minion, then I walked out. The wave is pushing into him. I can't really do anything to him. We'll just slow push, and then once it crashes, we'll recall again. Yo, BlueSNS, thank you so much for the sub, man. Appreciate it. Wishing Ramy was a fish. I don't get it. No
 
 <a id="p-53fc686ad807001e0ec3b8334e4ff2be90b0da8c9a4f3dea58aef88a94a06c73"></a>
 
@@ -148,7 +148,7 @@ https://www.youtube.com/watch?v=jS5UIdQKDU8&t=480s
 
 https://www.youtube.com/watch?v=jS5UIdQKDU8&t=510s
 
-> something I need to think more about. Played it a little bit badly, but it worked out. I'm greeting a little bit because they told me Qiyana's top, but I'm not listening to them. Okay, my bad. My bad, my bad. I should have listened to them.
+> something I need to think more about. Played it a little bit badly, but it worked out. I'm greeding a little bit because they told me Qiyana's top, but I'm not listening to them. Okay, my bad. My bad, my bad. I should have listened to them.
 
 <a id="p-9d82362038edf5fc1e1ae1ef043902b6a12f364ab5e07c84de3a1ec8b1986af0"></a>
 
@@ -236,7 +236,7 @@ https://www.youtube.com/watch?v=jS5UIdQKDU8&t=782s
 
 https://www.youtube.com/watch?v=jS5UIdQKDU8&t=812s
 
-> I don't actually beat him because I don't have Ignite. He's healing up with the warmogs. Let me just get the wave and get out of here. I saw the Ezreal and I stopped it in the wave, waiting for the Ezreal.
+> I don't actually beat him because I don't have Ignite. He's healing up with the Warmog's. Let me just get the wave and get out of here. I saw the Ezreal and I stopped it in the wave, waiting for the Ezreal.
 
 <a id="p-46bbd356c6ddcc94ebb376fafb128541abf1b4457bdf774b8f42fedfc664dd5a"></a>
 
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=jS5UIdQKDU8&t=1348s
 
 https://www.youtube.com/watch?v=jS5UIdQKDU8&t=1408s
 
-> Nice, 1k gold. Nice. I guess next item is definitely Bloodletters, right? If only they had anti-heal, they would win this so hard, but now they lose. I don't have TP, three seconds if it's
+> Nice, 1k gold. Nice. I guess next item is definitely Bloodletter's, right? If only they had anti-heal, they would win this so hard, but now they lose. I don't have TP, three seconds if it's
 
 <a id="p-47ff11e5e8578c362a5164cb60ad9186fa3abe030b8e5dfd3b0256072a42b004"></a>
 
@@ -428,7 +428,7 @@ https://www.youtube.com/watch?v=jS5UIdQKDU8&t=1558s
 
 https://www.youtube.com/watch?v=jS5UIdQKDU8&t=1588s
 
-> I have enough for Bloodletters now if I sell my Dark Seal. Which I need to do anyway for the slot. Come on, game. Nice.
+> I have enough for Bloodletter's now if I sell my Dark Seal. Which I need to do anyway for the slot. Come on, game. Nice.
 
 <a id="p-af9824d72ecf23be4370d549cc0d4c4bd58b5a43dcd683575ee3b6d0e415bd6f"></a>
 

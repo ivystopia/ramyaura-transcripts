@@ -44,7 +44,7 @@ https://www.youtube.com/watch?v=9_CUTeAOfwU&t=60s
 
 https://www.youtube.com/watch?v=9_CUTeAOfwU&t=90s
 
-> would have just E-flashed on me right there and I would have died. If that was against Pante, I would have died right there when I walked into tower range like that. All right, let's take the reset. I should have leveled up W then if I was gonna reset, but I guess no, we don't need to reset. The only thing is Jax is top side and I don't have a ward. Need to be careful when the poison's on him like it is now. Because he can E flash me into tower. I can go invis in the bush against Jax and Urgot, and they can't kill me. So
+> would have just E-flashed on me right there and I would have died. If that was against Quante, I would have died right there when I walked into tower range like that. All right, let's take the reset. I should have leveled up W then if I was gonna reset, but I guess no, we don't need to reset. The only thing is Jax is top side and I don't have a ward. Need to be careful when the poison's on him like it is now. Because he can E flash me into tower. I can go invis in the bush against Jax and Urgot, and they can't kill me. So
 
 <a id="p-9d189ec51bc90796a298fd31ed8e6204c75abb045322cb0596387e3d771a788e"></a>
 
@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=9_CUTeAOfwU&t=330s
 
 https://www.youtube.com/watch?v=9_CUTeAOfwU&t=360s
 
-> He knows I'm a greedy, greedy boy like that. You know what I should have done, though? It wouldn't have worked if I just placed a shroom there before I went in this the first time. Urgot has no ult right now. Let's cheese him here. Don't know if this is warded. I think it's not warded, right? Yeah, he doesn't know I'm here. He has no ult, so we should win pretty hard even through his ignite.
+> He knows I'm a greedy, greedy boy like that. You know what I should have done, though? It wouldn't have worked if I just placed a shroom there before I went invis the first time. Urgot has no ult right now. Let's cheese him here. Don't know if this is warded. I think it's not warded, right? Yeah, he doesn't know I'm here. He has no ult, so we should win pretty hard even through his ignite.
 
 <a id="p-c5484b2138c92c3055e570504f286e5fa25b2a08343f292d6723a31fc74dc242"></a>
 
@@ -164,7 +164,7 @@ https://www.youtube.com/watch?v=9_CUTeAOfwU&t=510s
 
 https://www.youtube.com/watch?v=9_CUTeAOfwU&t=540s
 
-> this out. He's recalling. I don't really want to recall because I have nothing to buy. But at the same time, like, it's a good time to recall and get my potions back. I can get the plate and then leave. The Fury is here.
+> this out. He's recalling. I don't really want to recall because I have nothing to buy. But at the same time, like, it's a good time to recall and get my potions back. I can get the plate and then leave. Naafiri is here.
 
 <a id="p-4ee86bcd2336388c3fb64619333962a6dfbfb38bd1ee33d0f0659fd3e199b3bf"></a>
 
@@ -188,7 +188,7 @@ https://www.youtube.com/watch?v=9_CUTeAOfwU&t=600s
 
 https://www.youtube.com/watch?v=9_CUTeAOfwU&t=630s
 
-> has it yet. Does he have Cosmic? He has Cosmic. Okay, then he does have flash. Just don't get flash flipped under tower, Rammy. Jax is bot. I could counter gank with the TP here. They don't need me. Jax is dead. Just don't get flash flipped under tower. We know the minions are dead.
+> has it yet. Does he have Cosmic? He has Cosmic. Okay, then he does have flash. Just don't get flash flipped under tower, Ramy. Jax is bot. I could counter gank with the TP here. They don't need me. Jax is dead. Just don't get flash flipped under tower. We know the minions are dead.
 
 <a id="p-5e7eaf08e71d5b175fa35ba5b073c5ed5d90bf3600a99658f40e8a6fdb0e3329"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=9_CUTeAOfwU&t=990s
 
 https://www.youtube.com/watch?v=9_CUTeAOfwU&t=1020s
 
-> Jhin doesn't want to be on side lane, and Veigar doesn't want to be on side lane. Jax is gonna be there. Fury is probably dead. Yeah. Oh, nice, she lived, last second. Morgana was here, and Jax. I saw you guys. I was watching, don't worry. I wasn't just watching top lane. I saw you on my map on the shroom here that you cleared.
+> Jhin doesn't want to be on side lane, and Veigar doesn't want to be on side lane. Jax is gonna be there. Naafiri is probably dead. Yeah. Oh, nice, she lived, last second. Morgana was here, and Jax. I saw you guys. I was watching, don't worry. I wasn't just watching top lane. I saw you on my map on the shroom here that you cleared.
 
 <a id="p-3905ef6aa3948db25002df70cac6a7d4fa9f3ed52cc34737e7ffb498695efc85"></a>
 

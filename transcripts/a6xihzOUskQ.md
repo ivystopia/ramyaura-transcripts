@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=a6xihzOUskQ&t=0s
 
 https://www.youtube.com/watch?v=a6xihzOUskQ&t=30s
 
-> I'm just gonna wait. This is my new strat against Olaf. Just wait for the minions to be low and then I can never get zoned from the wave if he doesn't know where I am. And I always get two minions at least, but the main thing is to get the XP. It does mean he gets pushed though. Near Cambridge? You're near Highbridge then. Highbridge, you weren't near Cambridge, were
+> I'm just gonna wait. This is my new strat against Olaf. Just wait for the minions to be low and then I can never get zoned from the wave if he doesn't know where I am. And I always get two minions at least, but the main thing is to get the XP. It does mean he gets pushed though. Near Cambridge? You're near Hybradge then. Hybradge, you weren't near Cambridge, were
 
 <a id="p-422e75e815de70008dd2197893fdf7d1736ebfab56be14a665bdd2ce7dd77a35"></a>
 
@@ -468,7 +468,7 @@ https://www.youtube.com/watch?v=a6xihzOUskQ&t=1656s
 
 https://www.youtube.com/watch?v=a6xihzOUskQ&t=1716s
 
-> All right, GGs. That was a fun game. Must have missed click. Looks like I ended up on i5 stream. Yeah. Welcome to non-toxic Timo main stream. That was fun. Thank you for the suggestion. He's not even here. He didn't even witness it. He gave me a suggestion and then
+> All right, GGs. That was a fun game. Must have missed click. Looks like I ended up on i5 stream. Yeah. Welcome to non-toxic Teemo main stream. That was fun. Thank you for the suggestion. He's not even here. He didn't even witness it. He gave me a suggestion and then
 
 <a id="p-b26cdded27837eb05a773cc5018a2d2bf7a466f827debede86de470cb180d534"></a>
 

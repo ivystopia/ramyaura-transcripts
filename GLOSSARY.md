@@ -49,7 +49,9 @@ His dedicated guide explains the intended sequence: secure the approach, hide ne
 
 ## Passive / invis
 
-In these Teemo passages, preparing or getting his passive means setting up the champion’s invisibility and the attack-speed advantage when he comes out of it. “Invis” is shorthand for invisible. Hiding can support an ambush, a renewed trade or a way to wait out pressure; it is not a claim that Teemo is safe from every enemy ability.
+When Ramy says **“go invis”**, he means turning invisible with Teemo’s passive. **“Stay invis”** means remaining hidden and waiting before attacking. He can use the attack speed he gets when he reveals himself to start another trade. Hiding can also buy time while he waits for an opponent to leave.
+
+Ramy explains why he stood still near Yorick’s tower and why his opponent could see him. [Trying to go invis against Yorick](transcripts/25PYisLooAA.md#p-d4bc5c426463a098574decee54c914d6c8042f407d223eee1230eb016e0256d1) · Uploaded 2026-12-07 · https://www.youtube.com/watch?v=25PYisLooAA&t=109s
 
 Ramy explicitly prepares his passive for extra attack speed before a possible trade against Darius. [Preparing the next trade, 00:30](transcripts/YAZEYclWYqc.md#p-8313fc603947f5e13201373f2430a1723592b53226c943f0befda3a7d16d3219) · Uploaded 2026-08-22 · https://www.youtube.com/watch?v=YAZEYclWYqc&t=30s. The [level one cheese](#level-one-cheese) uses the same idea for early XP pressure. Exact activation timings and reveal interactions require checking the applicable patch.
 
@@ -201,7 +203,9 @@ The Tristana example is a trade-off, not a command to synchronise every recall: 
 
 ## Team timing / syncing pressure / overstay
 
-Before taking one more wave or camp, consider what allies and opponents can do while you are occupied. **Syncing pressure** is editorial shorthand here for being able to act in compatible windows with teammates. It is a concept label for these examples, not a claim that Ramy says that exact phrase. Staying longer can cost the next setup or leave allies fighting without you; it can also be a deliberate trade-off for an item.
+Ramy calls it **greeding** when he risks staying for a little more, often one extra wave, plate or camp. An **overstay** can cost him a safe recall or leave his teammates fighting without him. Sometimes he accepts that risk to finish an item. **Syncing pressure** is our shorthand for timing a push so teammates can act at the same time.
+
+Unsure whether his opponent has Flash, Ramy questions his decision to stay for one more wave. [Greeding for one extra wave](transcripts/5BRTb63-C6s.md#p-1535eb4483f70e6672615e944fb1fdd6a88fe00a6735f33eaf02ee8057d3a97e) · Uploaded 2026-11-19 · https://www.youtube.com/watch?v=5BRTb63-C6s&t=614s
 
 Ramy sees that his team wants to fight and that taking red buff would separate him from that play. He also considers which team has a large wave to answer. [The cost of another camp, 24:54](transcripts/_aAZMW255RU.md#p-4a3f1326131d8f13201437beae52c6c0ce9e0e572f1b4bcf1d3d527dbce6f9ac) · Uploaded 2026-09-14 · https://www.youtube.com/watch?v=_aAZMW255RU&t=1495s. His decision to skip Krugs before drake makes the same timing cost explicit. [Returning for the next objective, 15:30](transcripts/g2SSwQrSJgM.md#p-d24421343fb208e8ae067f35f4c9ffe012d63762e0aa8bbfb424cecb694ddf1e) · Uploaded 2026-08-20 · https://www.youtube.com/watch?v=g2SSwQrSJgM&t=930s.
 

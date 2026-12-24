@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=330s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=360s
 
-> Yeah, it does. Nice. Bulk Deadmans would be better. Hey, low key, wait, actually you're right, because Deadmans is OP into them because they're 480. But anyway, we're winning, so I think if we're winning this build's better. Well, I'm winning. My jungle and
+> Yeah, it does. Nice. Bork, Dead Man's would be better. Hey, low key, wait, actually you're right, because Dead Man's is OP into them because they're 480. But anyway, we're winning, so I think if we're winning this build's better. Well, I'm winning. My jungle and
 
 <a id="p-c5f8cc41b46b0ff0c95bfecd0ab9e0ad3e0a7140bd5b3b15e3f9cb7d57d69cff"></a>
 
@@ -220,7 +220,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=720s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=750s
 
-> I'm hoping I'm strong enough to just face tank Olaf, but I'm not actually sure. But anyway, I got tower. If he's walking up, someone's here, because he knows he can't 1v1 me. Justana maybe? No, justana's bot. I don't know who's top then.
+> I'm hoping I'm strong enough to just face tank Olaf, but I'm not actually sure. But anyway, I got tower. If he's walking up, someone's here, because he knows he can't 1v1 me. Tristana maybe? No, Tristana's bot. I don't know who's top then.
 
 <a id="p-84a70ecc48cc6d8130e8b6825e1511f4e00814324bba106d7cca2508579650e3"></a>
 
@@ -228,7 +228,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=750s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=780s
 
-> I don't know if you can get that Herald, Chogath. Oh, he does get it. Okay. He's dead though, but he got the Herald at least. Flash abuse
+> I don't know if you can get that Herald, Cho'Gath. Oh, he does get it. Okay. He's dead though, but he got the Herald at least. Flash abuse
 
 <a id="p-50ad08e7e96573e41b1e2ac4c1619563ab5c075daa091dfadf9232dcf189e5fb"></a>
 
@@ -236,7 +236,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=780s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=810s
 
-> her. It's the Anivia, yeah, yeah. She's struggling to hit me with the Qs. The only way she got me there is because she flashed. And she didn't even hit the Q. I'm dodging it every time, but I shouldn't have tried to save Chogath because I ended up dying for it.
+> her. It's the Anivia, yeah, yeah. She's struggling to hit me with the Qs. The only way she got me there is because she flashed. And she didn't even hit the Q. I'm dodging it every time, but I shouldn't have tried to save Cho'Gath because I ended up dying for it.
 
 <a id="p-24c638e8f86bc7534f31c4b2365457f6f1cd5dcf1d7030deb4db5ad785dfe42c"></a>
 
@@ -260,7 +260,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=870s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=900s
 
-> I think. Yeah, he just flashed. I slowed them. Get out. Nice. Run. Just flashed as well. Vi's here. No, I can't. I don't have mana to blind him. I'm sorry. It's fine. Chogath made it out and I made it out. And
+> I think. Yeah, he just flashed. I slowed them. Get out. Nice. Run. Just flashed as well. Vi's here. No, I can't. I don't have mana to blind him. I'm sorry. It's fine. Cho'Gath made it out and I made it out. And
 
 <a id="p-7ca55cdbb5624060fae763c5909e34b9310c0feb24b088835e731f1f14335f93"></a>
 
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=990s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=1020s
 
-> Nice Q. Run! All right, we go. Maybe I do go Zhonya now, now that we're strong again, because they're gonna focus me, right? Ah, no, I'm going Liandry. I'll get Zhonya next item. It won't be long. Next recall we'll have it. We'll have the seekers. Don't know how that guy died, but anyway, I'm going bot here. Get bot tower. These guys should be able to handle themselves mid with Baron
+> Nice Q. Run! All right, we go. Maybe I do go Zhonya now, now that we're strong again, because they're gonna focus me, right? Ah, no, I'm going Liandry. I'll get Zhonya next item. It won't be long. Next recall we'll have it. We'll have the Seeker's. Don't know how that guy died, but anyway, I'm going bot here. Get bot tower. These guys should be able to handle themselves mid with Baron
 
 <a id="p-2227c16d88159bc70c2fdcb669e9aaf54b3f3885f50a1886426f64e74f00a14f"></a>
 
@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=1050s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=1080s
 
-> few too many tower shots there, but thank you Bard for coming here. I think I might have had him on my own anyway, but I needed Bard. Got my seekers now on the next recall here. I think we just leave that guy and recall. I don't know. I can base and TP, I guess. Just watch out. I don't know if I'm gonna TP, to be fair. Um,
+> few too many tower shots there, but thank you Bard for coming here. I think I might have had him on my own anyway, but I needed Bard. Got my Seeker's now on the next recall here. I think we just leave that guy and recall. I don't know. I can base and TP, I guess. Just watch out. I don't know if I'm gonna TP, to be fair. Um,
 
 <a id="p-e432a3592c9bb04029861e817624b45a420889d591b9e4bec5e93efb9383ffaf"></a>
 
@@ -340,7 +340,7 @@ https://www.youtube.com/watch?v=841YjDEd13o&t=1170s
 
 https://www.youtube.com/watch?v=841YjDEd13o&t=1200s
 
-> die to Olaf? Someone help him. I'll get the tower quickly, in hip, I mean. I'm going this way. I'm going this way. Let's kill Olaf. I can hit the blast cone here. Don't die, don't die. Okay. Xayah can smite this. Xayah can smite it. We might have to turn though.
+> die to Olaf? Someone help him. I'll get the tower quickly, inhib, I mean. I'm going this way. I'm going this way. Let's kill Olaf. I can hit the blast cone here. Don't die, don't die. Okay. Xayah can smite this. Xayah can smite it. We might have to turn though.
 
 <a id="p-d09f7bc6ec8b0654ab96a54701b3ba37214347f86b2305ac199f602e3f9e31d3"></a>
 

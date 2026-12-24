@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=cgg5XDj4H5k&t=420s
 
 https://www.youtube.com/watch?v=cgg5XDj4H5k&t=450s
 
-> Ha. I dodged the W somehow, because she E'd, I think. I think Sona could dive this. I'm gonna push anyway because she's gonna struggle to farm all that health. She does have TP though.
+> Ha. I dodged the W somehow, because she E'd, I think. I think Skarner could dive this. I'm gonna push anyway because she's gonna struggle to farm all that health. She does have TP though.
 
 <a id="p-c84ee7a5af0b22d88de5d252ac7c2d28381d5a522c45bbc10f1d29bc1d0ed401"></a>
 
@@ -348,4 +348,4 @@ https://www.youtube.com/watch?v=cgg5XDj4H5k&t=1200s
 
 https://www.youtube.com/watch?v=cgg5XDj4H5k&t=1230s
 
-> That was a quick one. Ah, good. Well played, Skarner. Well played, Jone. I thought it was double OP.
+> That was a quick one. Ah, good. Well played, Skarner. Well played, Yone. I thought it was double OP.

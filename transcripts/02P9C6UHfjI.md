@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=02P9C6UHfjI&t=0s
 
-> No, fuck, I needed to play Talon. Wait, I need to message RemyAura then. Damn, that looks a bit... It looks quite high level, maybe Keev. Yo, Alois, what's up, bro? Wanna go now? Yeah, we can do. Yo. Yo, what's up, bro? All right, let me make sure my homies can hear you too. How you doing? I'm good, good, good. How are you? I'm good, thank you for making the time. They banned my Talon, so now we're here. That's what happened. I'm already champs, like, by the way,
+> No, fuck, I needed to play Talon. Wait, I need to message RamyAura then. Damn, that looks a bit... It looks quite high level, maybe Keev. Yo, Alois, what's up, bro? Wanna go now? Yeah, we can do. Yo. Yo, what's up, bro? All right, let me make sure my homies can hear you too. How you doing? I'm good, good, good. How are you? I'm good, thank you for making the time. They banned my Talon, so now we're here. That's what happened. I'm already champs, like, by the way,
 
 <a id="p-cb12d2dc3ba2661c8893a3a196963bf5bcd3388c5a434f5fdbd9fb5fc4ee7851"></a>
 

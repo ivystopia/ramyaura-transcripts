@@ -252,7 +252,7 @@ https://www.youtube.com/watch?v=4S8OfAPXReo&t=1020s
 
 https://www.youtube.com/watch?v=4S8OfAPXReo&t=1050s
 
-> Wait, this guy went Bloodletters? How's building it? It's too late now. I have to build it because I already bought the components for it.
+> Wait, this guy went Bloodletter's? How's building it? It's too late now. I have to build it because I already bought the components for it.
 
 <a id="p-917a5bfbd548fc88caec17207f7e7e517bce5d78b1c5d3127df604331a03edf8"></a>
 
@@ -276,7 +276,7 @@ https://www.youtube.com/watch?v=4S8OfAPXReo&t=1110s
 
 https://www.youtube.com/watch?v=4S8OfAPXReo&t=1140s
 
-> All right, I've got Bloodletters now. Let's go buy it. Recall, man.
+> All right, I've got Bloodletter's now. Let's go buy it. Recall, man.
 
 <a id="p-897eec5f550a86b0fc443916dba6eaa08fe0fd35376ba84546f680e0f7229547"></a>
 
@@ -436,4 +436,4 @@ https://www.youtube.com/watch?v=4S8OfAPXReo&t=2073s
 
 https://www.youtube.com/watch?v=4S8OfAPXReo&t=2103s
 
-> Bro, this Kaenic Rookern was the best purchase I've ever done in my life. Like, they could not do any damage to me, the Syndra and the Vlad and the Lux. I just went Kaenic Rookern and Banshees, I was unkillable. I don't usually do it, but I was like, you know, these two top guys are useless, right? Especially Wukong. So I was like, all their damage is AP. Might as well just go this. Just take no damage.
+> Bro, this Kaenic Rookern was the best purchase I've ever done in my life. Like, they could not do any damage to me, the Syndra and the Vlad and the Lux. I just went Kaenic Rookern and Banshee's, I was unkillable. I don't usually do it, but I was like, you know, these two top guys are useless, right? Especially Wukong. So I was like, all their damage is AP. Might as well just go this. Just take no damage.

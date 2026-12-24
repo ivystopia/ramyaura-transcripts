@@ -20,7 +20,7 @@ Machine transcript with audited terminology corrections. Times are approximate p
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=0s
 
-> All right, Darius has Stormraiders and Ghost Flash, so I'm not too scared of him in the early game. I mean, he will still beat me level three, but.
+> All right, Darius has Stormraider's and Ghost Flash, so I'm not too scared of him in the early game. I mean, he will still beat me level three, but.
 
 <a id="p-5c11c017a9d67c3af1dcbbfad2821e9e4854665749aa222a7ddcdc28d0bc01d3"></a>
 
@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=30s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=60s
 
-> We're getting some good poke on him. Okay, my bad. I'm missing minions for no reason. Ward quickly for Belveth.
+> We're getting some good poke on him. Okay, my bad. I'm missing minions for no reason. Ward quickly for Bel'Veth.
 
 <a id="p-81a7f892f35dd12ea9074394e5c6555d0aa149ed3ea9e83a20f8f5822767fe62"></a>
 
@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=420s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=450s
 
-> don't see her bot lane. I'm not gonna chase too far because I don't know if Belveth's, like, here, and I've got a perfect freeze. I don't need to chase him. If he recalls on this, he's gonna lose a lot. It's gonna be worth as much as the kill, basically. Yeah, it looks like he's recalling.
+> don't see her bot lane. I'm not gonna chase too far because I don't know if Bel'Veth's, like, here, and I've got a perfect freeze. I don't need to chase him. If he recalls on this, he's gonna lose a lot. It's gonna be worth as much as the kill, basically. Yeah, it looks like he's recalling.
 
 <a id="p-c8a3a96237046db5839499ceddd3840043474e4db98d3b4e8c949a4c19f9f12e"></a>
 
@@ -156,7 +156,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=480s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=510s
 
-> I got him, but I might die. Heal, absorb life. Okay, nice. He actually did have flash. And ghost. Okay, I can't push if Belveth just did grubs. Well, I can wait a bit and then hopefully should have gone by now and I can push now. All right, I'm close to my item.
+> I got him, but I might die. Heal, absorb life. Okay, nice. He actually did have flash. And ghost. Okay, I can't push if Bel'Veth just did grubs. Well, I can wait a bit and then hopefully should have gone by now and I can push now. All right, I'm close to my item.
 
 <a id="p-4a424fddc87454f107bfb743e2992bab19e7c23f0c21bc4cca1d351e4be655f1"></a>
 
@@ -244,7 +244,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=809s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=839s
 
-> he realized if he doesn't get phase rush on me, he's gonna die. So he probably just flashed to try and get phase rush. Can't hit the tower because Belveth is here and being pink. Yep, she was here. I could go tabis. They look quite strong here. They have Darius, Belveth, and Zeri.
+> he realized if he doesn't get phase rush on me, he's gonna die. So he probably just flashed to try and get phase rush. Can't hit the tower because Bel'Veth is here and being pink. Yep, she was here. I could go tabis. They look quite strong here. They have Darius, Bel'Veth, and Zeri.
 
 <a id="p-68344d10b9a2875a2d2ed9c87b6bd25174211381cfc15ff8152f582526baaea0"></a>
 
@@ -268,7 +268,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=899s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=929s
 
-> Anyway, he recalled. I have to be careful. Kid ghost and run at me, and also I don't know if Belveth is actually going for drake or if she's just coming for me.
+> Anyway, he recalled. I have to be careful. Kid ghost and run at me, and also I don't know if Bel'Veth is actually going for drake or if she's just coming for me.
 
 <a id="p-a0a926228c9bce49ceaf72957ad4382cc713d6e5e986028823aefe650a6fc9f3"></a>
 
@@ -308,7 +308,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=1049s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=1079s
 
-> To be fair, we are 3 AP. Maybe I should go Bloodletters next item. I think we win this, cause Lulu has no ult. Aurora's there. I don't know if this guy's diveable, cause
+> To be fair, we are 3 AP. Maybe I should go Bloodletter's next item. I think we win this, cause Lulu has no ult. Aurora's there. I don't know if this guy's diveable, cause
 
 <a id="p-264b976f13f9ddb8489862e96eb8e5e781e612d13f9eb2364485839ae968abc4"></a>
 
@@ -348,7 +348,7 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=1198s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=1228s
 
-> At least we got Darius TP and flash out. I'm gonna go Bloodletters now. I think we need to get an extra drake.
+> At least we got Darius TP and flash out. I'm gonna go Bloodletter's now. I think we need to get an extra drake.
 
 <a id="p-336383c71765f03d6d8fddf2c2333974070560133e1f15031fbdf24d20c5e87a"></a>
 
@@ -532,4 +532,4 @@ https://www.youtube.com/watch?v=hTY31z2zQbM&t=1888s
 
 https://www.youtube.com/watch?v=hTY31z2zQbM&t=1918s
 
-> Is Void Staff better than Bloodletters? Usually Bloodletters is better because usually you have someone else's AP on your team, so, and Teemo applies Bloodletters really easily because of his poison. But Void Staff is still good as well.
+> Is Void Staff better than Bloodletter's? Usually Bloodletter's is better because usually you have someone else's AP on your team, so, and Teemo applies Bloodletter's really easily because of his poison. But Void Staff is still good as well.

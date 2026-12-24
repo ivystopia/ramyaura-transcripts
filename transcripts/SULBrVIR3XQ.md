@@ -436,7 +436,7 @@ https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1530s
 
 https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1560s
 
-> We recalling? Okay. Bro, where is Bloodletters? Why is it not on there? I could have picked up the red, but I wanted to be here, like, instantly, because it looked like they might be about to fight.
+> We recalling? Okay. Bro, where is Bloodletter's? Why is it not on there? I could have picked up the red, but I wanted to be here, like, instantly, because it looked like they might be about to fight.
 
 <a id="p-3bb751c05780aa5c1300aaceb6a2e67739c0ecc2f8a3c22ce604f2ea05ddb2f9"></a>
 
@@ -460,7 +460,7 @@ https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1620s
 
 https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1650s
 
-> shroom kills. Because he asked me to go Statikk Shiv earlier, I said I'll go Malignance instead. I don't know if Bloodletters is even that good. Like, I saw this, and we have a Cassio. They might build more MR, but they might not because we have 380. Maybe I should have gone the TyG's Shadowflame, but not without Sorc Shoes, I don't think. All right, let's shroom up around Baron.
+> shroom kills. Because he asked me to go Statikk Shiv earlier, I said I'll go Malignance instead. I don't know if Bloodletter's is even that good. Like, I saw this, and we have a Cassio. They might build more MR, but they might not because we have 380. Maybe I should have gone the TyG's Shadowflame, but not without Sorc Shoes, I don't think. All right, let's shroom up around Baron.
 
 <a id="p-282393269b0230f3933912c14d5dc30dd738034841cf0c82eed980c3f1465dd3"></a>
 
@@ -524,7 +524,7 @@ https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1854s
 
 https://www.youtube.com/watch?v=SULBrVIR3XQ&t=1884s
 
-> Um, why an extra Haunting guys? I was going this Bloodletters. I don't know if it was the right buy, though. Didn't really have too much MR. I mean, I guess actually they did. This guy had more. So yes, it was the correct buy. Because I don't know what else I would have built, realistically. Maybe Zhonya. Zhonya could have been good, because
+> Um, why an extra Haunting Guise? I was going this Bloodletter's. I don't know if it was the right buy, though. Didn't really have too much MR. I mean, I guess actually they did. This guy had more. So yes, it was the correct buy. Because I don't know what else I would have built, realistically. Maybe Zhonya. Zhonya could have been good, because
 
 <a id="p-22efef201896aeff0f74f21753a77a3a2d404463a9a197709edaed01d0331e13"></a>
 
