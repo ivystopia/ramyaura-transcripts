@@ -128,8 +128,8 @@
       "bytes": 724
     },
     "site/page.html": {
-      "sha256": "abd2caebe3cc3b1ae803ed797dfa6a8a868c40f3fded01bc78932c16ac92fccd",
-      "bytes": 3812
+      "sha256": "624b95772ef8833cd73b2cc3b5f2087516e80bdd0b407cae0aa4135e78fd8508",
+      "bytes": 3952
     },
     "site/portraits.json": {
       "sha256": "8e198268cc923e23d4dc89f9488ef4cbdb3ea7a72f7e3f9fc4e9afbccbc5da29",
@@ -152,12 +152,12 @@
       "bytes": 1953
     },
     "site/study.html": {
-      "sha256": "9d0bb3184cdf6356f6f0e97a64dad8884949cb1d656ae236f4181fd58e1409b3",
-      "bytes": 322
+      "sha256": "931b8a0c8f34b347d2c44f65afffbe293baeb3f0adbf657b1be34df8f5797fef",
+      "bytes": 364
     },
     "site/style.css": {
-      "sha256": "7c7ae064d00bf0e7633d20e48e72fdb69f003d1a61e68d1ceb5472a24a5118c2",
-      "bytes": 22056
+      "sha256": "15d24b724871f0e58ab94a4d9ed6be6ca9e75dec643766aa74b80fb2c0bdcde0",
+      "bytes": 22484
     },
     "site/transcript.html": {
       "sha256": "a02d3bc270a72af59d04169b65eed3646f461c37313e8403154b9f57d864abd6",
@@ -172,8 +172,8 @@
       "bytes": 1631
     },
     "tests/test_reader.py": {
-      "sha256": "b504c50fd86caa71c32888b424715968520fd61f7cf62be2c5a7d377bfc95808",
-      "bytes": 5927
+      "sha256": "bceafe63357864b003557416232bf6c2d27f2d6eafa4c6e02e8eac2193436ce2",
+      "bytes": 6428
     },
     "transcripts/-CEzvqIZLbs.md": {
       "sha256": "37196f15370d0db44422d544204d235c9d8ec943f26312164f20e2f9224afcda",

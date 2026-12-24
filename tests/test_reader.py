@@ -86,6 +86,14 @@ class ReaderTests(unittest.TestCase):
             self.assertEqual(self.passages[key]['id'], video)
         self.assertIn('does not establish that the interaction works on the current patch', glossary)
 
+    def test_fan_status_is_visible_on_every_entry_page(self):
+        for page in [self.site / 'index.html', self.site / 'glossary.html', *self.site.glob('transcripts/*.html')]:
+            with self.subTest(page=page.name):
+                html = page.read_text()
+                self.assertIn('Unofficial RamyAura Archive</title>', html)
+                masthead = html.split('<header class="mast">', 1)[1].split('</header>', 1)[0]
+                self.assertIn('Unofficial fan project', masthead)
+
     def test_page_controls_have_unique_ids_and_no_study_navigation(self):
         for filename in ('index.html', 'glossary.html', 'transcripts/-QCM7ZLOu1Q.html'):
             page = (self.site / filename).read_text()

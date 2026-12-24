@@ -40,7 +40,8 @@ mark { color: inherit; background: #f8e395; border-radius: 2px; }
 .mast-inner { min-height: 4.6rem; gap: clamp(2rem, 5vw, 5rem); }
 .mast a { color: var(--muted); text-decoration: none; gap: .5rem; }
 .mast a:hover, .mast nav a[aria-current] { color: var(--forest); }
-.mast .brand { font: bold 1.62rem/1 var(--serif); letter-spacing: -.045em; color: var(--ink); }
+.mast .brand { font: bold 1.45rem/1.1 var(--serif); letter-spacing: -.045em; color: var(--ink); }
+.brand small { display: block; font: 700 .7rem/1.4 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--forest); }
 .mast nav { align-self: stretch; gap: 2rem; font-size: .96rem; font-weight: 600; }
 .mast nav a { position: relative; height: 100%; }
 .mast nav a[aria-current]::after { content: ""; position: absolute; inset: auto 0 -1px; height: 3px; background: var(--forest); }
@@ -230,9 +231,10 @@ mark.active { color: white; background: var(--forest); box-shadow: 0 0 0 2px var
   .glossary { grid-template-columns: 13rem minmax(0,1fr); }
 }
 @media (max-width: 800px) {
-  .mast-inner { min-height: 4.2rem; }
+  .mast-inner { min-height: 4.2rem; gap: 1.25rem; }
+  .channel span, .channel svg:last-child { display: none; }
   .mast nav { gap: 1.2rem; }
-  .mast .brand { font-size: 1.4rem; gap: .32rem; }
+  .mast .brand { font-size: 1.25rem; gap: .32rem; }
   .brand img { width: 2.15rem; height: auto; }
   .intro { min-height: 10.8rem; }
   .intro h1 { font-size: min(5.8vw, 2.55rem); }
@@ -263,9 +265,9 @@ mark.active { color: white; background: var(--forest); box-shadow: 0 0 0 2px var
 @media (max-width: 620px) {
   .wrap { width: calc(100% - 2.2rem); }
   .mast-inner { gap: .8rem; min-height: 3.85rem; justify-content: space-between; }
-  .mast .brand { font-size: 1.3rem; }
+  .mast .brand { font-size: 1.18rem; }
   .mast nav { gap: 1rem; font-size: .88rem; }
-  .mast nav svg, .channel span, .channel svg:last-child { display: none; }
+  .mast nav svg { display: none; }
   .mast .channel { margin: 0; }
   .intro { min-height: 10rem; }
   kbd { display: none; }
@@ -322,9 +324,15 @@ mark.active { color: white; background: var(--forest); box-shadow: 0 0 0 2px var
   .definitions p { font-size: 1rem; }
   footer .wrap > span { gap: .75rem; flex-wrap: wrap; }
 }
+@media (max-width: 480px) {
+  .mast-inner { display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem; padding-top: .65rem; }
+  .mast .channel { grid-area: 1 / 2; padding: .5rem; }
+  .mast nav { grid-column: 1 / -1; gap: 1.5rem; }
+  .mast nav a { min-height: 2.6rem; }
+  .mast nav svg { display: block; }
+}
 @media (max-width: 374px) {
-  .mast .channel, .stats li + li::before, #filters .picker svg:first-child { display: none; }
-  .mast nav { gap: .7rem; font-size: .81rem; }
+  .stats li + li::before, #filters .picker svg:first-child { display: none; }
   .intro h1 { font-size: 1.85rem; }
   .intro::before { bottom: 3.15rem; }
   .stats { font-size: .78rem; }
