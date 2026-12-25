@@ -370,6 +370,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Riven
 
+- 2026-12-24 · **Top** · [THIS IS MY FAVOURITE MATCHUP!!](transcripts/ujlub06hWcM.md#p-647c7d3c7c66d8ec7c6ebf6919af3f9f0063230b308ce91e75738d3a07616d29) · video 00:00–25:43.
 - 2026-11-26 · **Top** · [Rank 1 Bard Couldn't Believe What I Did to This Riven](transcripts/gb5MEMDr72Y.md#p-b933fc12b6eb025086f19c669230659e29408038f00feeb4f6c1e2c71c99aab6) · video 00:00–28:32.
 - 2026-05-25 · [THIS IS MY FAVOURITE TEEMO MATCHUP!](transcripts/P8o3NuQj208.md#p-6405ab9a90730ed9771ea26860db14a059117dc878c868bd5f552e570e540df9) · video 00:00–25:51.
 - 2026-01-24 · [HOW A CHALLENGER TEEMO CONSISTENTLY BEATS RIVEN](transcripts/ykUqr-0jMRo.md#p-45d6c6e5215e5ede097dd7a91b0de8d4f29b11a7d46f260de98011ef3711d877) · video 00:00–18:25.
