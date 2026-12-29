@@ -2,24 +2,24 @@
   "schema_version": 2,
   "publication_created_at": "2026-09-17T16:10:50.729606+00:00",
   "counts": {
-    "videos": 205,
-    "passage_records": 8315,
-    "nonempty_spoken_passages": 8314,
-    "videos_with_spoken_text": 204,
-    "audio_hours": 94.23701678,
+    "videos": 206,
+    "passage_records": 8316,
+    "nonempty_spoken_passages": 8315,
+    "videos_with_spoken_text": 205,
+    "audio_hours": 94.62313928,
     "terminology_corrections": 2740,
     "corrected_passages": 1647,
-    "known_unresolved_terminology_candidates": 3,
+    "known_unresolved_terminology_candidates": 4,
     "visual_caption_groups": 190,
     "assistant_visual_checks": 6,
-    "matchup_encounters": 214,
+    "matchup_encounters": 215,
     "opponents": 71
   },
   "upload_date_range": [
     "2025-06-17",
-    "2026-12-24"
+    "2026-12-28"
   ],
-  "source_snapshot": "Regular uploads checked 2026-12-25; automated daily additions, excluding livestreams and Shorts.",
+  "source_snapshot": "Regular uploads checked 2026-12-29; automated daily additions, excluding livestreams and Shorts.",
   "text_preservation": "Original machine wording is preserved in text_original. Validation replays the correction spans to reproduce text and checks each readable Markdown passage against it.",
   "publication_transform": "Allowlisted public metadata; local paths, API request identifiers, private review correspondence, personal reviewer identity, and media excluded. Source hashes and public evidence URLs retained.",
   "files": {
@@ -48,15 +48,15 @@
       "bytes": 32068
     },
     "MATCHUPS.md": {
-      "sha256": "41333c6c4d47a53fa9da6bc6aced0acd44d8285bafccb211a90cea44381d29b4",
-      "bytes": 45910
+      "sha256": "18c463cc6c12db5c3c7fc5e6f4ae7563ac597e9e0aaf0147892815d2be437d40",
+      "bytes": 46111
     },
     "NOTICE.md": {
       "sha256": "96177add2b69cf086130ffc21f009a988d0a044e2b0faaf3ed1b1ada5e70f672",
       "bytes": 1409
     },
     "README.md": {
-      "sha256": "bcdccc2d64f4052b93ef852689791a93f8b20976a1137e3458d9a9f4ce81faf4",
+      "sha256": "5f650cb88e96f465a24e38f761ad0ecd23cade55722bb5056fe93f46f44a9e14",
       "bytes": 7588
     },
     "SCHEMA.md": {
@@ -64,8 +64,8 @@
       "bytes": 10167
     },
     "TRANSCRIPTS.md": {
-      "sha256": "69d834c6cf5d4f3df96efc9e4ec6deb6dc02a767e1bad26c78bf3cbea2137eca",
-      "bytes": 22117
+      "sha256": "ff4f993818c1876730ccdebccd0565694d18ac3ca68e510859b05b9333e2e7fd",
+      "bytes": 22232
     },
     "data/concept-annotations.jsonl": {
       "sha256": "dccae08b0ca770eec59d4a38af69e1e03115b07407152c7aefa333dbda76ff0d",
@@ -76,12 +76,12 @@
       "bytes": 8701
     },
     "data/corpus.jsonl": {
-      "sha256": "ef765846a477683e1dd6a9c5902b67c3558948ffd50937db139b2f2127d63698",
-      "bytes": 18354913
+      "sha256": "dffff122aa8b9472a756ff328f4bb31ed1f0fc378a2533ae5542fce50270c267",
+      "bytes": 18371019
     },
     "data/sources.jsonl": {
-      "sha256": "063b5d05dceaff6177cf502baa8e46e9e0cb6133c4bafee7985615d239c34a40",
-      "bytes": 358346
+      "sha256": "62c1dfbf4cdd410a716a0c2c551d1921a4232bc4469d7f6f2d77cdc8438e2ee2",
+      "bytes": 360169
     },
     "data/visual-caption-checks.jsonl": {
       "sha256": "bcfc86a95b04ea729dba5fba78475c77ff89c312b296e968c932117a1a5d92a6",
@@ -274,6 +274,10 @@
     "transcripts/5BRTb63-C6s.md": {
       "sha256": "fe89afc5df6662c4f2da04e6f61bbde9f3ceec1a0310cebebdeb716397516176",
       "bytes": 21159
+    },
+    "transcripts/5D3pWCpnYY0.md": {
+      "sha256": "84e716ed443f6d1aa7867e820dca37ecaba88e252ae7bf825ac4c6ffdf6bd4e7",
+      "bytes": 8508
     },
     "transcripts/5IBwIAIv8cM.md": {
       "sha256": "82397211e320b948dcb77c13732b3c4487c16dbc500be3eec1e6f50abbe78751",
@@ -1004,7 +1008,7 @@
       "bytes": 18397
     }
   },
-  "publication_updated_at": "2026-12-25T06:03:30.395006+00:00",
+  "publication_updated_at": "2026-12-29T06:06:16.385669+00:00",
   "input_batches": {
     "regular-uploads": {
       "export_manifest_sha256": "5164a2e9017682944c23916b8ea8dae18125189d562fcdd29143bd944cae5dfa",
@@ -1181,6 +1185,10 @@
     "uploads-2026-12-25-95734e69": {
       "export_manifest_sha256": "c6aa300208dab59306a032962c57c38b92c45345042353e9c1d72e1146b45bac",
       "reading_manifest_sha256": "8a411512d16b6107ba7f7ae6bc7b186482b5e61610d592696dc2a5a8a15a1ee7"
+    },
+    "uploads-2026-12-29-470fe61d": {
+      "export_manifest_sha256": "efc2ad09c44ecbf1a016f1f661bef1620a52682eb24951ba613e761bd6dc728d",
+      "reading_manifest_sha256": "321610ed988d74944002d4d4cc950475cfdf91dad3811c7f68f0af3c368bcb16"
     }
   },
   "baseline_input_sha256": {

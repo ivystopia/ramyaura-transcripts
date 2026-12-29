@@ -1,7 +1,8 @@
 # All transcripts
 
-205 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+206 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-28 — [I Faced Off vs One of the Best Jax Players in EUW...](transcripts/5D3pWCpnYY0.md) — Jax (Top).
 - 2026-12-24 — [THIS IS MY FAVOURITE MATCHUP!!](transcripts/ujlub06hWcM.md) — Riven (Top).
 - 2026-12-23 — [MAKING THE AATROX MATCHUP LOOK EASY 😎](transcripts/7FsHGrqstTk.md) — Aatrox (Top).
 - 2026-12-22 — [0 DEATHS VS A HARD COUNTER???](transcripts/gCbhHHeNWF4.md) — Yasuo (Top).

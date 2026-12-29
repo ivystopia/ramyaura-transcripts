@@ -210,6 +210,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Jax
 
+- 2026-12-28 · **Top** · [I Faced Off vs One of the Best Jax Players in EUW...](transcripts/5D3pWCpnYY0.md#p-e2caaa399c5f327bb57c94a4b059a4bae00bbf1d2f1d2dd0290f6659c0ae2b3e) · video 00:00–23:10.
 - 2026-11-27 · **Top** · [Rank 1 Jax Couldn't Handle My Teemo!](transcripts/ZI63dZvZhjU.md#p-f918935d367d231c82ca0bda1b2c4479f04437144a1394aaa6a8972c47399821) · video 00:00–32:16.
 - 2026-09-17 · **Top** · [Rank 1 Garen Stood No Chance vs My Teemo!!](transcripts/zVoOvrr0bh8.md#p-e6b3787c26f76ee23e98650fbfdbe4a0857b98d16bd7fd40b34986a3fcc27379) · video 19:31–47:36.
 - 2026-08-09 · **Top** · [KC Canna meets the Rank 1 Teemo...](transcripts/9j8ZvwND_uQ.md#p-64e31bd1e96834ae827365a7e43ba92f609809f282268178f460a4be0c1046d6) · video 00:00–32:39.
