@@ -581,6 +581,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Zilean
 
+- 2026-12-30 · **Top** · [I HIT LEVEL 6 WHILE HE WAS STILL LEVEL 1 !?!](transcripts/1ytyOBPYzGU.md#p-ac8c1857d04dc923262c0343f7af4b74e21677617d7eeca4644229045fd9edd4) · video 00:00–20:11.
 - 2026-06-29 · **Top** · [HE COULDN'T EVEN TOUCH THE WAVE (LEVEL 1 CHEESE)](transcripts/w1i16ucTPh0.md#p-8bf017fdc99d5e87ddf522e6905d72d2f091c0bf46dd06ab85188695446e00fa) · video 00:00–27:32.
 
 ## Guides and other recordings

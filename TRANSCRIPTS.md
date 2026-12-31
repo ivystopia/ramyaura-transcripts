@@ -1,7 +1,8 @@
 # All transcripts
 
-207 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
+208 regular uploads, newest publication first. Dates are upload dates; recording patches remain unknown. [Browse by matchup](MATCHUPS.md).
 
+- 2026-12-30 — [I HIT LEVEL 6 WHILE HE WAS STILL LEVEL 1 !?!](transcripts/1ytyOBPYzGU.md) — Zilean (Top).
 - 2026-12-29 — [Lane Was OVER At Level 1... (Teemo Level 1 Cheese)](transcripts/2tAMLfw-0_E.md) — Orianna (Top).
 - 2026-12-28 — [I Faced Off vs One of the Best Jax Players in EUW...](transcripts/5D3pWCpnYY0.md) — Jax (Top).
 - 2026-12-24 — [THIS IS MY FAVOURITE MATCHUP!!](transcripts/ujlub06hWcM.md) — Riven (Top).
