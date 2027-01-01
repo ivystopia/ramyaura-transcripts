@@ -1,6 +1,6 @@
 # RamyAura transcripts
 
-Searchable, timestamped transcripts of **208 regular YouTube uploads by RamyAura**, covering **95.36 hours** of Teemo gameplay and discussion. Shared free of charge with RamyAura's permission; his agreement to sharing is conditional on it being free.
+Searchable, timestamped transcripts of **209 regular YouTube uploads by RamyAura**, covering **95.80 hours** of Teemo gameplay and discussion. Shared free of charge with RamyAura's permission; his agreement to sharing is conditional on it being free.
 
 **[Search the transcripts](https://ivystopia.github.io/ramyaura-transcripts/)** · **[Browse by matchup](MATCHUPS.md)** · **[Browse all videos](TRANSCRIPTS.md)** · **[Gameplay glossary](GLOSSARY.md)** · **[Download the complete repository](https://github.com/ivystopia/ramyaura-transcripts/archive/refs/heads/main.zip)**
 
@@ -10,7 +10,7 @@ Original creator: **RamyAura** — https://www.youtube.com/channel/UChk2Zu5h5yJ9
 
 Open the [transcript archive](https://ivystopia.github.io/ramyaura-transcripts/) to read a transcript, share a passage or watch its game on YouTube. You can also choose an opponent in [MATCHUPS.md](MATCHUPS.md), or a video in [TRANSCRIPTS.md](TRANSCRIPTS.md). Each transcript has its original title, publication date, recorded opponent and role where established, and links to the relevant moments on YouTube. For uploads containing multiple games, the matchup index links into the appropriate game.
 
-The collection contains 207 videos with detected speech and one guide presented as on-screen text. The latter has a separately labelled OCR transcript. Livestreams and Shorts are outside this snapshot. Collection last updated on **2026-12-31**, including regular uploads published through **2026-12-30**. New regular uploads are checked daily at 06:00 Europe/London; see [Automation](AUTOMATION.md).
+The collection contains 208 videos with detected speech and one guide presented as on-screen text. The latter has a separately labelled OCR transcript. Livestreams and Shorts are outside this snapshot. Collection last updated on **2027-01-01**, including regular uploads published through **2026-12-31**. New regular uploads are checked daily at 06:00 Europe/London; see [Automation](AUTOMATION.md).
 
 The [searchable glossary](https://ivystopia.github.io/ramyaura-transcripts/glossary.html) explains **19 recurring terms**, including [level one cheese](GLOSSARY.md#level-one-cheese), XP denial, wave control, cheater recalls, trading and sustain, shadowing, priority, team timing and shroom setup. Each entry links to examples of Ramy using the concept. Editorial explanations stay separate from transcript wording, and patch-sensitive interactions such as the Dusk and Dawn trick are explicitly qualified.
 
@@ -20,8 +20,8 @@ To read and search offline, run `python3 scripts/build_pages.py ../ramyaura-read
 
 ## For search and future AI use
 
-- [data/corpus.jsonl](data/corpus.jsonl): 8,318 passage records, including the explicit empty speech record for the visual guide. `text` is the corrected reading; `text_original` preserves the original machine transcript. Records also retain review flags, correction provenance, approximate timestamps and source hashes.
-- [data/sources.jsonl](data/sources.jsonl): 208 video records with public source metadata, upload dates and 217 recorded matchup intervals across 72 opponents. Join it to the corpus using `video_id`.
+- [data/corpus.jsonl](data/corpus.jsonl): 8,319 passage records, including the explicit empty speech record for the visual guide. `text` is the corrected reading; `text_original` preserves the original machine transcript. Records also retain review flags, correction provenance, approximate timestamps and source hashes.
+- [data/sources.jsonl](data/sources.jsonl): 209 video records with public source metadata, upload dates and 218 recorded matchup intervals across 72 opponents. Join it to the corpus using `video_id`.
 - [data/visual-captions.jsonl](data/visual-captions.jsonl): 190 OCR caption groups from the on-screen guide, kept separate from speech.
 - [data/visual-caption-checks.jsonl](data/visual-caption-checks.jsonl): six separately attributed assistant checks of visible wording and markers. These are not human review or verification of game mechanics.
 - [CONCEPTS.md](CONCEPTS.md): curated concept search, aliases, sense distinctions and contextual decision examples. The separate editorial annotations reference existing Ramy passages; they do not change transcript wording or automatically cover new daily uploads.
@@ -32,9 +32,9 @@ The large JSONL file is intended for downloading or cloning; GitHub's preview ma
 
 ## Accuracy and patch context
 
-OpenAI `gpt-transcribe` supplies the initial wording. The archive includes **2,741 traceable terminology corrections across 1,648 passages**, covering champion and player names, items and gameplay phrases such as [go invis](GLOSSARY.md#passive-and-invis) and [cheater recall](GLOSSARY.md#cheater-recall). Each edit preserves the original wording, its position and the reason for the change. Where a reviewer checked a short clip, the correction links to that part of the video.
+OpenAI `gpt-transcribe` supplies the initial wording. The archive includes **2,742 traceable terminology corrections across 1,649 passages**, covering champion and player names, items and gameplay phrases such as [go invis](GLOSSARY.md#passive-and-invis) and [cheater recall](GLOSSARY.md#cheater-recall). Each edit preserves the original wording, its position and the reason for the change. Where a reviewer checked a short clip, the correction links to that part of the video.
 
-Daily additions use spelling rules and cues from the same upload. They carry an automated-review flag. Currently 13 detected terminology questions remain unresolved. Other errors may still be present.
+Daily additions use spelling rules and cues from the same upload. They carry an automated-review flag. Currently 15 detected terminology questions remain unresolved. Other errors may still be present.
 
 **These are machine transcripts, not a fully proofread or creator-approved script.** Speakers have not been reliably separated, so another speaker's dialogue should not automatically be attributed to RamyAura. A small, explicitly scoped human wording check is preserved separately from the surrounding machine text and from editorial gameplay interpretation.
 

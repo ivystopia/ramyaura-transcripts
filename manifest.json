@@ -2,24 +2,24 @@
   "schema_version": 2,
   "publication_created_at": "2026-09-17T16:10:50.729606+00:00",
   "counts": {
-    "videos": 208,
-    "passage_records": 8318,
-    "nonempty_spoken_passages": 8317,
-    "videos_with_spoken_text": 207,
-    "audio_hours": 95.36085095,
-    "terminology_corrections": 2741,
-    "corrected_passages": 1648,
-    "known_unresolved_terminology_candidates": 13,
+    "videos": 209,
+    "passage_records": 8319,
+    "nonempty_spoken_passages": 8318,
+    "videos_with_spoken_text": 208,
+    "audio_hours": 95.80421234,
+    "terminology_corrections": 2742,
+    "corrected_passages": 1649,
+    "known_unresolved_terminology_candidates": 15,
     "visual_caption_groups": 190,
     "assistant_visual_checks": 6,
-    "matchup_encounters": 217,
+    "matchup_encounters": 218,
     "opponents": 72
   },
   "upload_date_range": [
     "2025-06-17",
-    "2026-12-30"
+    "2026-12-31"
   ],
-  "source_snapshot": "Regular uploads checked 2026-12-31; automated daily additions, excluding livestreams and Shorts.",
+  "source_snapshot": "Regular uploads checked 2027-01-01; automated daily additions, excluding livestreams and Shorts.",
   "text_preservation": "Original machine wording is preserved in text_original. Validation replays the correction spans to reproduce text and checks each readable Markdown passage against it.",
   "publication_transform": "Allowlisted public metadata; local paths, API request identifiers, private review correspondence, personal reviewer identity, and media excluded. Source hashes and public evidence URLs retained.",
   "files": {
@@ -48,15 +48,15 @@
       "bytes": 32068
     },
     "MATCHUPS.md": {
-      "sha256": "0d32d5ec4c7bd0fbcf93444bc549b36870ee733abb5c765486b3704f918e60b1",
-      "bytes": 46577
+      "sha256": "2690277c5baec491672329914c546686ed0e0a0fb95fcc711ae521377188434a",
+      "bytes": 46767
     },
     "NOTICE.md": {
       "sha256": "96177add2b69cf086130ffc21f009a988d0a044e2b0faaf3ed1b1ada5e70f672",
       "bytes": 1409
     },
     "README.md": {
-      "sha256": "f2567838c5443dfd8c470b5ed197d22e9061d49e9cb91102c6198ce807130083",
+      "sha256": "5515334ab91320d6560866de78fd9bbd49869bfb9aca53c196758a72be2a6283",
       "bytes": 7589
     },
     "SCHEMA.md": {
@@ -64,8 +64,8 @@
       "bytes": 10167
     },
     "TRANSCRIPTS.md": {
-      "sha256": "71fe804641872df3c479053af1716c5a266a7e22c528be8796b594c22f16f19c",
-      "bytes": 22459
+      "sha256": "2383f1edb6fb5163735eb9a42822880d172fb8bb8e9f70cc18930fd21ea9a300",
+      "bytes": 22566
     },
     "data/concept-annotations.jsonl": {
       "sha256": "dccae08b0ca770eec59d4a38af69e1e03115b07407152c7aefa333dbda76ff0d",
@@ -76,12 +76,12 @@
       "bytes": 8701
     },
     "data/corpus.jsonl": {
-      "sha256": "dd5d7469c13db3a28b3eea94364532b4d8c8c08a376158ea43c5b20b2d3a552a",
-      "bytes": 18431639
+      "sha256": "8c551a522b587b6aaafd0de5ba6ff8c5b984871dc8481bb283c153c3c31d0409",
+      "bytes": 18466235
     },
     "data/sources.jsonl": {
-      "sha256": "10df0ea01c39a3a4e761aa19c693dc245f32186e397558f7f7021f29215746f8",
-      "bytes": 363779
+      "sha256": "6ef28e7a098868068b95a5e58d289fe47bfcc63cb80d0b2c423fd83d40513575",
+      "bytes": 365658
     },
     "data/visual-caption-checks.jsonl": {
       "sha256": "bcfc86a95b04ea729dba5fba78475c77ff89c312b296e968c932117a1a5d92a6",
@@ -987,6 +987,10 @@
       "sha256": "7162c750f4de0be31abb2c86f070e41802a9b89483ca511ea4bd6d54f6f05a20",
       "bytes": 11797
     },
+    "transcripts/yfH3euBwI3c.md": {
+      "sha256": "34af9eaec2ec0df4a54b7f9c91841c41515da338a46bef1c1a062f1abd6b2e51",
+      "bytes": 17476
+    },
     "transcripts/ykUqr-0jMRo.md": {
       "sha256": "41695487fbebc74965dcef69269d94a53c657f2dfd083058c5a33b4227bf211f",
       "bytes": 17817
@@ -1016,7 +1020,7 @@
       "bytes": 18397
     }
   },
-  "publication_updated_at": "2026-12-31T06:01:00.360955+00:00",
+  "publication_updated_at": "2027-01-01T06:06:23.534278+00:00",
   "input_batches": {
     "regular-uploads": {
       "export_manifest_sha256": "5164a2e9017682944c23916b8ea8dae18125189d562fcdd29143bd944cae5dfa",
@@ -1205,6 +1209,10 @@
     "uploads-2026-12-31-8f3b0922": {
       "export_manifest_sha256": "31400abe47755e6d170f7b582ce6821d9b03e9fab90bd3a609ceb65268477fc9",
       "reading_manifest_sha256": "2371e07bebb8cfd5cc0a1670e6dbf525849698228a73c71515dd8402b8aeb971"
+    },
+    "uploads-2027-01-01-345c9b70": {
+      "export_manifest_sha256": "d349811d88f0fe1ea9759a837d6430d88a4924902480c74d3c00ae5432243ae4",
+      "reading_manifest_sha256": "ea8d8cc24f813a8e613dfe1b2bcda60a70a0011726689ba808d6cfbeb6d14bbf"
     }
   },
   "baseline_input_sha256": {

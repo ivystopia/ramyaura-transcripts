@@ -249,6 +249,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Kennen
 
+- 2026-12-31 · **Top** · [The Level 1 Cheese Doesn't Stop Working!!](transcripts/yfH3euBwI3c.md#p-026f5dfe2641281fbedf6250eb273bb726f8a1a233843df7d57b01e0d0cd1f7e) · video 00:00–26:36.
 - 2026-09-12 · **Top** · [RANK 1 TEEMO TEACHES YOU HOW TO DESTROY TOPLANE (educational commentary)](transcripts/Z86RdWK4P3s.md#p-acecd31c5661032ebd55f11286af1ed2aa2b177c02e770b73dcdb3da8aef2275) · video 00:00–39:08.
 - 2026-09-08 · **Top** · [I Forced Alois to do the Teemo Level 1 Cheese...](transcripts/02P9C6UHfjI.md#p-a5f1c589b7d82e1b44c270e7ef6e26b0a49f25282cd76a8d43cd0465dfdfdad7) · video 00:00–25:53.
 - 2026-06-22 · [THIS IS HOW YOU BEAT KENNEN AS TEEMO!! (Level 1 Cheese)](transcripts/V-Ux4XkofuM.md#p-6836794a0f263b0cf7a840a1af5ca643a4ff99ce75c428ab54a735aa7c51a3d1) · video 00:00–17:10.
