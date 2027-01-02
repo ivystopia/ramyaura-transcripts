@@ -37,6 +37,7 @@ Recorded opponents and roles, with links to the first full transcript passage in
 
 ## Ambessa
 
+- 2027-01-01 · **Top** · [Do NOT Forget Your Level Up Timers...](transcripts/Huw8nTa5i-E.md#p-6273985dfe73468ea6392377cbd27ad49e4ae80accfd6c88da56328367f97836) · video 00:00–24:34.
 - 2026-11-28 · **Top** · [I Faced Off vs Dzukill and Jankos...](transcripts/cEnwcfPKOEk.md#p-33e2b40de2292c8afe0ae4d7275b051251cc1f80fe63a8d96f0e620a89315f45) · video 00:00–30:48.
 - 2026-09-11 · **Top** · [THIS IS HOW YOU PLAY VS AMBESSA](transcripts/6AjHNdKtUGU.md#p-33e816d25158dcdc8254079654e186afc088cc092c78396c03179405a54010c2) · video 00:00–19:59.
 - 2026-08-14 · **Top** · [This is How the Rank 1 Teemo Makes Comebacks](transcripts/JXP1J4iXLfQ.md#p-e58304a05b86231a8134fc1a34aa681a9494be235bc603c5604c61f16d89d0ea) · video 00:00–26:40.
